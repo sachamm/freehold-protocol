@@ -1,0 +1,199 @@
+{
+  "systems": [
+    {
+      "id": "sys_kestrel_reach",
+      "name": "Kestrel Reach",
+      "planets": [
+        {
+          "id": "pln_kestrel_prime",
+          "name": "Kestrel Prime",
+          "earlyStart": 0,
+          "lateStart": -1,
+          "defaultPdbLevel": 1,
+          "environs": [
+            {
+              "id": "env_kestrel_spire",
+              "name": "Kestrel Spire",
+              "environType": "urban",
+              "actionSection": "urban",
+              "size": 3,
+              "resourceRating": 3,
+              "coupRating": 2,
+              "speciesTags": ["pop_free_stevedores"],
+              "creatureId": null
+            },
+            {
+              "id": "env_kestrel_yard",
+              "name": "Dockyard Nine",
+              "environType": "urban",
+              "actionSection": "urban",
+              "size": 2,
+              "resourceRating": 2,
+              "coupRating": 1,
+              "speciesTags": ["pop_free_stevedores"],
+              "creatureId": null
+            },
+            {
+              "id": "env_kestrel_vault",
+              "name": "High Meridian Vault",
+              "environType": "subterranean",
+              "actionSection": "special",
+              "size": 2,
+              "resourceRating": 2,
+              "coupRating": 2,
+              "speciesTags": ["pop_free_stevedores"],
+              "creatureId": null
+            }
+          ]
+        },
+        {
+          "id": "pln_verdigris",
+          "name": "Verdigris",
+          "earlyStart": -1,
+          "lateStart": -2,
+          "lateStartInsurgentControlled": true,
+          "defaultPdbLevel": 0,
+          "environs": [
+            {
+              "id": "env_verdigris_dock",
+              "name": "Timberline Pad",
+              "environType": "urban",
+              "actionSection": "urban",
+              "size": 2,
+              "resourceRating": 2,
+              "coupRating": 1,
+              "speciesTags": ["pop_canopy_foragers"],
+              "creatureId": null
+            },
+            {
+              "id": "env_verdigris_fen",
+              "name": "Thornmaw Fen",
+              "environType": "wild",
+              "actionSection": "wild",
+              "size": 3,
+              "resourceRating": 2,
+              "coupRating": null,
+              "speciesTags": ["pop_canopy_foragers"],
+              "creatureId": "cr_thornmaw_matriarch"
+            },
+            {
+              "id": "env_verdigris_basin",
+              "name": "Rustwater Basin",
+              "environType": "fire",
+              "actionSection": "wild",
+              "size": 2,
+              "resourceRating": 1,
+              "coupRating": null,
+              "speciesTags": ["pop_canopy_foragers"],
+              "creatureId": null
+            }
+          ]
+        },
+        {
+          "id": "pln_thalassa_iv",
+          "name": "Thalassa IV",
+          "earlyStart": 1,
+          "lateStart": 0,
+          "defaultPdbLevel": 0,
+          "environs": [
+            {
+              "id": "env_thalassa_rig",
+              "name": "Rig Pelagos",
+              "environType": "liquid",
+              "actionSection": "special",
+              "size": 3,
+              "resourceRating": 3,
+              "coupRating": 1,
+              "speciesTags": ["pop_pelagic_divers"],
+              "creatureId": null
+            },
+            {
+              "id": "env_thalassa_reef",
+              "name": "Glasskelp Atoll",
+              "environType": "wild",
+              "actionSection": "wild",
+              "size": 2,
+              "resourceRating": 1,
+              "coupRating": null,
+              "speciesTags": ["pop_pelagic_divers"],
+              "creatureId": null
+            },
+            {
+              "id": "env_thalassa_citadel",
+              "name": "Watchtower Crag",
+              "environType": "air",
+              "actionSection": "special",
+              "size": 2,
+              "resourceRating": 1,
+              "coupRating": 1,
+              "speciesTags": ["pop_pelagic_divers"],
+              "creatureId": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "speciesProfiles": [
+    {
+      "id": "pop_free_stevedores",
+      "name": "Free Stevedores",
+      "combat": 2,
+      "endurance": 2,
+      "combatMode": "firefight",
+      "environTypes": ["urban", "subterranean"]
+    },
+    {
+      "id": "pop_canopy_foragers",
+      "name": "Canopy Foragers",
+      "combat": 3,
+      "endurance": 2,
+      "combatMode": "hand_to_hand",
+      "environTypes": ["wild", "fire"]
+    },
+    {
+      "id": "pop_pelagic_divers",
+      "name": "Pelagic Divers",
+      "combat": 2,
+      "endurance": 3,
+      "combatMode": "hand_to_hand",
+      "environTypes": ["liquid", "air"]
+    }
+  ],
+  "creatures": [
+    {
+      "id": "cr_thornmaw_matriarch",
+      "name": "Thornmaw Matriarch",
+      "attackStat": "combat",
+      "combat": 6,
+      "endurance": 4,
+      "combatMode": "hand_to_hand",
+      "surpriseShift": 2,
+      "breakOff": "not_first_round",
+      "woundsReduceStrength": true,
+      "oncePerGame": true
+    },
+    {
+      "id": "pop_sentry_single",
+      "name": "Single Auto-Sentry",
+      "attackStat": "combat",
+      "combat": 2,
+      "endurance": 1,
+      "combatMode": "firefight",
+      "breakOff": "normal"
+    },
+    {
+      "id": "pop_sentry_pair",
+      "name": "Paired Patrol Drones",
+      "attackStat": "combat",
+      "combat": 4,
+      "endurance": 2,
+      "combatMode": "firefight",
+      "breakOff": "normal"
+    }
+  ],
+  "sentryFallbacks": {
+    "one": "pop_sentry_single",
+    "two": "pop_sentry_pair"
+  }
+}

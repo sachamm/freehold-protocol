@@ -1,0 +1,68 @@
+{
+  "factions": [
+    {
+      "role": "insurgent",
+      "name": "The Freehold Compact",
+      "pdbRepairParity": "odd",
+      "unitPoolLimits": {
+        "unit_ins_uprising_militia": 6,
+        "unit_ins_canopy_militia": 4,
+        "unit_ins_pelagic_militia": 4,
+        "unit_ins_vault_militia": 4,
+        "unit_ins_badlands_militia": 4,
+        "unit_ins_crag_militia": 4,
+        "unit_ins_civic_cell": 4,
+        "unit_ins_frontier_rangers": 4,
+        "unit_ins_raider_corvette": 3,
+        "unit_ins_blockade_runner": 3,
+        "unit_ins_compact_commandos": 2,
+        "unit_ins_badlands_raiders": 3
+      },
+      "loyaltyLabels": {
+        "-2": "Unrest",
+        "-1": "Dissent",
+        "0": "Neutral",
+        "1": "Loyal",
+        "2": "Patriotic"
+      },
+      "rebellionSpawnCostTables": {
+        "standard": {
+          "hegemony_controlled": 1,
+          "rebellion_stopped": 0
+        },
+        "popular_surge": {
+          "hegemony_controlled_surged_environ": 2,
+          "hegemony_controlled_other_environ": 1,
+          "rebellion_stopped": 1
+        }
+      },
+      "theme": {
+        "primaryHex": "#D9822B",
+        "accentHex": "#F2B94B"
+      }
+    },
+    {
+      "role": "hegemony",
+      "name": "The Sovereign Directorate",
+      "pdbRepairParity": "even",
+      "unitPoolLimits": {
+        "unit_heg_militia": 12,
+        "unit_heg_patrol_corvette": 6,
+        "unit_heg_line_regiment": 6,
+        "unit_heg_isd_hunters": 4,
+        "unit_heg_iron_vanguard": 4
+      },
+      "loyaltyLabels": {
+        "-2": "Unrest",
+        "-1": "Dissent",
+        "0": "Neutral",
+        "1": "Loyal",
+        "2": "Patriotic"
+      },
+      "theme": {
+        "primaryHex": "#9E2A2B",
+        "accentHex": "#C29B57"
+      }
+    }
+  ]
+}
