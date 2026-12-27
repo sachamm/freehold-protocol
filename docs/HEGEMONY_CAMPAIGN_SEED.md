@@ -26,7 +26,7 @@ Per [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) invariant **R10**, `starcel
 ```
 
 Key engine integration guarantees:
-- **HUD & Briefing Inversion:** UI chrome, faction palette (`#9E2A2B` Directorate Crimson / `#2E3A46` Slate Iron / `#C29B57` Authority Brass), turn banners, and briefing panels automatically orient around `hegemony` (verified against `starcell-engine/examples/hegemony-default-sandbox/`).
+- **HUD & Briefing Inversion:** UI chrome, faction palette (`#9E2A2B` Directorate Crimson solid crest/badge fill paired with `#74B4FF` Directorate Sky Stroke for dark-surface text/strokes, `#2E3A46` Slate Iron, and `#C29B57` Authority Brass per [UI_UX_SPEC.md](UI_UX_SPEC.md) §7.1), turn banners, and briefing panels automatically orient around `hegemony` (to be verified in Phase 5 against `starcell-engine/examples/hegemony-default-sandbox/`).
 - **Opponent AI:** Starcell Engine's symmetric **Insurgent AI** (`PlayerAgentV2` with second-order HQ posterior tracking, mixed-strategy HQ placement/relocation, and beam mission portfolio planning) serves as the default opponent across `Novice`, `Standard`, `Veteran`, and `Expert` tiers.
 - **Schema & Tooling Parity:** Uses the identical `starcell-engine` JSON Schema (`0.2.0` → `1.0.0`), `starcell-engine.lock.json` pinning, and CI CLIs (`validate-campaign`, `check-clean-room --mode campaign`, `check-provenance`, `sanitize-svg`, `check-deck-balance`, `run-arena`).
 - **Zero Executable Code:** Maintains the strict Approach #3 boundary—strictly declarative JSON, prose, Arena benchmark configs, and sanitized media.
