@@ -2,11 +2,11 @@
   "schemaVersion": "0.1.0",
   "id": "freehold-protocol",
   "name": "Freehold Protocol",
-  "subtitle": "Rebel Insurgency Campaign for Starcell Engine",
+  "subtitle": "Freehold Compact Insurgency Campaign for Starcell Engine",
   "version": "0.1.0",
   "engineVersion": "^0.1.0",
   "license": "MIT",
-  "description": "An original Rebel-focused asymmetric galactic insurgency campaign for Starcell Engine.",
+  "description": "An original Insurgent-focused asymmetric galactic campaign for the Freehold Compact in Starcell Engine.",
   "defaultPlayerRole": "insurgent",
   "playableRoles": ["insurgent", "hegemony"],
   "paths": {
@@ -16,6 +16,7 @@
     "missions": "data/missions",
     "events": "data/events",
     "units": "data/units",
+    "possessions": "data/possessions",
     "scenarios": "data/scenarios",
     "assets": "assets"
   }
