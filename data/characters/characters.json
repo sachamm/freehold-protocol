@@ -1,0 +1,390 @@
+{
+  "characters": [
+    {
+      "id": "op_talia_voss",
+      "name": "Talia Voss",
+      "role": "insurgent",
+      "combat": 3,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 3,
+      "diplomacy": 4,
+      "navigation": 2,
+      "signatureTransportId": "trp_glass_wren",
+      "tags": ["diplomat", "leader"],
+      "traits": [
+        {
+          "id": "trait_charter_envoy",
+          "label": "Charter Envoy (+1 Diplomacy Mission Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["D"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["D"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_bren_kalloway",
+      "name": "Bren Kalloway",
+      "role": "insurgent",
+      "combat": 3,
+      "endurance": 3,
+      "intelligence": 4,
+      "leadership": 2,
+      "diplomacy": 1,
+      "navigation": 2,
+      "signatureTransportId": "trp_cinder_dart",
+      "tags": ["intelligence", "saboteur"],
+      "traits": [
+        {
+          "id": "trait_signal_intuition",
+          "label": "Signal Intuition (+1 Intel & Sabotage Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["I", "S"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["I", "S"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_mira_solen",
+      "name": "Mira Solen",
+      "role": "insurgent",
+      "combat": 6,
+      "endurance": 5,
+      "intelligence": 2,
+      "leadership": 3,
+      "diplomacy": 1,
+      "navigation": 2,
+      "signatureTransportId": "trp_salt_needle",
+      "tags": ["vanguard", "leader"],
+      "traits": [
+        {
+          "id": "trait_iron_resolve",
+          "label": "Iron Resolve (-1 Wound in Character Combat)",
+          "boostable": false,
+          "trigger": "on_character_combat",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "wound_reduction",
+              "delta": 1,
+              "combatSide": "any",
+              "appliesTo": "owner",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_corin_hale",
+      "name": "Corin Hale",
+      "role": "insurgent",
+      "combat": 3,
+      "endurance": 3,
+      "intelligence": 3,
+      "leadership": 1,
+      "diplomacy": 2,
+      "navigation": 4,
+      "signatureTransportId": "trp_velar_kite",
+      "tags": ["pilot", "navigator"],
+      "traits": [
+        {
+          "id": "trait_slipstream_pilot",
+          "label": "Slipstream Pilot (+1 Evasion on Detection)",
+          "boostable": true,
+          "trigger": "on_detection_check",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "evasion",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_vesper_lin",
+      "name": "Vesper Lin",
+      "role": "insurgent",
+      "combat": 4,
+      "endurance": 3,
+      "intelligence": 4,
+      "leadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "tags": ["stealth", "saboteur"],
+      "traits": [
+        {
+          "id": "trait_ghost_step",
+          "label": "Ghost Step (+2 Hiding vs Search)",
+          "boostable": true,
+          "trigger": "on_search_attempt",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 2,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_dax_morr",
+      "name": "Dax Morr",
+      "role": "insurgent",
+      "combat": 5,
+      "endurance": 4,
+      "intelligence": 2,
+      "leadership": 2,
+      "diplomacy": 1,
+      "navigation": 2,
+      "tags": ["extraction", "combat"],
+      "traits": [
+        {
+          "id": "trait_jailbreak_specialist",
+          "label": "Jailbreak Specialist (+1 Rescue Mission Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["F"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["F"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_sera_kade",
+      "name": "Sera Kade",
+      "role": "insurgent",
+      "combat": 2,
+      "endurance": 4,
+      "intelligence": 4,
+      "leadership": 1,
+      "diplomacy": 3,
+      "navigation": 1,
+      "tags": ["medic", "diplomat"],
+      "traits": [
+        {
+          "id": "trait_field_triage",
+          "label": "Field Triage (Heal Same Stack at Turn Start)",
+          "boostable": false,
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "kind": "heal_operatives",
+              "scope": "same_stack",
+              "amount": "all"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_marcus_halden",
+      "name": "Sector Marshal Halden",
+      "role": "hegemony",
+      "combat": 5,
+      "endurance": 5,
+      "intelligence": 3,
+      "leadership": 4,
+      "diplomacy": 2,
+      "navigation": 2,
+      "eliteOfficer": true,
+      "signatureTransportId": "trp_dir_courier_alpha",
+      "tags": ["officer", "garrison"],
+      "traits": [
+        {
+          "id": "trait_fortified_command",
+          "label": "Fortified Command (+1 Military Combat Shift)",
+          "boostable": false,
+          "trigger": "on_military_combat",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "military_combat_shift",
+              "delta": 1,
+              "appliesTo": "owner_force",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_veronica_kess",
+      "name": "Inquisitor Kess",
+      "role": "hegemony",
+      "combat": 4,
+      "endurance": 4,
+      "intelligence": 4,
+      "leadership": 2,
+      "diplomacy": 1,
+      "navigation": 2,
+      "eliteOfficer": true,
+      "signatureTransportId": "trp_dir_inquisitor_yacht",
+      "tags": ["inquisitor", "agent"],
+      "traits": [
+        {
+          "id": "trait_urban_sweep",
+          "label": "Urban Sweep (+1 Search in Urban Environs)",
+          "boostable": true,
+          "trigger": "on_search_attempt",
+          "when": {
+            "kind": "environ_type_in",
+            "types": ["urban"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "search",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_aldrich_vorn",
+      "name": "Commissar Vorn",
+      "role": "hegemony",
+      "combat": 3,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 3,
+      "diplomacy": 4,
+      "navigation": 1,
+      "eliteOfficer": false,
+      "tags": ["commissar", "officer"],
+      "traits": [
+        {
+          "id": "trait_loyalty_decree",
+          "label": "Loyalty Decree (+1 Stop Rebellion Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["P"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["P"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_helena_drake",
+      "name": "Captain Drake",
+      "role": "hegemony",
+      "combat": 4,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 3,
+      "diplomacy": 2,
+      "navigation": 4,
+      "eliteOfficer": true,
+      "tags": ["officer", "patrol"],
+      "traits": [
+        {
+          "id": "trait_orbital_cordon",
+          "label": "Orbital Cordon (+1 Navigation)",
+          "boostable": true,
+          "trigger": "passive",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "navigation",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_cassian_ruth",
+      "name": "Agent Ruth",
+      "role": "hegemony",
+      "combat": 5,
+      "endurance": 4,
+      "intelligence": 4,
+      "leadership": 1,
+      "diplomacy": 1,
+      "navigation": 3,
+      "eliteOfficer": false,
+      "tags": ["agent", "tracker"],
+      "traits": [
+        {
+          "id": "trait_wild_pursuit",
+          "label": "Wild Pursuit (+1 Search in Wild Environs)",
+          "boostable": true,
+          "trigger": "on_search_attempt",
+          "when": {
+            "kind": "environ_type_in",
+            "types": ["wild", "fire"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "search",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

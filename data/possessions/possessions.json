@@ -1,0 +1,895 @@
+{
+  "possessions": [
+    {
+      "id": "pos_arc_carbine",
+      "name": "Arc Carbine",
+      "classificationByProfile": {
+        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_arc_carbine_fire",
+          "label": "Arc Volley (+1 Combat)",
+          "trigger": "on_character_combat",
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "combat",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_pulse_sabre",
+      "name": "Pulse Sabre",
+      "classificationByProfile": {
+        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_pulse_sabre_assault",
+          "label": "Close Assault (+2 Hand-to-Hand Combat)",
+          "trigger": "on_character_combat",
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "combat",
+              "delta": 2,
+              "combatModeFilter": "hand_to_hand",
+              "appliesTo": "owner",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_monowire_garrote",
+      "name": "Monowire Garrote",
+      "classificationByProfile": {
+        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_garrote_assassination",
+          "label": "Silent Elimination (+2 Assassination Draws)",
+          "trigger": "on_declare_mission",
+          "when": { "kind": "mission_code_in", "codes": ["A"] },
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 2,
+              "missionCodeFilter": ["A"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        },
+        {
+          "id": "mode_garrote_ambush",
+          "label": "Ambush Strike (+1 Attacking Hand-to-Hand Combat)",
+          "trigger": "on_character_combat",
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "combat",
+              "delta": 1,
+              "combatSide": "attacker",
+              "combatModeFilter": "hand_to_hand",
+              "appliesTo": "owner",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_breach_charges",
+      "name": "Breach Charges",
+      "classificationByProfile": {
+        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_breach_sabotage",
+          "label": "Demolition Charge (+2 Sabotage Draws)",
+          "trigger": "on_declare_mission",
+          "when": { "kind": "mission_code_in", "codes": ["S"] },
+          "durability": { "kind": "single_use", "returnToDeck": true },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 2,
+              "missionCodeFilter": ["S"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        },
+        {
+          "id": "mode_breach_pdb",
+          "label": "Sabotage Defense Base (Flip Opponent PDB Down)",
+          "trigger": "on_activated_use",
+          "activationWindows": [
+            { "turn": "actor", "phase": "mission" }
+          ],
+          "when": {
+            "kind": "base_state",
+            "owner": "opponent",
+            "status": "up"
+          },
+          "durability": { "kind": "single_use", "returnToDeck": true },
+          "effects": [
+            {
+              "kind": "set_pdb_status",
+              "owner": "opponent",
+              "status": "down"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_needle_pistol",
+      "name": "Needle Pistol",
+      "classificationByProfile": {
+        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_needle_combat",
+          "label": "Concealed Sidearm (+1 Combat)",
+          "trigger": "on_character_combat",
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "combat",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "combat"
+            }
+          ]
+        },
+        {
+          "id": "mode_needle_stealth",
+          "label": "Low Profile (+1 Hiding)",
+          "trigger": "on_search_attempt",
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_stasis_bolas",
+      "name": "Stasis Bolas",
+      "classificationByProfile": {
+        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_stasis_disable",
+          "label": "Stasis Snare (Disable Detected Enemy Operative)",
+          "trigger": "on_activated_use",
+          "activationWindows": [
+            { "turn": "any", "phase": "movement" },
+            { "turn": "any", "phase": "search" },
+            { "turn": "any", "phase": "mission" }
+          ],
+          "durability": { "kind": "single_use", "returnToDeck": true, "usesPerPhase": 1 },
+          "effects": [
+            {
+              "kind": "disable_enemy_operative",
+              "targetFilter": { "detected": true, "samePlanet": true },
+              "duration": "phase",
+              "soleCombatantRule": "victor_choice_capture_or_kill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_thermal_lance",
+      "name": "Thermal Lance",
+      "classificationByProfile": {
+        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_thermal_lance_beam",
+          "label": "Armor-Piercing Beam (+3 Combat)",
+          "trigger": "on_character_combat",
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_combat",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "combat",
+              "delta": 3,
+              "appliesTo": "owner",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_disruptor_rifle",
+      "name": "Disruptor Rifle",
+      "classificationByProfile": {
+        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_disruptor_firefight",
+          "label": "Suppressive Burst (+2 Firefight Combat)",
+          "trigger": "on_character_combat",
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_combat",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "combat",
+              "delta": 2,
+              "combatModeFilter": "firefight",
+              "appliesTo": "owner",
+              "duration": "combat"
+            }
+          ]
+        },
+        {
+          "id": "mode_disruptor_extract",
+          "label": "Covering Fire (+1 Rescue Mission Draw)",
+          "trigger": "on_declare_mission",
+          "when": { "kind": "mission_code_in", "codes": ["F"] },
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["F"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_orbital_relay_slate",
+      "name": "Orbital Relay Slate",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_orbital_relay_sweep",
+          "label": "Orbital Reconnaissance (Reveal Enemy Forces on Planet)",
+          "trigger": "on_search_attempt",
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "reveal_enemy_military",
+              "scope": "planet",
+              "duration": "turn"
+            }
+          ]
+        },
+        {
+          "id": "mode_orbital_relay_detect",
+          "label": "Signal Intercept (Detect Enemy Operatives on Planet)",
+          "trigger": "on_activated_use",
+          "activationWindows": [
+            { "turn": "opponent", "phase": "search" }
+          ],
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "detect_operatives",
+              "scope": "enemy_on_planet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_signal_scrambler",
+      "name": "Signal Scrambler",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_signal_scrambler_jam",
+          "label": "Broad-Spectrum Jamming (+4 Hiding vs All Searchers)",
+          "trigger": "on_search_attempt",
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [5, 6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 4,
+              "appliesAgainstMultipleSearchers": true,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_pdb_spoof_beacon",
+      "name": "PDB Spoof Beacon",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_pdb_spoof_shift",
+          "label": "Transponder Spoof (-1 Effective Opponent PDB Level)",
+          "trigger": "on_detection_check",
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_pdb_level",
+              "owner": "opponent",
+              "delta": -1,
+              "effectiveOnly": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_forged_transit_charter",
+      "name": "Forged Transit Charter",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_forged_charter_evade",
+          "label": "Cleared Manifest (+2 Evasion on Orbital Arrival)",
+          "trigger": "on_detection_check",
+          "durability": { "kind": "single_use", "returnToDeck": true },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "evasion",
+              "delta": 2,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_cipher_key_matrix",
+      "name": "Cipher Key Matrix",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_cipher_matrix_intel",
+          "label": "Decryption Suite (+1 Intelligence)",
+          "trigger": "passive",
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "intelligence",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_med_nanokit",
+      "name": "Med-Nanokit",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_med_nanokit_heal",
+          "label": "Emergency Stabilization (Heal Same Stack)",
+          "trigger": "on_activated_use",
+          "activationWindows": [
+            { "turn": "any", "phase": "movement" },
+            { "turn": "any", "phase": "search" },
+            { "turn": "any", "phase": "mission" }
+          ],
+          "durability": { "kind": "single_use", "returnToDeck": true },
+          "effects": [
+            {
+              "kind": "heal_operatives",
+              "scope": "same_stack",
+              "amount": "all"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_field_rig_toolkit",
+      "name": "Field Rig Toolkit",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_field_rig_tech",
+          "label": "Precision Patch (+1 Sabotage & Tech Mission Draw)",
+          "trigger": "on_declare_mission",
+          "when": { "kind": "mission_code_in", "codes": ["S", "H"] },
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["S", "H"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_chameleon_cloak",
+      "name": "Chameleon Cloak",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_chameleon_wild_hide",
+          "label": "Adaptive Camouflage (+2 Hiding in Wild Environs)",
+          "trigger": "on_search_attempt",
+          "when": { "kind": "environ_type_in", "types": ["wild", "fire"] },
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 2,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_holo_signet",
+      "name": "Holo-Signet",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_holo_signet_diplomacy",
+          "label": "Charter Credentials (+1 Diplomacy)",
+          "trigger": "passive",
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "diplomacy",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_flash_charge",
+      "name": "Flash Charge",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_flash_charge_screen",
+          "label": "Blinding Detonation (-2 Wounds for 1 Combat Round)",
+          "trigger": "on_character_combat",
+          "durability": { "kind": "single_use", "returnToDeck": true },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "wound_reduction",
+              "delta": 2,
+              "combatSide": "any",
+              "appliesTo": "owner_force",
+              "stage": "before_firefight_multiplier",
+              "duration": "combat_round"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_archive_decryptor",
+      "name": "Archive Decryptor",
+      "classificationByProfile": {
+        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
+        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+      },
+      "modes": [
+        {
+          "id": "mode_archive_decryptor_trap",
+          "label": "Bypass Countermeasures (Ignore First Trap Event)",
+          "trigger": "on_action_card_drawn",
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "ignore_event",
+              "eventTags": ["trap", "archive_hazard"],
+              "uses": "first"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_kestrel_hound",
+      "name": "Kestrel Hound",
+      "classificationByProfile": {
+        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
+        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+      },
+      "modes": [
+        {
+          "id": "mode_hound_track",
+          "label": "Scent Tracker (+1 Search in Wild Environs)",
+          "trigger": "on_search_attempt",
+          "when": { "kind": "environ_type_in", "types": ["wild", "fire"] },
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "search",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        },
+        {
+          "id": "mode_hound_guard",
+          "label": "Pack Instinct (+1 Combat)",
+          "trigger": "on_character_combat",
+          "durability": { "kind": "permanent" },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "combat",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_clockwork_courier",
+      "name": "Clockwork Courier",
+      "classificationByProfile": {
+        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
+        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+      },
+      "modes": [
+        {
+          "id": "mode_courier_relay",
+          "label": "Dead-Drop Relay (+1 Intel & Diplomacy Draw)",
+          "trigger": "on_declare_mission",
+          "when": { "kind": "mission_code_in", "codes": ["I", "D"] },
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["I", "D"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_velari_wayfinder_drone",
+      "name": "Velari Wayfinder Drone",
+      "classificationByProfile": {
+        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
+        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+      },
+      "modes": [
+        {
+          "id": "mode_wayfinder_nav",
+          "label": "Chart Assist (+1 Navigation)",
+          "trigger": "passive",
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "navigation",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_syrani_scribe_automaton",
+      "name": "Syrani Scribe Automaton",
+      "classificationByProfile": {
+        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
+        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+      },
+      "modes": [
+        {
+          "id": "mode_scribe_protocol",
+          "label": "Archive Verification (+1 Diplomacy)",
+          "trigger": "passive",
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "diplomacy",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pos_pelagic_scout_probe",
+      "name": "Pelagic Scout Probe",
+      "classificationByProfile": {
+        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
+        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+      },
+      "modes": [
+        {
+          "id": "mode_pelagic_probe_hide",
+          "label": "Sonar Masking (+2 Hiding in Liquid Environs)",
+          "trigger": "on_search_attempt",
+          "when": { "kind": "environ_type_in", "types": ["liquid"] },
+          "durability": {
+            "kind": "breakdown",
+            "failOn": [6],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
+            "returnToDeck": true
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 2,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transports": [
+    {
+      "id": "trp_glass_wren",
+      "name": "Glass Wren",
+      "role": "insurgent",
+      "maneuver": 4,
+      "passengers": 6,
+      "ownerOperativeId": "op_talia_voss"
+    },
+    {
+      "id": "trp_cinder_dart",
+      "name": "Cinder Dart",
+      "role": "insurgent",
+      "maneuver": 5,
+      "passengers": 4,
+      "ownerOperativeId": "op_bren_kalloway"
+    },
+    {
+      "id": "trp_salt_needle",
+      "name": "Salt Needle",
+      "role": "insurgent",
+      "maneuver": 3,
+      "passengers": 6,
+      "ownerOperativeId": "op_mira_solen",
+      "tags": ["amphibious"]
+    },
+    {
+      "id": "trp_velar_kite",
+      "name": "Velar Kite",
+      "role": "insurgent",
+      "maneuver": 4,
+      "passengers": 5,
+      "ownerOperativeId": "op_corin_hale",
+      "tags": ["navigator_yacht"]
+    },
+    {
+      "id": "trp_amber_lark",
+      "name": "Amber Lark",
+      "role": "insurgent",
+      "maneuver": 3,
+      "passengers": 10,
+      "tags": ["blockade_runner"]
+    },
+    {
+      "id": "trp_ghost_skiff",
+      "name": "Ghost Skiff",
+      "role": "insurgent",
+      "maneuver": 6,
+      "passengers": 4,
+      "ignorePilotNavCap": true,
+      "tags": ["prototype", "non_repairable"]
+    },
+    {
+      "id": "trp_iron_sparrow",
+      "name": "Iron Sparrow",
+      "role": "insurgent",
+      "maneuver": 2,
+      "passengers": 8,
+      "tags": ["freighter"]
+    },
+    {
+      "id": "trp_drifter_crow",
+      "name": "Drifter Crow",
+      "role": "insurgent",
+      "maneuver": 4,
+      "passengers": 6,
+      "tags": ["sloop"]
+    },
+    {
+      "id": "trp_dir_courier_alpha",
+      "name": "Directorate Courier Alpha",
+      "role": "hegemony",
+      "maneuver": 4,
+      "passengers": 4,
+      "exclusivePilotId": "cmd_marcus_halden"
+    },
+    {
+      "id": "trp_dir_inquisitor_yacht",
+      "name": "Inquisitor's Yacht",
+      "role": "hegemony",
+      "maneuver": 3,
+      "passengers": 5,
+      "exclusivePilotId": "cmd_veronica_kess"
+    },
+    {
+      "id": "trp_dir_pool_cutter",
+      "name": "Directorate Pool Cutter",
+      "role": "hegemony",
+      "maneuver": 3,
+      "passengers": 4,
+      "reusableReplacementPool": true
+    },
+    {
+      "id": "trp_dir_pool_shuttle",
+      "name": "Directorate Pool Shuttle",
+      "role": "hegemony",
+      "maneuver": 2,
+      "passengers": 6,
+      "reusableReplacementPool": true
+    }
+  ]
+}
