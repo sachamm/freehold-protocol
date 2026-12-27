@@ -127,6 +127,9 @@
             { "kind": "min_operatives_neutralized", "targetRole": "insurgent", "count": 3 }
           ]
         }
+      },
+      "assetRefs": {
+        "scenarioMap": "assets/maps/map_sys_kestrel_reach.svg"
       }
     }
   ]

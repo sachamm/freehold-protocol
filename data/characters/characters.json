@@ -4,14 +4,23 @@
       "id": "op_talia_voss",
       "name": "Talia Voss",
       "role": "insurgent",
+      "characterClass": "operative",
       "combat": 3,
       "endurance": 4,
       "intelligence": 3,
       "leadership": 3,
+      "groundLeadership": 3,
+      "spaceLeadership": 2,
       "diplomacy": 4,
       "navigation": 2,
+      "evasion": 3,
+      "homePlanetIds": ["pln_kestrel_prime"],
+      "startsInReserve": false,
       "signatureTransportId": "trp_glass_wren",
       "tags": ["diplomat", "leader"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_talia_voss.svg"
+      },
       "traits": [
         {
           "id": "trait_charter_envoy",
@@ -39,14 +48,23 @@
       "id": "op_bren_kalloway",
       "name": "Bren Kalloway",
       "role": "insurgent",
+      "characterClass": "operative",
       "combat": 3,
       "endurance": 3,
       "intelligence": 4,
       "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 1,
       "diplomacy": 1,
       "navigation": 2,
+      "evasion": 3,
+      "homePlanetIds": ["pln_verdigris"],
+      "startsInReserve": false,
       "signatureTransportId": "trp_cinder_dart",
       "tags": ["intelligence", "saboteur"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_bren_kalloway.svg"
+      },
       "traits": [
         {
           "id": "trait_signal_intuition",
@@ -74,14 +92,23 @@
       "id": "op_mira_solen",
       "name": "Mira Solen",
       "role": "insurgent",
+      "characterClass": "operative",
       "combat": 6,
       "endurance": 5,
       "intelligence": 2,
       "leadership": 3,
+      "groundLeadership": 3,
+      "spaceLeadership": 1,
       "diplomacy": 1,
       "navigation": 2,
+      "evasion": 2,
+      "homePlanetIds": ["pln_thalassa_iv"],
+      "startsInReserve": false,
       "signatureTransportId": "trp_salt_needle",
       "tags": ["vanguard", "leader"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_mira_solen.svg"
+      },
       "traits": [
         {
           "id": "trait_iron_resolve",
@@ -105,14 +132,23 @@
       "id": "op_corin_hale",
       "name": "Corin Hale",
       "role": "insurgent",
+      "characterClass": "operative",
       "combat": 3,
       "endurance": 3,
       "intelligence": 3,
       "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 3,
       "diplomacy": 2,
       "navigation": 4,
+      "evasion": 4,
+      "homePlanetIds": ["pln_kestrel_prime"],
+      "startsInReserve": false,
       "signatureTransportId": "trp_velar_kite",
       "tags": ["pilot", "navigator"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_corin_hale.svg"
+      },
       "traits": [
         {
           "id": "trait_slipstream_pilot",
@@ -135,13 +171,22 @@
       "id": "op_vesper_lin",
       "name": "Vesper Lin",
       "role": "insurgent",
+      "characterClass": "operative",
       "combat": 4,
       "endurance": 3,
       "intelligence": 4,
       "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
       "diplomacy": 1,
       "navigation": 2,
+      "evasion": 4,
+      "homePlanetIds": ["pln_kestrel_prime"],
+      "startsInReserve": false,
       "tags": ["stealth", "saboteur"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_vesper_lin.svg"
+      },
       "traits": [
         {
           "id": "trait_ghost_step",
@@ -164,13 +209,22 @@
       "id": "op_dax_morr",
       "name": "Dax Morr",
       "role": "insurgent",
+      "characterClass": "operative",
       "combat": 5,
       "endurance": 4,
       "intelligence": 2,
       "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 1,
       "diplomacy": 1,
       "navigation": 2,
+      "evasion": 2,
+      "homePlanetIds": ["pln_verdigris"],
+      "startsInReserve": false,
       "tags": ["extraction", "combat"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_dax_morr.svg"
+      },
       "traits": [
         {
           "id": "trait_jailbreak_specialist",
@@ -198,13 +252,22 @@
       "id": "op_sera_kade",
       "name": "Sera Kade",
       "role": "insurgent",
+      "characterClass": "operative",
       "combat": 2,
       "endurance": 4,
       "intelligence": 4,
       "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
       "diplomacy": 3,
       "navigation": 1,
+      "evasion": 3,
+      "homePlanetIds": ["pln_thalassa_iv"],
+      "startsInReserve": false,
       "tags": ["medic", "diplomat"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_sera_kade.svg"
+      },
       "traits": [
         {
           "id": "trait_field_triage",
@@ -222,18 +285,558 @@
       ]
     },
     {
+      "id": "op_joren_vel",
+      "name": "Joren Vel",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 3,
+      "groundLeadership": 2,
+      "spaceLeadership": 4,
+      "diplomacy": 2,
+      "navigation": 4,
+      "evasion": 3,
+      "homePlanetIds": ["pln_velar_prime"],
+      "startsInReserve": false,
+      "signatureTransportId": "trp_amber_lark",
+      "tags": ["pilot", "naval"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_joren_vel.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_blockade_tactician",
+          "label": "Blockade Tactician (+1 Navigation)",
+          "boostable": true,
+          "trigger": "passive",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "navigation",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_nyla_korr",
+      "name": "Nyla Korr",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 4,
+      "intelligence": 4,
+      "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 2,
+      "diplomacy": 1,
+      "navigation": 3,
+      "evasion": 2,
+      "homePlanetIds": ["pln_korra_forge"],
+      "startsInReserve": false,
+      "signatureTransportId": "trp_iron_sparrow",
+      "tags": ["repair", "saboteur"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_nyla_korr.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_foundry_rigger",
+          "label": "Foundry Rigger (+1 Sabotage & Heist Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["S", "H"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["S", "H"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_kael_dorn",
+      "name": "Kael Dorn",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 5,
+      "endurance": 4,
+      "intelligence": 2,
+      "leadership": 4,
+      "groundLeadership": 4,
+      "spaceLeadership": 1,
+      "diplomacy": 2,
+      "navigation": 2,
+      "evasion": 2,
+      "homePlanetIds": ["pln_cinder_ford"],
+      "startsInReserve": false,
+      "tags": ["leader", "uprising"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_kael_dorn.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_uprising_captain",
+          "label": "Uprising Captain (+1 Military Combat Shift)",
+          "boostable": false,
+          "trigger": "on_military_combat",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "military_combat_shift",
+              "delta": 1,
+              "appliesTo": "owner_force",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_orla_venn",
+      "name": "Orla Venn",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 3,
+      "intelligence": 4,
+      "leadership": 2,
+      "groundLeadership": 1,
+      "spaceLeadership": 2,
+      "diplomacy": 2,
+      "navigation": 3,
+      "evasion": 4,
+      "homePlanetIds": ["pln_red_anchorage"],
+      "startsInReserve": false,
+      "signatureTransportId": "trp_ghost_skiff",
+      "tags": ["stealth", "intelligence"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_orla_venn.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_counter_sweep_decoy",
+          "label": "Counter-Sweep Decoy (+2 Hiding vs Operative Search)",
+          "boostable": true,
+          "trigger": "on_search_attempt",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 2,
+              "searcherKinds": ["operative"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_torin_ash",
+      "name": "Torin Ash",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 1,
+      "diplomacy": 4,
+      "navigation": 2,
+      "evasion": 2,
+      "homePlanetIds": ["pln_sable_citadel"],
+      "royalAffiliationIds": ["sov_archon_verek"],
+      "startsInReserve": false,
+      "tags": ["diplomat", "royalty"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_torin_ash.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_sable_envoy",
+          "label": "Sable Charter Envoy (+1 Sovereign & Diplomacy Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["D", "E"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["D", "E"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_lyra_chen",
+      "name": "Lyra Chen",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 2,
+      "endurance": 3,
+      "intelligence": 5,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 2,
+      "diplomacy": 3,
+      "navigation": 2,
+      "evasion": 3,
+      "homePlanetIds": ["pln_lumen_prime"],
+      "startsInReserve": false,
+      "tags": ["intelligence", "comms"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_lyra_chen.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_archive_cipher",
+          "label": "Archive Cipher (+1 Recon Mission Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["I", "Q"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["I", "Q"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_soren_krell",
+      "name": "Soren Krell",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 4,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 4,
+      "groundLeadership": 3,
+      "spaceLeadership": 5,
+      "diplomacy": 2,
+      "navigation": 4,
+      "evasion": 3,
+      "homePlanetIds": ["pln_aurelia_prime"],
+      "startsInReserve": false,
+      "signatureTransportId": "trp_drifter_crow",
+      "tags": ["naval", "leader"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_soren_krell.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_defector_commodore",
+          "label": "Defector Commodore (+1 Military Combat Shift)",
+          "boostable": false,
+          "trigger": "on_military_combat",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "military_combat_shift",
+              "delta": 1,
+              "appliesTo": "owner_force",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_amara_syra",
+      "name": "Amara Syra",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 2,
+      "endurance": 3,
+      "intelligence": 4,
+      "leadership": 2,
+      "groundLeadership": 1,
+      "spaceLeadership": 2,
+      "diplomacy": 5,
+      "navigation": 2,
+      "evasion": 3,
+      "homePlanetIds": ["pln_syra_spire"],
+      "startsInReserve": false,
+      "tags": ["diplomat", "archive"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_amara_syra.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_syrani_mediator",
+          "label": "Syrani Mediator (+1 Diplomacy)",
+          "boostable": true,
+          "trigger": "passive",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "diplomacy",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_garrett_voss",
+      "name": "Garrett Voss",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 6,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 3,
+      "homePlanetIds": ["pln_khorvath_forge"],
+      "startsInReserve": false,
+      "tags": ["combat", "assassin"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_garrett_voss.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_strike_operative",
+          "label": "Strike Operative (+1 Elimination Mission Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["A"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["A"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_selene_teth",
+      "name": "Selene Teth",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 4,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 3,
+      "diplomacy": 2,
+      "navigation": 4,
+      "evasion": 3,
+      "homePlanetIds": ["pln_tethys_deep"],
+      "startsInReserve": false,
+      "tags": ["navigator", "pelagic"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_selene_teth.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_abyssal_guide",
+          "label": "Abyssal Guide (+2 Hiding in Liquid Environs)",
+          "boostable": true,
+          "trigger": "on_search_attempt",
+          "when": {
+            "kind": "environ_type_in",
+            "types": ["liquid"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 2,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_riven_cairn",
+      "name": "Riven Cairn",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 4,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 3,
+      "evasion": 4,
+      "homePlanetIds": ["pln_far_cairn"],
+      "startsInReserve": false,
+      "tags": ["stealth", "survival"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_riven_cairn.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_frontier_stalker",
+          "label": "Frontier Stalker (+2 Hiding in Wild & Fire Environs)",
+          "boostable": true,
+          "trigger": "on_search_attempt",
+          "when": {
+            "kind": "environ_type_in",
+            "types": ["wild", "fire"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 2,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_ines_valen",
+      "name": "Ines Valen",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 2,
+      "endurance": 3,
+      "intelligence": 4,
+      "leadership": 3,
+      "groundLeadership": 2,
+      "spaceLeadership": 2,
+      "diplomacy": 5,
+      "navigation": 2,
+      "evasion": 3,
+      "homePlanetIds": ["pln_valen_court"],
+      "royalAffiliationIds": ["sov_chancellor_orla"],
+      "startsInReserve": false,
+      "tags": ["diplomat", "royalty"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_ines_valen.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_valen_patronage",
+          "label": "Valen Patronage (+1 Sovereign & Diplomacy Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["D", "E"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["D", "E"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op_malik_orv",
+      "name": "Malik Orv",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 4,
+      "intelligence": 4,
+      "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 1,
+      "diplomacy": 2,
+      "navigation": 2,
+      "evasion": 2,
+      "homePlanetIds": ["pln_solis_haven"],
+      "startsInReserve": false,
+      "tags": ["medic", "repair"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_op_malik_orv.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_combat_surgeon",
+          "label": "Combat Surgeon (Heal Same Stack at Turn Start)",
+          "boostable": false,
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "kind": "heal_operatives",
+              "scope": "same_stack",
+              "amount": "all"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "cmd_marcus_halden",
       "name": "Sector Marshal Halden",
       "role": "hegemony",
+      "characterClass": "commander",
       "combat": 5,
       "endurance": 5,
       "intelligence": 3,
       "leadership": 4,
+      "groundLeadership": 4,
+      "spaceLeadership": 2,
       "diplomacy": 2,
       "navigation": 2,
+      "evasion": 2,
       "eliteOfficer": true,
+      "startsInReserve": false,
       "signatureTransportId": "trp_dir_courier_alpha",
       "tags": ["officer", "garrison"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_marcus_halden.svg"
+      },
       "traits": [
         {
           "id": "trait_fortified_command",
@@ -256,15 +859,23 @@
       "id": "cmd_veronica_kess",
       "name": "Inquisitor Kess",
       "role": "hegemony",
+      "characterClass": "commander",
       "combat": 4,
       "endurance": 4,
       "intelligence": 4,
       "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 1,
       "diplomacy": 1,
       "navigation": 2,
+      "evasion": 3,
       "eliteOfficer": true,
+      "startsInReserve": false,
       "signatureTransportId": "trp_dir_inquisitor_yacht",
       "tags": ["inquisitor", "agent"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_veronica_kess.svg"
+      },
       "traits": [
         {
           "id": "trait_urban_sweep",
@@ -291,30 +902,38 @@
       "id": "cmd_aldrich_vorn",
       "name": "Commissar Vorn",
       "role": "hegemony",
+      "characterClass": "commander",
       "combat": 3,
       "endurance": 4,
       "intelligence": 3,
       "leadership": 3,
+      "groundLeadership": 3,
+      "spaceLeadership": 1,
       "diplomacy": 4,
       "navigation": 1,
+      "evasion": 2,
       "eliteOfficer": false,
+      "startsInReserve": false,
       "tags": ["commissar", "officer"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_aldrich_vorn.svg"
+      },
       "traits": [
         {
           "id": "trait_loyalty_decree",
-          "label": "Loyalty Decree (+1 Stop Rebellion Draw)",
+          "label": "Loyalty Decree (+1 Pacify Uprising Draw)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
             "kind": "mission_code_in",
-            "codes": ["P"]
+            "codes": ["R"]
           },
           "effects": [
             {
               "kind": "modify_stat",
               "stat": "mission_bonus_draws",
               "delta": 1,
-              "missionCodeFilter": ["P"],
+              "missionCodeFilter": ["R"],
               "appliesTo": "owner",
               "duration": "phase"
             }
@@ -326,14 +945,22 @@
       "id": "cmd_helena_drake",
       "name": "Captain Drake",
       "role": "hegemony",
+      "characterClass": "commander",
       "combat": 4,
       "endurance": 4,
       "intelligence": 3,
       "leadership": 3,
+      "groundLeadership": 2,
+      "spaceLeadership": 4,
       "diplomacy": 2,
       "navigation": 4,
+      "evasion": 3,
       "eliteOfficer": true,
+      "startsInReserve": false,
       "tags": ["officer", "patrol"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_helena_drake.svg"
+      },
       "traits": [
         {
           "id": "trait_orbital_cordon",
@@ -356,14 +983,22 @@
       "id": "cmd_cassian_ruth",
       "name": "Agent Ruth",
       "role": "hegemony",
+      "characterClass": "commander",
       "combat": 5,
       "endurance": 4,
       "intelligence": 4,
       "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
       "diplomacy": 1,
       "navigation": 3,
+      "evasion": 3,
       "eliteOfficer": false,
+      "startsInReserve": false,
       "tags": ["agent", "tracker"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_cassian_ruth.svg"
+      },
       "traits": [
         {
           "id": "trait_wild_pursuit",
@@ -374,6 +1009,373 @@
             "kind": "environ_type_in",
             "types": ["wild", "fire"]
           },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "search",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_tiberius_varn",
+      "name": "High Admiral Varn",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 4,
+      "endurance": 5,
+      "intelligence": 3,
+      "leadership": 4,
+      "groundLeadership": 2,
+      "spaceLeadership": 5,
+      "diplomacy": 2,
+      "navigation": 4,
+      "evasion": 2,
+      "eliteOfficer": true,
+      "startsInReserve": false,
+      "tags": ["officer", "admiral"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_tiberius_varn.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_fleet_supremacy",
+          "label": "Fleet Supremacy (+1 Military Combat Shift)",
+          "boostable": false,
+          "trigger": "on_military_combat",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "military_combat_shift",
+              "delta": 1,
+              "appliesTo": "owner_force",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_sylvia_marn",
+      "name": "Prefect Marn",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 2,
+      "endurance": 4,
+      "intelligence": 4,
+      "leadership": 3,
+      "groundLeadership": 2,
+      "spaceLeadership": 2,
+      "diplomacy": 4,
+      "navigation": 2,
+      "evasion": 2,
+      "eliteOfficer": false,
+      "startsInReserve": false,
+      "tags": ["governor", "diplomat"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_sylvia_marn.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_provincial_mandate",
+          "label": "Provincial Mandate (+1 Diplomacy Mission Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["D"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["D"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_gideon_khor",
+      "name": "Colonel Khor",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 6,
+      "endurance": 5,
+      "intelligence": 2,
+      "leadership": 4,
+      "groundLeadership": 5,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 2,
+      "eliteOfficer": true,
+      "startsInReserve": false,
+      "tags": ["officer", "assault"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_gideon_khor.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_shock_assault",
+          "label": "Shock Assault (+1 Military Combat Shift)",
+          "boostable": false,
+          "trigger": "on_military_combat",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "military_combat_shift",
+              "delta": 1,
+              "appliesTo": "owner_force",
+              "duration": "combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_nadia_crane",
+      "name": "Hunter-Agent Crane",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 6,
+      "endurance": 4,
+      "intelligence": 4,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 3,
+      "evasion": 4,
+      "eliteOfficer": false,
+      "startsInReserve": true,
+      "tags": ["agent", "assassin"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_nadia_crane.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_sanction_hunter",
+          "label": "Sanction Hunter (+1 Sanction Target Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["A"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["A"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_octavius_greene",
+      "name": "Grand Marshal Greene",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 5,
+      "endurance": 5,
+      "intelligence": 4,
+      "leadership": 5,
+      "groundLeadership": 5,
+      "spaceLeadership": 4,
+      "diplomacy": 3,
+      "navigation": 3,
+      "evasion": 2,
+      "eliteOfficer": true,
+      "startsInReserve": false,
+      "tags": ["officer", "supreme_commander"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_octavius_greene.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_theater_coordination",
+          "label": "Theater Coordination (+1 Leadership)",
+          "boostable": false,
+          "trigger": "passive",
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "leadership",
+              "delta": 1,
+              "appliesTo": "owner",
+              "duration": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_beatrice_lor",
+      "name": "Director Lor",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 3,
+      "endurance": 4,
+      "intelligence": 5,
+      "leadership": 3,
+      "groundLeadership": 2,
+      "spaceLeadership": 2,
+      "diplomacy": 2,
+      "navigation": 2,
+      "evasion": 3,
+      "eliteOfficer": true,
+      "startsInReserve": false,
+      "tags": ["inquisitor", "isd_chief"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_beatrice_lor.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_isd_dragnet",
+          "label": "ISD Dragnet (+1 Surveillance & Inquiry Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["I", "Q"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["I", "Q"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_darius_kane",
+      "name": "Admiral Kane",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 4,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 4,
+      "groundLeadership": 2,
+      "spaceLeadership": 5,
+      "diplomacy": 1,
+      "navigation": 4,
+      "evasion": 2,
+      "eliteOfficer": true,
+      "startsInReserve": true,
+      "tags": ["officer", "admiral"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_darius_kane.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_orbital_barrage",
+          "label": "Orbital Barrage (+1 Orbital Strike Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["J"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["J"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_valeria_sorn",
+      "name": "Envoy Sorn",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 2,
+      "endurance": 3,
+      "intelligence": 4,
+      "leadership": 2,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 5,
+      "navigation": 2,
+      "evasion": 3,
+      "eliteOfficer": false,
+      "startsInReserve": true,
+      "tags": ["diplomat", "royalty"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_valeria_sorn.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_directorate_envoy",
+          "label": "Directorate Envoy (+1 Diplomacy & Sovereign Draw)",
+          "boostable": true,
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": ["D", "E"]
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": ["D", "E"],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmd_lorenz_falk",
+      "name": "Major Falk",
+      "role": "hegemony",
+      "characterClass": "commander",
+      "combat": 5,
+      "endurance": 4,
+      "intelligence": 3,
+      "leadership": 3,
+      "groundLeadership": 3,
+      "spaceLeadership": 2,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 2,
+      "eliteOfficer": false,
+      "startsInReserve": true,
+      "tags": ["officer", "garrison"],
+      "assetRefs": {
+        "portrait": "assets/portraits/portrait_cmd_lorenz_falk.svg"
+      },
+      "traits": [
+        {
+          "id": "trait_frontier_enforcer",
+          "label": "Frontier Enforcer (+1 Search)",
+          "boostable": true,
+          "trigger": "on_search_attempt",
           "effects": [
             {
               "kind": "modify_stat",

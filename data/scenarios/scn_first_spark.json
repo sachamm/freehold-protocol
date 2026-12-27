@@ -110,6 +110,9 @@
           "targetRole": "insurgent",
           "count": "all"
         }
+      },
+      "assetRefs": {
+        "scenarioMap": "assets/maps/map_sys_kestrel_reach.svg"
       }
     }
   ]

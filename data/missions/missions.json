@@ -9,6 +9,14 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_S.svg"
+      },
       "assignPrerequisites": [
         {
           "kind": "any_of",
@@ -90,6 +98,14 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_S.svg"
+      },
       "assignPrerequisites": [
         {
           "kind": "any_of",
@@ -171,6 +187,14 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "diplomacy",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_D.svg"
+      },
       "assignPrerequisites": [
         { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] }
       ],
@@ -196,6 +220,14 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "diplomacy",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_D.svg"
+      },
       "assignPrerequisites": [
         { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] }
       ],
@@ -221,6 +253,14 @@
       "minLetters": 1,
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "leadership",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_R_start.svg"
+      },
       "assignPrerequisites": [
         {
           "kind": "all_of",
@@ -255,6 +295,14 @@
       "minLetters": 2,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "diplomacy",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_R_stop.svg"
+      },
       "assignPrerequisites": [
         { "kind": "planet_control_state", "states": ["rebellion", "insurgent_controlled"] }
       ],
@@ -273,6 +321,14 @@
       "minLetters": 1,
       "maxLetters": 4,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "leadership",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_C.svg"
+      },
       "assignPrerequisites": [
         { "kind": "has_coup_rating", "expected": true },
         { "kind": "has_coup_marker", "expected": false },
@@ -308,6 +364,14 @@
       "minLetters": 1,
       "maxLetters": 4,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "leadership",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_C.svg"
+      },
       "assignPrerequisites": [
         { "kind": "has_coup_rating", "expected": true },
         { "kind": "has_coup_marker", "expected": false },
@@ -337,6 +401,14 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_I.svg"
+      },
       "assignPrerequisites": [
         {
           "kind": "any_of",
@@ -373,6 +445,14 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_I.svg"
+      },
       "assignPrerequisites": [
         {
           "kind": "any_of",
@@ -409,6 +489,14 @@
       "minLetters": 1,
       "maxLetters": 4,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "combat",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_F.svg"
+      },
       "assignPrerequisites": [
         { "kind": "friendly_prisoner_present", "scope": "environ" }
       ],
@@ -430,6 +518,14 @@
       "minLetters": 1,
       "maxLetters": 4,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "combat",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_F.svg"
+      },
       "assignPrerequisites": [
         { "kind": "friendly_prisoner_present", "scope": "environ" }
       ],
@@ -451,6 +547,14 @@
       "minLetters": 1,
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_A.svg"
+      },
       "assignPrerequisites": [
         { "kind": "detected_enemy_operative_present", "scope": "environ" }
       ],
@@ -486,6 +590,14 @@
       "minLetters": 1,
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_A.svg"
+      },
       "assignPrerequisites": [
         { "kind": "detected_enemy_operative_present", "scope": "environ" }
       ],
@@ -521,6 +633,14 @@
       "minLetters": 1,
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "leadership",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_B.svg"
+      },
       "assignPrerequisites": [
         { "kind": "friendly_camp_in_environ", "expected": false },
         { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] },
@@ -545,6 +665,14 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "leadership",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_T.svg"
+      },
       "assignPrerequisites": [
         { "kind": "enemy_present_in_environ", "unitKind": "military" }
       ],
@@ -592,6 +720,14 @@
       "minLetters": 1,
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "diplomacy",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_G.svg"
+      },
       "assignPrerequisites": [
         {
           "kind": "all_of",
@@ -622,6 +758,14 @@
       "minLetters": 1,
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "diplomacy",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_G.svg"
+      },
       "assignPrerequisites": [
         {
           "kind": "all_of",
@@ -652,6 +796,14 @@
       "minLetters": 1,
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "assetRefs": {
+        "icon": "assets/icons/mission_P.svg"
+      },
       "assignPrerequisites": [
         { "kind": "possession_deck_nonempty" }
       ],
@@ -660,6 +812,227 @@
         "1": [{ "kind": "acquire_possession", "count": 1 }]
       },
       "availableTiers": ["star_system", "province", "galactic"]
+    },
+    {
+      "id": "mis_fp_summon_sovereign_insurgent",
+      "code": "E",
+      "role": "insurgent",
+      "name": "Summon Sovereign",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "diplomacy",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_E.svg"
+      },
+      "assignPrerequisites": [
+        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion", "insurgent_controlled", "rebellion_stopped"] }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          { "kind": "max_group_stat", "stat": "diplomacy", "coefficient": 1 },
+          { "kind": "extra_operatives", "coefficient": 1 }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [{ "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false }],
+        "2": [
+          { "kind": "shift_loyalty", "delta": 2, "direction": "toward_actor", "allowTriggerRebellion": false },
+          { "kind": "record_popular_surge" }
+        ]
+      },
+      "availableTiers": ["province", "galactic"]
+    },
+    {
+      "id": "mis_fp_summon_sovereign_hegemony",
+      "code": "E",
+      "role": "hegemony",
+      "name": "Charter Envoy",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "environ_size",
+      "checkAttribute": "diplomacy",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_E.svg"
+      },
+      "assignPrerequisites": [
+        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion", "rebellion_stopped"] }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          { "kind": "max_group_stat", "stat": "diplomacy", "coefficient": 1 },
+          { "kind": "extra_operatives", "coefficient": 1 }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [{ "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false }],
+        "2": [{ "kind": "shift_loyalty", "delta": 2, "direction": "toward_actor", "allowTriggerRebellion": false }]
+      },
+      "availableTiers": ["province", "galactic"]
+    },
+    {
+      "id": "mis_fp_resource_heist_insurgent",
+      "code": "H",
+      "role": "insurgent",
+      "name": "Resource Theft",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "bonus_only",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_H.svg"
+      },
+      "assignPrerequisites": [
+        { "kind": "planet_controlled_by", "controller": "opponent" }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 },
+          { "kind": "extra_operatives", "coefficient": 1 }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [{ "kind": "acquire_possession", "count": 1 }],
+        "2": [
+          { "kind": "acquire_possession", "count": 1 },
+          { "kind": "set_intel_objective" }
+        ]
+      },
+      "availableTiers": ["province", "galactic"]
+    },
+    {
+      "id": "mis_fp_orbital_strike_hegemony",
+      "code": "J",
+      "role": "hegemony",
+      "name": "Orbital Strike",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "alternate_draw",
+      "checkAttribute": "spaceLeadership",
+      "triggersRebellionOnAbort": true,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_J.svg"
+      },
+      "assignPrerequisites": [
+        { "kind": "enemy_present_in_environ", "unitKind": "military" }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          { "kind": "max_group_stat", "stat": "leadership", "coefficient": 1 }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "eliminate_enemy_units",
+            "maxUnits": 1,
+            "targetScope": "environ",
+            "chooser": "phasing"
+          }
+        ],
+        "2": [
+          {
+            "kind": "eliminate_enemy_units",
+            "maxUnits": 2,
+            "targetScope": "environ",
+            "chooser": "phasing"
+          }
+        ]
+      },
+      "availableTiers": ["province", "galactic"]
+    },
+    {
+      "id": "mis_fp_special_quest_insurgent",
+      "code": "Q",
+      "role": "insurgent",
+      "name": "Special Quest",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "direct_check",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_Q.svg"
+      },
+      "assignPrerequisites": [
+        { "kind": "actor_role", "role": "insurgent" }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [{ "kind": "set_intel_objective" }],
+        "2": [
+          { "kind": "set_intel_objective" },
+          { "kind": "acquire_possession", "count": 1 }
+        ]
+      },
+      "availableTiers": ["province", "galactic"]
+    },
+    {
+      "id": "mis_fp_question_prisoner_hegemony",
+      "code": "Q",
+      "role": "hegemony",
+      "name": "Question Prisoner",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "direct_check",
+      "checkAttribute": "intelligence",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": true,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_Q.svg"
+      },
+      "assignPrerequisites": [
+        { "kind": "actor_role", "role": "hegemony" }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [{ "kind": "set_intel_objective" }],
+        "2": [
+          { "kind": "set_intel_objective" },
+          { "kind": "detect_operatives", "scope": "enemy_on_planet" }
+        ]
+      },
+      "availableTiers": ["province", "galactic"]
     }
   ]
 }

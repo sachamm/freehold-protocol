@@ -3,6 +3,10 @@
     {
       "id": "pos_arc_carbine",
       "name": "Arc Carbine",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_arc_carbine.svg" },
       "classificationByProfile": {
         "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -28,6 +32,10 @@
     {
       "id": "pos_pulse_sabre",
       "name": "Pulse Sabre",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_pulse_sabre.svg" },
       "classificationByProfile": {
         "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -54,6 +62,10 @@
     {
       "id": "pos_monowire_garrote",
       "name": "Monowire Garrote",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_monowire_garrote.svg" },
       "classificationByProfile": {
         "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -98,6 +110,10 @@
     {
       "id": "pos_breach_charges",
       "name": "Breach Charges",
+      "lifecycleMode": "expended_to_pool",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_breach_charges.svg" },
       "classificationByProfile": {
         "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -146,6 +162,10 @@
     {
       "id": "pos_needle_pistol",
       "name": "Needle Pistol",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_needle_pistol.svg" },
       "classificationByProfile": {
         "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -186,6 +206,10 @@
     {
       "id": "pos_stasis_bolas",
       "name": "Stasis Bolas",
+      "lifecycleMode": "expended_to_pool",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_stasis_bolas.svg" },
       "classificationByProfile": {
         "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -215,6 +239,11 @@
     {
       "id": "pos_thermal_lance",
       "name": "Thermal Lance",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_thermal_lance.svg" },
       "classificationByProfile": {
         "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -246,6 +275,11 @@
     {
       "id": "pos_disruptor_rifle",
       "name": "Disruptor Rifle",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_disruptor_rifle.svg" },
       "classificationByProfile": {
         "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -301,6 +335,12 @@
     {
       "id": "pos_orbital_relay_slate",
       "name": "Orbital Relay Slate",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "orbitalSecretDetection": true,
+      "assetRefs": { "icon": "assets/icons/pos_orbital_relay_slate.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -351,6 +391,11 @@
     {
       "id": "pos_signal_scrambler",
       "name": "Signal Scrambler",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_signal_scrambler.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -383,6 +428,11 @@
     {
       "id": "pos_pdb_spoof_beacon",
       "name": "PDB Spoof Beacon",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_pdb_spoof_beacon.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -413,6 +463,10 @@
     {
       "id": "pos_forged_transit_charter",
       "name": "Forged Transit Charter",
+      "lifecycleMode": "expended_to_pool",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_forged_transit_charter.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -438,6 +492,10 @@
     {
       "id": "pos_cipher_key_matrix",
       "name": "Cipher Key Matrix",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_cipher_key_matrix.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -463,6 +521,10 @@
     {
       "id": "pos_med_nanokit",
       "name": "Med-Nanokit",
+      "lifecycleMode": "expended_to_pool",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_med_nanokit.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -491,6 +553,10 @@
     {
       "id": "pos_field_rig_toolkit",
       "name": "Field Rig Toolkit",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_field_rig_toolkit.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -518,6 +584,10 @@
     {
       "id": "pos_chameleon_cloak",
       "name": "Chameleon Cloak",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_chameleon_cloak.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -544,6 +614,10 @@
     {
       "id": "pos_holo_signet",
       "name": "Holo-Signet",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_holo_signet.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -569,6 +643,10 @@
     {
       "id": "pos_flash_charge",
       "name": "Flash Charge",
+      "lifecycleMode": "expended_to_pool",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_flash_charge.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -596,6 +674,11 @@
     {
       "id": "pos_archive_decryptor",
       "name": "Archive Decryptor",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_archive_decryptor.svg" },
       "classificationByProfile": {
         "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
         "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
@@ -625,6 +708,10 @@
     {
       "id": "pos_kestrel_hound",
       "name": "Kestrel Hound",
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
+      "nonRepairable": false,
+      "assetRefs": { "icon": "assets/icons/pos_kestrel_hound.svg" },
       "classificationByProfile": {
         "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
         "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
@@ -666,6 +753,11 @@
     {
       "id": "pos_clockwork_courier",
       "name": "Clockwork Courier",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_clockwork_courier.svg" },
       "classificationByProfile": {
         "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
         "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
@@ -699,6 +791,11 @@
     {
       "id": "pos_velari_wayfinder_drone",
       "name": "Velari Wayfinder Drone",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_velari_wayfinder_drone.svg" },
       "classificationByProfile": {
         "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
         "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
@@ -730,6 +827,11 @@
     {
       "id": "pos_syrani_scribe_automaton",
       "name": "Syrani Scribe Automaton",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_syrani_scribe_automaton.svg" },
       "classificationByProfile": {
         "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
         "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
@@ -761,6 +863,11 @@
     {
       "id": "pos_pelagic_scout_probe",
       "name": "Pelagic Scout Probe",
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
+      "nonRepairable": false,
+      "repairCost": 1,
+      "assetRefs": { "icon": "assets/icons/pos_pelagic_scout_probe.svg" },
       "classificationByProfile": {
         "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
         "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
@@ -798,7 +905,13 @@
       "role": "insurgent",
       "maneuver": 4,
       "passengers": 6,
-      "ownerOperativeId": "op_talia_voss"
+      "shields": 1,
+      "offense": 1,
+      "factionRestricted": false,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
+      "ownerOperativeId": "op_talia_voss",
+      "assetRefs": { "icon": "assets/icons/trp_glass_wren.svg" }
     },
     {
       "id": "trp_cinder_dart",
@@ -806,7 +919,13 @@
       "role": "insurgent",
       "maneuver": 5,
       "passengers": 4,
-      "ownerOperativeId": "op_bren_kalloway"
+      "shields": 1,
+      "offense": 2,
+      "factionRestricted": false,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
+      "ownerOperativeId": "op_bren_kalloway",
+      "assetRefs": { "icon": "assets/icons/trp_cinder_dart.svg" }
     },
     {
       "id": "trp_salt_needle",
@@ -814,8 +933,14 @@
       "role": "insurgent",
       "maneuver": 3,
       "passengers": 6,
+      "shields": 2,
+      "offense": 1,
+      "factionRestricted": false,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
       "ownerOperativeId": "op_mira_solen",
-      "tags": ["amphibious"]
+      "tags": ["amphibious"],
+      "assetRefs": { "icon": "assets/icons/trp_salt_needle.svg" }
     },
     {
       "id": "trp_velar_kite",
@@ -823,8 +948,14 @@
       "role": "insurgent",
       "maneuver": 4,
       "passengers": 5,
+      "shields": 2,
+      "offense": 1,
+      "factionRestricted": false,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
       "ownerOperativeId": "op_corin_hale",
-      "tags": ["navigator_yacht"]
+      "tags": ["navigator_yacht"],
+      "assetRefs": { "icon": "assets/icons/trp_velar_kite.svg" }
     },
     {
       "id": "trp_amber_lark",
@@ -832,7 +963,14 @@
       "role": "insurgent",
       "maneuver": 3,
       "passengers": 10,
-      "tags": ["blockade_runner"]
+      "shields": 2,
+      "offense": 2,
+      "factionRestricted": false,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
+      "ownerOperativeId": "op_joren_vel",
+      "tags": ["blockade_runner"],
+      "assetRefs": { "icon": "assets/icons/trp_amber_lark.svg" }
     },
     {
       "id": "trp_ghost_skiff",
@@ -840,8 +978,15 @@
       "role": "insurgent",
       "maneuver": 6,
       "passengers": 4,
+      "shields": 1,
+      "offense": 1,
       "ignorePilotNavCap": true,
-      "tags": ["prototype", "non_repairable"]
+      "factionRestricted": false,
+      "nonRepairable": true,
+      "genericHegemonyPool": false,
+      "ownerOperativeId": "op_orla_venn",
+      "tags": ["prototype", "non_repairable"],
+      "assetRefs": { "icon": "assets/icons/trp_ghost_skiff.svg" }
     },
     {
       "id": "trp_iron_sparrow",
@@ -849,7 +994,14 @@
       "role": "insurgent",
       "maneuver": 2,
       "passengers": 8,
-      "tags": ["freighter"]
+      "shields": 3,
+      "offense": 1,
+      "factionRestricted": false,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
+      "ownerOperativeId": "op_nyla_korr",
+      "tags": ["freighter"],
+      "assetRefs": { "icon": "assets/icons/trp_iron_sparrow.svg" }
     },
     {
       "id": "trp_drifter_crow",
@@ -857,7 +1009,14 @@
       "role": "insurgent",
       "maneuver": 4,
       "passengers": 6,
-      "tags": ["sloop"]
+      "shields": 2,
+      "offense": 2,
+      "factionRestricted": false,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
+      "ownerOperativeId": "op_soren_krell",
+      "tags": ["sloop"],
+      "assetRefs": { "icon": "assets/icons/trp_drifter_crow.svg" }
     },
     {
       "id": "trp_dir_courier_alpha",
@@ -865,7 +1024,13 @@
       "role": "hegemony",
       "maneuver": 4,
       "passengers": 4,
-      "exclusivePilotId": "cmd_marcus_halden"
+      "shields": 2,
+      "offense": 2,
+      "factionRestricted": true,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
+      "exclusivePilotId": "cmd_marcus_halden",
+      "assetRefs": { "icon": "assets/icons/trp_dir_courier_alpha.svg" }
     },
     {
       "id": "trp_dir_inquisitor_yacht",
@@ -873,7 +1038,13 @@
       "role": "hegemony",
       "maneuver": 3,
       "passengers": 5,
-      "exclusivePilotId": "cmd_veronica_kess"
+      "shields": 3,
+      "offense": 2,
+      "factionRestricted": true,
+      "nonRepairable": false,
+      "genericHegemonyPool": false,
+      "exclusivePilotId": "cmd_veronica_kess",
+      "assetRefs": { "icon": "assets/icons/trp_dir_inquisitor_yacht.svg" }
     },
     {
       "id": "trp_dir_pool_cutter",
@@ -881,7 +1052,13 @@
       "role": "hegemony",
       "maneuver": 3,
       "passengers": 4,
-      "reusableReplacementPool": true
+      "shields": 2,
+      "offense": 1,
+      "factionRestricted": true,
+      "nonRepairable": false,
+      "genericHegemonyPool": true,
+      "reusableReplacementPool": true,
+      "assetRefs": { "icon": "assets/icons/trp_dir_pool_cutter.svg" }
     },
     {
       "id": "trp_dir_pool_shuttle",
@@ -889,7 +1066,13 @@
       "role": "hegemony",
       "maneuver": 2,
       "passengers": 6,
-      "reusableReplacementPool": true
+      "shields": 1,
+      "offense": 1,
+      "factionRestricted": true,
+      "nonRepairable": false,
+      "genericHegemonyPool": true,
+      "reusableReplacementPool": true,
+      "assetRefs": { "icon": "assets/icons/trp_dir_pool_shuttle.svg" }
     }
   ]
 }
