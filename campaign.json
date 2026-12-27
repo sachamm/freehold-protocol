@@ -1,10 +1,10 @@
 {
-  "schemaVersion": "0.1.0",
+  "schemaVersion": "0.2.0",
   "id": "freehold-protocol",
   "name": "Freehold Protocol",
   "subtitle": "Freehold Compact Insurgency Campaign for Starcell Engine",
-  "version": "0.1.0",
-  "engineVersion": "^0.1.0",
+  "version": "0.2.0",
+  "engineVersion": ">=0.2.0-alpha.1 <1.0.0",
   "license": "MIT",
   "description": "An original Insurgent-focused asymmetric galactic campaign for the Freehold Compact in Starcell Engine.",
   "defaultPlayerRole": "insurgent",

@@ -3,6 +3,18 @@
     {
       "id": "sys_kestrel_reach",
       "name": "Kestrel Reach",
+      "provinceId": "prov_rim_corridor",
+      "coordinates": { "x": 12, "y": 24 },
+      "hqForbidden": false,
+      "assetRefs": {
+        "systemMap": "assets/maps/map_sys_kestrel_reach.svg"
+      },
+      "spaceRoutes": [
+        { "toSystemId": "sys_cinder_ford", "jumpDistance": 1, "hazardModifier": 0 },
+        { "toSystemId": "sys_brine_gate", "jumpDistance": 1, "hazardModifier": 0 },
+        { "toSystemId": "sys_talon_drift", "jumpDistance": 1, "hazardModifier": 1 },
+        { "toSystemId": "sys_marrow_bend", "jumpDistance": 2, "hazardModifier": 1 }
+      ],
       "planets": [
         {
           "id": "pln_kestrel_prime",
@@ -10,6 +22,11 @@
           "earlyStart": 0,
           "lateStart": -1,
           "defaultPdbLevel": 1,
+          "orbitBoxId": "orb_kestrel_prime",
+          "taxValue": 3,
+          "forcePointValue": 2,
+          "starFaringPopulations": ["pol_velari", "pol_korran"],
+          "secretEligible": true,
           "environs": [
             {
               "id": "env_kestrel_spire",
@@ -20,7 +37,11 @@
               "resourceRating": 3,
               "coupRating": 2,
               "speciesTags": ["pop_free_stevedores"],
-              "creatureId": null
+              "creatureId": null,
+              "hidingCapacity": 4,
+              "searchModifier": 0,
+              "isHqEligible": true,
+              "localPopulaceProfileId": "pop_free_stevedores"
             },
             {
               "id": "env_kestrel_yard",
@@ -31,7 +52,11 @@
               "resourceRating": 2,
               "coupRating": 1,
               "speciesTags": ["pop_free_stevedores"],
-              "creatureId": null
+              "creatureId": null,
+              "hidingCapacity": 3,
+              "searchModifier": 0,
+              "isHqEligible": true,
+              "localPopulaceProfileId": "pop_free_stevedores"
             },
             {
               "id": "env_kestrel_vault",
@@ -42,7 +67,11 @@
               "resourceRating": 2,
               "coupRating": 2,
               "speciesTags": ["pop_free_stevedores"],
-              "creatureId": null
+              "creatureId": null,
+              "hidingCapacity": 2,
+              "searchModifier": 1,
+              "isHqEligible": false,
+              "localPopulaceProfileId": "pop_free_stevedores"
             }
           ]
         },
@@ -53,6 +82,11 @@
           "lateStart": -2,
           "lateStartInsurgentControlled": true,
           "defaultPdbLevel": 0,
+          "orbitBoxId": "orb_verdigris",
+          "taxValue": 2,
+          "forcePointValue": 2,
+          "starFaringPopulations": ["pol_korran"],
+          "secretEligible": true,
           "environs": [
             {
               "id": "env_verdigris_dock",
@@ -63,7 +97,11 @@
               "resourceRating": 2,
               "coupRating": 1,
               "speciesTags": ["pop_canopy_foragers"],
-              "creatureId": null
+              "creatureId": null,
+              "hidingCapacity": 3,
+              "searchModifier": 0,
+              "isHqEligible": true,
+              "localPopulaceProfileId": "pop_canopy_foragers"
             },
             {
               "id": "env_verdigris_fen",
@@ -74,7 +112,11 @@
               "resourceRating": 2,
               "coupRating": null,
               "speciesTags": ["pop_canopy_foragers"],
-              "creatureId": "cr_thornmaw_matriarch"
+              "creatureId": "cr_thornmaw_matriarch",
+              "hidingCapacity": 5,
+              "searchModifier": -1,
+              "isHqEligible": true,
+              "localPopulaceProfileId": "pop_canopy_foragers"
             },
             {
               "id": "env_verdigris_basin",
@@ -85,7 +127,11 @@
               "resourceRating": 1,
               "coupRating": null,
               "speciesTags": ["pop_canopy_foragers"],
-              "creatureId": null
+              "creatureId": null,
+              "hidingCapacity": 4,
+              "searchModifier": -1,
+              "isHqEligible": true,
+              "localPopulaceProfileId": "pop_canopy_foragers"
             }
           ]
         },
@@ -95,6 +141,11 @@
           "earlyStart": 1,
           "lateStart": 0,
           "defaultPdbLevel": 0,
+          "orbitBoxId": "orb_thalassa_iv",
+          "taxValue": 2,
+          "forcePointValue": 1,
+          "starFaringPopulations": ["pol_tethyan"],
+          "secretEligible": true,
           "environs": [
             {
               "id": "env_thalassa_rig",
@@ -105,7 +156,11 @@
               "resourceRating": 3,
               "coupRating": 1,
               "speciesTags": ["pop_pelagic_divers"],
-              "creatureId": null
+              "creatureId": null,
+              "hidingCapacity": 3,
+              "searchModifier": 0,
+              "isHqEligible": true,
+              "localPopulaceProfileId": "pop_pelagic_divers"
             },
             {
               "id": "env_thalassa_reef",
@@ -116,7 +171,11 @@
               "resourceRating": 1,
               "coupRating": null,
               "speciesTags": ["pop_pelagic_divers"],
-              "creatureId": null
+              "creatureId": null,
+              "hidingCapacity": 4,
+              "searchModifier": -1,
+              "isHqEligible": true,
+              "localPopulaceProfileId": "pop_pelagic_divers"
             },
             {
               "id": "env_thalassa_citadel",
@@ -127,7 +186,11 @@
               "resourceRating": 1,
               "coupRating": 1,
               "speciesTags": ["pop_pelagic_divers"],
-              "creatureId": null
+              "creatureId": null,
+              "hidingCapacity": 2,
+              "searchModifier": 1,
+              "isHqEligible": false,
+              "localPopulaceProfileId": "pop_pelagic_divers"
             }
           ]
         }

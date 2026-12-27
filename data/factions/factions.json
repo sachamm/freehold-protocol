@@ -4,19 +4,20 @@
       "role": "insurgent",
       "name": "The Freehold Compact",
       "pdbRepairParity": "odd",
+      "resourceCap": 199,
       "unitPoolLimits": {
-        "unit_ins_uprising_militia": 6,
-        "unit_ins_canopy_militia": 4,
-        "unit_ins_pelagic_militia": 4,
-        "unit_ins_vault_militia": 4,
-        "unit_ins_badlands_militia": 4,
-        "unit_ins_crag_militia": 4,
-        "unit_ins_civic_cell": 4,
-        "unit_ins_frontier_rangers": 4,
-        "unit_ins_raider_corvette": 3,
-        "unit_ins_blockade_runner": 3,
-        "unit_ins_compact_commandos": 2,
-        "unit_ins_badlands_raiders": 3
+        "unit_ins_uprising_militia": 12,
+        "unit_ins_canopy_militia": 8,
+        "unit_ins_pelagic_militia": 8,
+        "unit_ins_vault_militia": 8,
+        "unit_ins_badlands_militia": 8,
+        "unit_ins_crag_militia": 8,
+        "unit_ins_civic_cell": 8,
+        "unit_ins_frontier_rangers": 8,
+        "unit_ins_raider_corvette": 6,
+        "unit_ins_blockade_runner": 6,
+        "unit_ins_compact_commandos": 4,
+        "unit_ins_badlands_raiders": 6
       },
       "loyaltyLabels": {
         "-2": "Unrest",
@@ -39,18 +40,32 @@
       "theme": {
         "primaryHex": "#F0A43A",
         "accentHex": "#F2B94B"
-      }
+      },
+      "assetRefs": {
+        "crest": "assets/icons/crest_freehold_compact.svg",
+        "themeTokens": "assets/ui/theme-tokens.json"
+      },
+      "aiPersonalityPresets": [
+        "shadow_cell",
+        "mass_uprising",
+        "strike_vanguard"
+      ]
     },
     {
       "role": "hegemony",
       "name": "The Sovereign Directorate",
       "pdbRepairParity": "even",
+      "resourceCap": 99,
       "unitPoolLimits": {
-        "unit_heg_militia": 12,
-        "unit_heg_patrol_corvette": 6,
-        "unit_heg_line_regiment": 6,
-        "unit_heg_isd_hunters": 4,
-        "unit_heg_iron_vanguard": 4
+        "unit_heg_militia": 24,
+        "unit_heg_patrol_corvette": 12,
+        "unit_heg_line_regiment": 14,
+        "unit_heg_isd_hunters": 8,
+        "unit_heg_iron_vanguard": 8,
+        "unit_heg_carrier_wing": 6,
+        "unit_heg_dreadnought_group": 6,
+        "unit_heg_siege_barrage": 3,
+        "unit_heg_worldbreaker_array": 1
       },
       "loyaltyLabels": {
         "-2": "Unrest",
@@ -62,7 +77,16 @@
       "theme": {
         "primaryHex": "#74B4FF",
         "accentHex": "#C29B57"
-      }
+      },
+      "assetRefs": {
+        "crest": "assets/icons/crest_sovereign_directorate.svg",
+        "themeTokens": "assets/ui/theme-tokens.json"
+      },
+      "aiPersonalityPresets": [
+        "iron_garrison",
+        "hunter_killer",
+        "political_technocrat"
+      ]
     }
   ]
 }

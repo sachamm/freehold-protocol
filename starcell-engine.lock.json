@@ -1,11 +1,11 @@
 {
   "repository": "sachamm/starcell-engine",
   "ref": "main",
-  "commit": "dc89def87dbb86846250aafa26c82a2af4173844",
-  "schemaVersion": "0.1.0",
+  "commit": "e4f05e6ac2d5af7b04fae477a4e4c6a37888dfce",
+  "schemaVersion": "0.2.0",
   "upgradeNotes": [
-    "Phase 1: Pinned at starcell-engine main commit dc89def (schemaVersion 0.1.0) with paths.possessions enabled in campaign.json.",
-    "Phase 2-3: Re-pin to starcell-engine Province/Galactic rules and dual-side AI Arena release tags as Scenarios 1-3 and tests/balance/*.json are authored.",
+    "Phase 2 Foundation: Pinned at starcell-engine main commit e4f05e6ac2d5af7b04fae477a4e4c6a37888dfce (schemaVersion 0.2.0) with full 4-province/32-system galaxy, expanded rosters, Tier 2-3 scenarios, and thin CI CLI invocations.",
+    "Phase 3-4: Re-pin as starcell-engine Province/Galactic rules engine, dual-side AI Arena, and Phase 4 UI consume the remaining UI chrome and encounter SVGs.",
     "Phase 5 (v1.0.0): Re-pin to starcell-engine@v1.0.0, bump campaign.json to schemaVersion 1.0.0 and engineVersion ^1.0.0, and enable pack-level RemoteGameHost CI verification."
   ]
 }

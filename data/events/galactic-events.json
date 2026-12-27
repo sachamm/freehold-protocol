@@ -1,0 +1,232 @@
+{
+  "galacticEvents": [
+    {
+      "id": "gev_freehold_charter_broadcast",
+      "name": "Charter Broadcast Surge",
+      "targetPhase": "galactic_events",
+      "visibility": "public",
+      "duration": "immediate",
+      "effects": [
+        {
+          "kind": "shift_loyalty",
+          "delta": 1,
+          "direction": "toward_insurgent",
+          "allowTriggerRebellion": false
+        }
+      ]
+    },
+    {
+      "id": "gev_directorate_excise_audit",
+      "name": "Directorate Excise Audit",
+      "targetPhase": "resource_admin",
+      "visibility": "public",
+      "duration": "until_game_turn_end",
+      "effects": [
+        {
+          "kind": "shift_loyalty",
+          "delta": 1,
+          "direction": "toward_insurgent",
+          "allowTriggerRebellion": false
+        }
+      ]
+    },
+    {
+      "id": "gev_admiralty_fleet_review",
+      "name": "Admiralty Fleet Review",
+      "targetPhase": "strategic_assignment",
+      "visibility": "public",
+      "duration": "until_game_turn_end",
+      "effects": [
+        {
+          "kind": "set_pdb_status",
+          "owner": "actor",
+          "status": "up"
+        }
+      ]
+    },
+    {
+      "id": "gev_velari_beacon_outage",
+      "name": "Velari Beacon Outage",
+      "targetPhase": "interplanetary_move",
+      "visibility": "public",
+      "duration": "until_game_turn_end",
+      "effects": [
+        {
+          "kind": "set_mission_phase_flag",
+          "scope": "environ",
+          "flag": "block_enemy_search",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "gev_korran_foundry_strike",
+      "name": "Korran Foundry Strike",
+      "targetPhase": "resource_admin",
+      "visibility": "public",
+      "duration": "immediate",
+      "effects": [
+        {
+          "kind": "record_popular_surge"
+        }
+      ]
+    },
+    {
+      "id": "gev_syrani_archive_leak",
+      "name": "Syrani Archive Leak",
+      "targetPhase": "galactic_events",
+      "visibility": "public",
+      "duration": "immediate",
+      "effects": [
+        {
+          "kind": "set_intel_objective"
+        }
+      ]
+    },
+    {
+      "id": "gev_tethyan_hydro_convoy",
+      "name": "Tethyan Hydro Convoy",
+      "targetPhase": "missions",
+      "visibility": "public",
+      "duration": "until_game_turn_end",
+      "effects": [
+        {
+          "kind": "set_mission_phase_flag",
+          "scope": "environ",
+          "flag": "grant_extra_bonus_draw",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "gev_isd_counter_sweep",
+      "name": "ISD Counter-Sweep Directive",
+      "targetPhase": "opposing_search",
+      "visibility": "public",
+      "duration": "until_game_turn_end",
+      "effects": [
+        {
+          "kind": "detect_operatives",
+          "scope": "enemy_on_planet"
+        }
+      ]
+    },
+    {
+      "id": "gev_meridian_loyalty_parade",
+      "name": "Meridian Loyalty Decree",
+      "targetPhase": "galactic_events",
+      "visibility": "public",
+      "duration": "immediate",
+      "effects": [
+        {
+          "kind": "shift_loyalty",
+          "delta": 1,
+          "direction": "toward_hegemony",
+          "allowTriggerRebellion": false
+        }
+      ]
+    },
+    {
+      "id": "gev_smuggler_corridor_opening",
+      "name": "Smuggler Corridor Opening",
+      "targetPhase": "missions",
+      "visibility": "public",
+      "duration": "immediate",
+      "effects": [
+        {
+          "kind": "acquire_possession",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gev_rimward_garrison_mutiny",
+      "name": "Rimward Garrison Mutiny",
+      "targetPhase": "galactic_events",
+      "visibility": "public",
+      "duration": "immediate",
+      "effects": [
+        {
+          "kind": "eliminate_enemy_units",
+          "maxUnits": 1,
+          "staticMilitiaOnly": true,
+          "targetScope": "planet",
+          "chooser": "random"
+        }
+      ]
+    },
+    {
+      "id": "gev_directorate_atrocity_authorization",
+      "name": "Atrocity Protocol Authorization",
+      "targetPhase": "galactic_events",
+      "visibility": "public",
+      "duration": "permanent",
+      "effects": [
+        {
+          "kind": "shift_loyalty",
+          "delta": 1,
+          "direction": "toward_insurgent",
+          "allowTriggerRebellion": false
+        }
+      ]
+    },
+    {
+      "id": "gev_orbital_grid_calibration",
+      "name": "Orbital Grid Calibration",
+      "targetPhase": "movement_start",
+      "visibility": "public",
+      "duration": "until_game_turn_end",
+      "effects": [
+        {
+          "kind": "modify_pdb_level",
+          "owner": "actor",
+          "delta": 1,
+          "effectiveOnly": true
+        }
+      ]
+    },
+    {
+      "id": "gev_free_port_amnesty",
+      "name": "Free-Port Charter Amnesty",
+      "targetPhase": "missions",
+      "visibility": "public",
+      "duration": "immediate",
+      "effects": [
+        {
+          "kind": "recruit_operative",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gev_censor_gate_lockdown",
+      "name": "Censor Gate Lockdown",
+      "targetPhase": "missions",
+      "visibility": "public",
+      "duration": "until_game_turn_end",
+      "effects": [
+        {
+          "kind": "set_mission_phase_flag",
+          "scope": "environ",
+          "flag": "block_bonus_draws",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "gev_precursor_sensor_storm",
+      "name": "Precursor Sensor Storm",
+      "targetPhase": "opposing_search",
+      "visibility": "public",
+      "duration": "until_game_turn_end",
+      "effects": [
+        {
+          "kind": "set_mission_phase_flag",
+          "scope": "environ",
+          "flag": "block_creatures",
+          "value": true
+        }
+      ]
+    }
+  ]
+}
