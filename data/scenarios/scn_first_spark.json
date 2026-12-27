@@ -1,0 +1,116 @@
+{
+  "scenarios": [
+    {
+      "id": "scn_first_spark",
+      "name": "First Spark",
+      "setupMode": "early_uprising",
+      "ruleset": {
+        "schemaVersion": 1,
+        "tier": "star_system",
+        "baseline": "official_2e",
+        "corrections": {
+          "officialErrata": true,
+          "officialFaq": true,
+          "scannerVsLevel0Mode": "faq_down",
+          "possessionClassification": "faq",
+          "detectionDeclineMode": "mandatory_when_eligible",
+          "sameCardLoyaltyAndRebellion": "strictly_subsequent_draw"
+        },
+        "visibility": {
+          "undetectedOperativeVisibility": "public_untargetable",
+          "possessionCountsVisible": false,
+          "missionAssignmentsVisible": true
+        },
+        "variantFlags": {
+          "keepMobileRevealed": false,
+          "rebellionControlIgnoresPdb": false,
+          "actionResolutionMode": "card_deck"
+        }
+      },
+      "turnLimit": 6,
+      "activeSystemIds": ["sys_kestrel_reach"],
+      "reserveOperativeIds": [
+        "op_dax_morr",
+        "op_sera_kade",
+        "cmd_helena_drake",
+        "cmd_cassian_ruth"
+      ],
+      "startingForces": {
+        "hegemony": {
+          "units": [
+            { "unitTemplateId": "unit_heg_militia", "count": 4 },
+            { "unitTemplateId": "unit_heg_patrol_corvette", "count": 2 },
+            { "unitTemplateId": "unit_heg_line_regiment", "count": 1 }
+          ],
+          "operativeIds": [
+            "cmd_marcus_halden",
+            "cmd_veronica_kess",
+            "cmd_aldrich_vorn"
+          ],
+          "transportIds": [
+            "trp_dir_inquisitor_yacht",
+            "trp_dir_pool_shuttle"
+          ]
+        },
+        "insurgent": {
+          "units": [
+            { "unitTemplateId": "unit_ins_frontier_rangers", "count": 1 }
+          ],
+          "operativeIds": [
+            "op_talia_voss",
+            "op_bren_kalloway",
+            "op_mira_solen",
+            "op_corin_hale",
+            "op_vesper_lin"
+          ],
+          "transportIds": [
+            "trp_glass_wren",
+            "trp_cinder_dart"
+          ],
+          "possessionIds": [
+            "pos_arc_carbine",
+            "pos_pdb_spoof_beacon",
+            "pos_holo_signet",
+            "pos_med_nanokit"
+          ]
+        }
+      },
+      "reinforcements": [
+        {
+          "id": "reinf_heg_rebellion_response",
+          "role": "hegemony",
+          "trigger": {
+            "kind": "on_planet_enters_rebellion",
+            "countPerOccurrence": 1
+          },
+          "unitTemplateId": "unit_heg_patrol_corvette",
+          "count": 1
+        }
+      ],
+      "victorySchedule": {
+        "vpThreshold": 8,
+        "insurgentControlledPlanet": 9,
+        "rebellionPlanet": 6,
+        "unrestNonRebellionPlanet": 3,
+        "patrioticPlanet": -2,
+        "killedEnemyOperative": 1,
+        "killedFriendlyOperative": -1,
+        "capturedEnemyOperative": 2,
+        "capturedFriendlyOperative": -2,
+        "insurgentIntelObjective": 1,
+        "hegemonyIntelObjective": -1
+      },
+      "instantVictory": {
+        "insurgent": {
+          "kind": "all_planets_controlled",
+          "role": "insurgent"
+        },
+        "hegemony": {
+          "kind": "min_operatives_neutralized",
+          "targetRole": "insurgent",
+          "count": "all"
+        }
+      }
+    }
+  ]
+}
