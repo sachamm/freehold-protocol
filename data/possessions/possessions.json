@@ -603,7 +603,7 @@
       "modes": [
         {
           "id": "mode_archive_decryptor_trap",
-          "label": "Bypass Countermeasures (Ignore First Trap Event)",
+          "label": "Bypass Countermeasures (Ignore First Security Drone Event)",
           "trigger": "on_action_card_drawn",
           "durability": {
             "kind": "breakdown",
@@ -615,7 +615,7 @@
           "effects": [
             {
               "kind": "ignore_event",
-              "eventTags": ["trap", "archive_hazard"],
+              "eventTags": ["security_drones"],
               "uses": "first"
             }
           ]
