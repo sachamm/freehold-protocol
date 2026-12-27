@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Checkout freehold-protocol
         uses: actions/checkout@v4
+        with:
+          path: campaign
 
       - name: Setup Node.js 22
         uses: actions/setup-node@v4
@@ -26,10 +28,10 @@ jobs:
           node-version: "22"
 
       - name: Repo boundary check (R2 — zero executable JS/TS files)
+        working-directory: campaign
         run: |
           violations="$(find . \
             -path './.git' -prune -o \
-            -path './.ci' -prune -o \
             -path './node_modules' -prune -o \
             -type f \( -iname '*.js' -o -iname '*.ts' -o -iname '*.mjs' -o -iname '*.cjs' -o -iname '*.mts' -o -iname '*.cts' \) -print)"
           if [ -n "$violations" ]; then
@@ -41,6 +43,7 @@ jobs:
 
       - name: Read pinned starcell-engine lockfile
         id: engine-lock
+        working-directory: campaign
         run: |
           node -e '
             const fs = require("node:fs");
@@ -60,32 +63,32 @@ jobs:
         with:
           repository: ${{ steps.engine-lock.outputs.repository }}
           ref: ${{ steps.engine-lock.outputs.commit }}
-          path: .ci/starcell-engine
+          path: engine
 
       - name: Build pinned starcell-engine
-        working-directory: .ci/starcell-engine
+        working-directory: engine
         run: |
           npm ci
           npm run build
 
       - name: Validate campaign schema & referential integrity
-        working-directory: .ci/starcell-engine
-        run: node dist/scripts/validate-campaign.js "$GITHUB_WORKSPACE"
+        working-directory: engine
+        run: node dist/scripts/validate-campaign.js "$GITHUB_WORKSPACE/campaign"
 
       - name: Clean-room policy check (campaign mode)
-        working-directory: .ci/starcell-engine
-        run: node dist/scripts/check-clean-room.js --mode campaign --target "$GITHUB_WORKSPACE"
+        working-directory: engine
+        run: node dist/scripts/check-clean-room.js --mode campaign --target "$GITHUB_WORKSPACE/campaign"
 
       - name: Static SVG sanitization check
-        working-directory: .ci/starcell-engine
-        run: node dist/scripts/sanitize-svg.js --target "$GITHUB_WORKSPACE"
+        working-directory: engine
+        run: node dist/scripts/sanitize-svg.js --target "$GITHUB_WORKSPACE/campaign"
 
       - name: Asset provenance bijection check
-        working-directory: .ci/starcell-engine
+        working-directory: engine
         # Note: --check-orphans is deferred until Phase 4 UI consumes the 35 non-catalog UI chrome,
         # terrain, status, generic fallback, and encounter SVGs that have no schema assetRefs slot.
-        run: node dist/scripts/check-provenance.js --target "$GITHUB_WORKSPACE"
+        run: node dist/scripts/check-provenance.js --target "$GITHUB_WORKSPACE/campaign"
 
       - name: Action & Galactic Event deck balance check
-        working-directory: .ci/starcell-engine
-        run: node dist/scripts/check-deck-balance.js --target "$GITHUB_WORKSPACE"
+        working-directory: engine
+        run: node dist/scripts/check-deck-balance.js --target "$GITHUB_WORKSPACE/campaign"
