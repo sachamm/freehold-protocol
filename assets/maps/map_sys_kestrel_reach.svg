@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Kestrel Reach Star System Survey Chart">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Kestrel Reach Star System Survey Chart">
   <title>Kestrel Reach Star System Map (sys_kestrel_reach)</title>
   <defs>
     <!-- Grayscale-distinguishable environ category patterns -->
@@ -65,15 +65,15 @@
     <!-- Orbit box clearance ring (+48px => r=96) -->
     <circle cx="600" cy="250" r="64" fill="none" stroke="#74B4FF" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.55"/>
     <!-- 3 equal 120-degree clickable environ wedges -->
-    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_spire" role="button" aria-label="Kestrel Spire (Arcology, Urban)">
+    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_spire" role="button" tabindex="0" aria-label="Kestrel Spire (Arcology, Urban)">
       <title>Kestrel Spire — Arcology Sprawl (env_kestrel_spire)</title>
       <path d="M600,250 L600,202 A48,48 0 0,1 641.57,274 Z" fill="url(#pat-urban)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_yard" role="button" aria-label="Dockyard Nine (Foundry, Urban)">
+    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_yard" role="button" tabindex="0" aria-label="Dockyard Nine (Foundry, Urban)">
       <title>Dockyard Nine — Industrial Foundry (env_kestrel_yard)</title>
       <path d="M600,250 L641.57,274 A48,48 0 0,1 558.43,274 Z" fill="url(#pat-urban)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_vault" role="button" aria-label="High Meridian Vault (Citadel, Special)">
+    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_vault" role="button" tabindex="0" aria-label="High Meridian Vault (Citadel, Special)">
       <title>High Meridian Vault — Highland Citadel (env_kestrel_vault)</title>
       <path d="M600,250 L558.43,274 A48,48 0 0,1 600,202 Z" fill="url(#pat-special)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
@@ -89,15 +89,15 @@
   <g id="pln_verdigris" data-planet-id="pln_verdigris">
     <title>Verdigris (pln_verdigris)</title>
     <circle cx="812.18" cy="522.5" r="64" fill="none" stroke="#4CC38A" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.55"/>
-    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_dock" role="button" aria-label="Timberline Pad (Foundry, Urban)">
+    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_dock" role="button" tabindex="0" aria-label="Timberline Pad (Foundry, Urban)">
       <title>Timberline Pad — Industrial Foundry (env_verdigris_dock)</title>
       <path d="M812.18,522.5 L812.18,474.5 A48,48 0 0,1 853.75,546.5 Z" fill="url(#pat-urban)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_fen" role="button" aria-label="Thornmaw Fen (Canopy, Wild)">
+    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_fen" role="button" tabindex="0" aria-label="Thornmaw Fen (Canopy, Wild)">
       <title>Thornmaw Fen — Deep Canopy (env_verdigris_fen)</title>
       <path d="M812.18,522.5 L853.75,546.5 A48,48 0 0,1 770.61,546.5 Z" fill="url(#pat-wild)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_basin" role="button" aria-label="Rustwater Basin (Badlands, Wild)">
+    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_basin" role="button" tabindex="0" aria-label="Rustwater Basin (Badlands, Wild)">
       <title>Rustwater Basin — Cinder Badlands (env_verdigris_basin)</title>
       <path d="M812.18,522.5 L770.61,546.5 A48,48 0 0,1 812.18,474.5 Z" fill="url(#pat-wild)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
@@ -113,15 +113,15 @@
   <g id="pln_thalassa_iv" data-planet-id="pln_thalassa_iv">
     <title>Thalassa IV (pln_thalassa_iv)</title>
     <circle cx="305.55" cy="570" r="64" fill="none" stroke="#3FA7D6" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.55"/>
-    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_rig" role="button" aria-label="Rig Pelagos (Submerged, Special)">
+    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_rig" role="button" tabindex="0" aria-label="Rig Pelagos (Submerged, Special)">
       <title>Rig Pelagos — Abyssal Trench (env_thalassa_rig)</title>
       <path d="M305.55,570 L305.55,522 A48,48 0 0,1 347.12,594 Z" fill="url(#pat-special)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_reef" role="button" aria-label="Glasskelp Atoll (Canopy, Wild)">
+    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_reef" role="button" tabindex="0" aria-label="Glasskelp Atoll (Canopy, Wild)">
       <title>Glasskelp Atoll — Deep Canopy (env_thalassa_reef)</title>
       <path d="M305.55,570 L347.12,594 A48,48 0 0,1 263.98,594 Z" fill="url(#pat-wild)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_citadel" role="button" aria-label="Watchtower Crag (Citadel, Special)">
+    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_citadel" role="button" tabindex="0" aria-label="Watchtower Crag (Citadel, Special)">
       <title>Watchtower Crag — Highland Citadel (env_thalassa_citadel)</title>
       <path d="M305.55,570 L263.98,594 A48,48 0 0,1 305.55,522 Z" fill="url(#pat-special)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
@@ -135,7 +135,7 @@
 
   <!-- Survey-Plate Title Cartouche -->
   <g>
-    <rect x="36" y="34" width="268" height="58" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5"/>
+    <rect x="36" y="34" width="336" height="58" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5"/>
     <text x="52" y="59" fill="#EDF2F5" font-family="sans-serif" font-size="15" font-weight="bold">SECTOR: KESTREL REACH</text>
     <text x="52" y="79" fill="#B8C2CC" font-family="monospace" font-size="11">SYS_KESTREL_REACH // 3 PLANETS // 9 ENVIRONS</text>
   </g>
