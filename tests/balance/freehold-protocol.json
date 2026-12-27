@@ -4,8 +4,7 @@
   "tier": "galactic",
   "hqMode": "relocatable_extension",
   "scenarioIds": [
-    "scn_freehold_protocol",
-    "scn_freehold_protocol_classic"
+    "scn_freehold_protocol"
   ],
   "pairedSeeds": 600,
   "roleSwappedPairs": true,
@@ -19,8 +18,7 @@
   "maxIllegalActions": 0,
   "expectedTurnBand": [14, 20],
   "scenarioExpectedTurnBands": {
-    "scn_freehold_protocol": [14, 20],
-    "scn_freehold_protocol_classic": [14, 20]
+    "scn_freehold_protocol": [14, 20]
   },
   "difficultyPairings": [
     {

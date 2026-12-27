@@ -289,10 +289,10 @@
           "evaluationWindow": "end_of_hegemony_player_turn",
           "threshold": 26,
           "weights": {
-            "centralSeat": 6,
-            "firstProvinceCapital": 4,
-            "otherCapital": 3,
-            "starFaringHomeworld": 2,
+            "centralSeat": 5,
+            "firstProvinceCapital": 5,
+            "otherCapital": 4,
+            "starFaringHomeworld": 3,
             "standardPlanet": 1
           }
         },
@@ -311,26 +311,13 @@
               "metric": "controlled_planets_weighted",
               "subject": { "kind": "all_planets" },
               "weight": 1
-            },
-            {
-              "scoringRole": "insurgent",
-              "metric": "rebellions_active",
-              "subject": { "kind": "all_planets" },
-              "weight": 1
-            },
-            {
-              "scoringRole": "insurgent",
-              "metric": "intel_mission_vp_capped",
-              "subject": { "kind": "role", "role": "insurgent" },
-              "weight": 1,
-              "cap": 4
             }
           ]
         },
         "terminalPrecedence": [
-          "running_galactic_26vp",
-          "instant_exposed_hq_zero_planets",
           "instant_insurgent_operatives_neutralized",
+          "instant_exposed_hq_zero_planets",
+          "running_galactic_26vp",
           "end_galactic_turn_20_scoring"
         ]
       },

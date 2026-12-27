@@ -891,7 +891,7 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "bonus_only",
+      "actionDrawMode": "alternate_draw",
       "checkAttribute": "intelligence",
       "triggersRebellionOnAbort": false,
       "triggersRebellionOnAttempt": false,
@@ -916,7 +916,53 @@
           { "kind": "set_intel_objective" }
         ]
       },
-      "availableTiers": ["province", "galactic"]
+      "availableTiers": ["galactic"]
+    },
+    {
+      "id": "mis_fp_orbital_strike_insurgent",
+      "code": "J",
+      "role": "insurgent",
+      "name": "Orbital Strike",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
+      "actionDrawMode": "direct_check",
+      "checkAttribute": "spaceLeadership",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_J.svg"
+      },
+      "assignPrerequisites": [
+        { "kind": "enemy_present_in_environ", "unitKind": "military" }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          { "kind": "max_group_stat", "stat": "leadership", "coefficient": 1 }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "eliminate_enemy_units",
+            "maxUnits": 1,
+            "targetScope": "environ",
+            "chooser": "phasing"
+          }
+        ],
+        "2": [
+          {
+            "kind": "eliminate_enemy_units",
+            "maxUnits": 2,
+            "targetScope": "environ",
+            "chooser": "phasing"
+          }
+        ]
+      },
+      "availableTiers": ["galactic"]
     },
     {
       "id": "mis_fp_orbital_strike_hegemony",
@@ -927,7 +973,7 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "alternate_draw",
+      "actionDrawMode": "direct_check",
       "checkAttribute": "spaceLeadership",
       "triggersRebellionOnAbort": true,
       "triggersRebellionOnAttempt": false,
@@ -962,7 +1008,7 @@
           }
         ]
       },
-      "availableTiers": ["province", "galactic"]
+      "availableTiers": ["galactic"]
     },
     {
       "id": "mis_fp_special_quest_insurgent",
@@ -973,7 +1019,7 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "direct_check",
+      "actionDrawMode": "environ_size",
       "checkAttribute": "intelligence",
       "triggersRebellionOnAbort": false,
       "triggersRebellionOnAttempt": false,
@@ -997,7 +1043,7 @@
           { "kind": "acquire_possession", "count": 1 }
         ]
       },
-      "availableTiers": ["province", "galactic"]
+      "availableTiers": ["galactic"]
     },
     {
       "id": "mis_fp_question_prisoner_hegemony",
@@ -1008,7 +1054,7 @@
       "minLetters": 1,
       "maxLetters": 2,
       "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "direct_check",
+      "actionDrawMode": "environ_size",
       "checkAttribute": "intelligence",
       "triggersRebellionOnAbort": false,
       "triggersRebellionOnAttempt": false,
@@ -1018,7 +1064,8 @@
         "icon": "assets/icons/mission_Q.svg"
       },
       "assignPrerequisites": [
-        { "kind": "actor_role", "role": "hegemony" }
+        { "kind": "actor_role", "role": "hegemony" },
+        { "kind": "enemy_present_in_environ", "unitKind": "operative" }
       ],
       "bonusDrawFormula": {
         "terms": [
@@ -1032,7 +1079,7 @@
           { "kind": "detect_operatives", "scope": "enemy_on_planet" }
         ]
       },
-      "availableTiers": ["province", "galactic"]
+      "availableTiers": ["galactic"]
     }
   ]
 }

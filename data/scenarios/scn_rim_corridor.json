@@ -214,10 +214,10 @@
           "evaluationWindow": "end_of_hegemony_player_turn",
           "threshold": 14,
           "weights": {
-            "centralSeat": 6,
-            "firstProvinceCapital": 4,
-            "otherCapital": 3,
-            "starFaringHomeworld": 2,
+            "centralSeat": 5,
+            "firstProvinceCapital": 5,
+            "otherCapital": 4,
+            "starFaringHomeworld": 3,
             "standardPlanet": 1
           }
         },

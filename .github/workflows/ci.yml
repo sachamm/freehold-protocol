@@ -31,7 +31,7 @@ jobs:
             -path './.git' -prune -o \
             -path './.ci' -prune -o \
             -path './node_modules' -prune -o \
-            -type f \( -name '*.js' -o -name '*.ts' -o -name '*.mjs' -o -name '*.cjs' \) -print)"
+            -type f \( -iname '*.js' -o -iname '*.ts' -o -iname '*.mjs' -o -iname '*.cjs' -o -iname '*.mts' -o -iname '*.cts' \) -print)"
           if [ -n "$violations" ]; then
             echo "FAIL (R2): Executable JS/TS source files are forbidden in freehold-protocol:"
             echo "$violations"
