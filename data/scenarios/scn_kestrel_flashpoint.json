@@ -1,0 +1,133 @@
+{
+  "scenarios": [
+    {
+      "id": "scn_kestrel_flashpoint",
+      "name": "Kestrel Flashpoint",
+      "setupMode": "late_uprising",
+      "ruleset": {
+        "schemaVersion": 1,
+        "tier": "star_system",
+        "baseline": "official_2e",
+        "corrections": {
+          "officialErrata": true,
+          "officialFaq": true,
+          "scannerVsLevel0Mode": "faq_down",
+          "possessionClassification": "faq",
+          "detectionDeclineMode": "mandatory_when_eligible",
+          "sameCardLoyaltyAndRebellion": "strictly_subsequent_draw"
+        },
+        "visibility": {
+          "undetectedOperativeVisibility": "public_untargetable",
+          "possessionCountsVisible": false,
+          "missionAssignmentsVisible": true
+        },
+        "variantFlags": {
+          "keepMobileRevealed": false,
+          "rebellionControlIgnoresPdb": false,
+          "actionResolutionMode": "card_deck"
+        }
+      },
+      "turnLimit": 7,
+      "activeSystemIds": ["sys_kestrel_reach"],
+      "planetOverrides": {
+        "pln_kestrel_prime": {
+          "pdbLevel": 2,
+          "pdbStatus": "up"
+        },
+        "pln_verdigris": {
+          "controlState": "insurgent_controlled",
+          "pdbLevel": 1,
+          "pdbStatus": "up"
+        }
+      },
+      "reserveOperativeIds": [
+        "op_dax_morr",
+        "op_sera_kade",
+        "cmd_helena_drake",
+        "cmd_cassian_ruth"
+      ],
+      "startingForces": {
+        "hegemony": {
+          "units": [
+            { "unitTemplateId": "unit_heg_militia", "count": 4 },
+            { "unitTemplateId": "unit_heg_patrol_corvette", "count": 3 },
+            { "unitTemplateId": "unit_heg_line_regiment", "count": 2 }
+          ],
+          "operativeIds": [
+            "cmd_marcus_halden",
+            "cmd_veronica_kess",
+            "cmd_aldrich_vorn"
+          ],
+          "transportIds": [
+            "trp_dir_courier_alpha",
+            "trp_dir_pool_cutter"
+          ]
+        },
+        "insurgent": {
+          "units": [
+            { "unitTemplateId": "unit_ins_uprising_militia", "count": 2 },
+            { "unitTemplateId": "unit_ins_civic_cell", "count": 1 }
+          ],
+          "operativeIds": [
+            "op_talia_voss",
+            "op_bren_kalloway",
+            "op_mira_solen",
+            "op_corin_hale",
+            "op_vesper_lin"
+          ],
+          "transportIds": [
+            "trp_salt_needle",
+            "trp_velar_kite"
+          ],
+          "possessionIds": [
+            "pos_pulse_sabre",
+            "pos_signal_scrambler",
+            "pos_cipher_key_matrix",
+            "pos_kestrel_hound"
+          ]
+        }
+      },
+      "reinforcements": [
+        {
+          "id": "reinf_heg_even_turn_regiment",
+          "role": "hegemony",
+          "trigger": {
+            "kind": "on_turns",
+            "turns": [2, 4, 6]
+          },
+          "unitTemplateId": "unit_heg_line_regiment",
+          "count": 1,
+          "alternateIfPdbRepairedUnitTemplateId": "unit_heg_patrol_corvette"
+        }
+      ],
+      "victorySchedule": {
+        "vpThreshold": 12,
+        "insurgentControlledPlanet": 9,
+        "rebellionPlanet": 6,
+        "unrestNonRebellionPlanet": 3,
+        "patrioticPlanet": -2,
+        "killedEnemyOperative": 1,
+        "killedFriendlyOperative": -1,
+        "capturedEnemyOperative": 2,
+        "capturedFriendlyOperative": -2,
+        "insurgentIntelObjective": 1,
+        "hegemonyIntelObjective": -1
+      },
+      "instantVictory": {
+        "insurgent": {
+          "kind": "specific_planet_plus_others_controlled",
+          "role": "insurgent",
+          "planetId": "pln_kestrel_prime",
+          "otherCount": 1
+        },
+        "hegemony": {
+          "kind": "all_of",
+          "predicates": [
+            { "kind": "all_planets_controlled", "role": "hegemony" },
+            { "kind": "min_operatives_neutralized", "targetRole": "insurgent", "count": 3 }
+          ]
+        }
+      }
+    }
+  ]
+}
