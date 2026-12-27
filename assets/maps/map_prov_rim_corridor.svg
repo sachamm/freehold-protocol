@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Rim Corridor Province Astrometric Survey Chart">
+  <title>Rim Corridor Province Map (prov_rim_corridor)</title>
+  <defs>
+    <pattern id="pat-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80,0 L0,0 L0,80" fill="none" stroke="#B8C2CC" stroke-width="0.6" stroke-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Star Chart Obsidian backdrop -->
+  <rect x="0" y="0" width="1600" height="1000" fill="#0B0F14"/>
+  <rect x="20" y="20" width="1560" height="960" fill="url(#pat-grid)"/>
+
+  <!-- Survey-Plate astrometric frame -->
+  <rect x="18" y="18" width="1564" height="964" fill="none" stroke="#B8C2CC" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="24" y="24" width="1552" height="952" fill="none" stroke="#B8C2CC" stroke-width="0.75" stroke-opacity="0.22"/>
+  <line x1="800" y1="26" x2="800" y2="974" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.14" stroke-dasharray="4 6"/>
+  <line x1="26" y1="500" x2="1574" y2="500" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.14" stroke-dasharray="4 6"/>
+
+  <!-- Background starfield -->
+  <g fill="#EDF2F5" fill-opacity="0.4">
+    <circle cx="96" cy="184" r="1.3"/><circle cx="182" cy="316" r="1.1"/><circle cx="144" cy="612" r="1.4"/>
+    <circle cx="220" cy="842" r="1.2"/><circle cx="486" cy="112" r="1.3"/><circle cx="678" cy="86" r="1.1"/>
+    <circle cx="1090" cy="96" r="1.5"/><circle cx="1364" cy="148" r="1.2"/><circle cx="1482" cy="342" r="1.4"/>
+    <circle cx="1428" cy="680" r="1.1"/><circle cx="1312" cy="884" r="1.3"/><circle cx="944" cy="928" r="1.2"/>
+    <circle cx="512" cy="920" r="1.4"/><circle cx="1512" cy="816" r="1.1"/><circle cx="264" cy="462" r="1.2"/>
+  </g>
+
+  <!-- Kestrel Marches sub-sector highlight ring -->
+  <ellipse cx="476" cy="566" rx="228" ry="205" fill="#3FA7D6" fill-opacity="0.04" stroke="#3FA7D6" stroke-width="1.25" stroke-dasharray="6 6" stroke-opacity="0.38"/>
+  <text x="476" y="796" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="11" letter-spacing="1">SUB-SECTOR: KESTREL MARCHES</text>
+
+  <!-- Hyperjump Corridors (18 routes) -->
+  <g id="space_routes">
+    <g data-route-from="sys_kestrel_reach" data-route-to="sys_cinder_ford" data-jump-distance="1" data-hazard-modifier="0">
+      <title>Kestrel Reach to Cinder Ford — Jump 1, Hazard +0</title>
+      <line x1="533.33" y1="566.67" x2="733.33" y2="700" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="633.33" cy="633.34" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="633.33" y="637.13" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+    </g>
+    <g data-route-from="sys_kestrel_reach" data-route-to="sys_brine_gate" data-jump-distance="1" data-hazard-modifier="0">
+      <title>Kestrel Reach to Brine Gate — Jump 1, Hazard +0</title>
+      <line x1="533.33" y1="566.67" x2="400" y2="733.33" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="466.67" cy="650" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="466.67" y="653.8" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+    </g>
+    <g data-route-from="sys_kestrel_reach" data-route-to="sys_talon_drift" data-jump-distance="1" data-hazard-modifier="1">
+      <title>Kestrel Reach to Talon Drift — Jump 1, Hazard +1</title>
+      <line x1="535.48" y1="567.74" x2="635.48" y2="367.74" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <line x1="531.18" y1="565.6" x2="631.18" y2="365.6" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <polygon points="583.33,454.17 595.83,466.67 583.33,479.17 570.83,466.67" fill="#7A4E9D" stroke="#B78FE0" stroke-width="1.75"/>
+      <text x="583.33" y="470.47" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+      <text x="603.45" y="479.73" text-anchor="middle" fill="#B78FE0" font-family="monospace" font-size="10" font-weight="bold">+1</text>
+    </g>
+    <g data-route-from="sys_kestrel_reach" data-route-to="sys_marrow_bend" data-jump-distance="2" data-hazard-modifier="1">
+      <title>Kestrel Reach to Marrow Bend — Jump 2, Hazard +1</title>
+      <line x1="534.66" y1="564.67" x2="334.66" y2="431.33" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <line x1="532" y1="568.67" x2="332" y2="435.33" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <polygon points="433.33,487.5 445.83,500 433.33,512.5 420.83,500" fill="#7A4E9D" stroke="#B78FE0" stroke-width="1.75"/>
+      <text x="433.33" y="503.8" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">2</text>
+      <text x="445.81" y="484.28" text-anchor="middle" fill="#B78FE0" font-family="monospace" font-size="10" font-weight="bold">+1</text>
+    </g>
+    <g data-route-from="sys_talon_drift" data-route-to="sys_velar_crossing" data-jump-distance="1" data-hazard-modifier="0">
+      <title>Talon Drift to Velar Crossing — Jump 1, Hazard +0</title>
+      <line x1="633.33" y1="366.67" x2="866.67" y2="233.33" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="750" cy="300" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="750" y="303.8" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+    </g>
+    <g data-route-from="sys_talon_drift" data-route-to="sys_vanguard_gate" data-jump-distance="2" data-hazard-modifier="0">
+      <title>Talon Drift to Vanguard Gate — Jump 2, Hazard +0</title>
+      <line x1="633.33" y1="366.67" x2="1000" y2="500" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="816.66" cy="433.34" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="816.66" y="437.14" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">2</text>
+    </g>
+    <g data-route-from="sys_cinder_ford" data-route-to="sys_vanguard_gate" data-jump-distance="1" data-hazard-modifier="0">
+      <title>Cinder Ford to Vanguard Gate — Jump 1, Hazard +0</title>
+      <line x1="733.33" y1="700" x2="1000" y2="500" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="866.66" cy="600" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="866.66" y="603.8" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+    </g>
+    <g data-route-from="sys_cinder_ford" data-route-to="sys_red_anchorage" data-jump-distance="1" data-hazard-modifier="1">
+      <title>Cinder Ford to Red Anchorage — Jump 1, Hazard +1</title>
+      <line x1="731.05" y1="700.76" x2="797.72" y2="900.76" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <line x1="735.61" y1="699.24" x2="802.28" y2="899.24" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <polygon points="766.66,787.5 779.16,800 766.66,812.5 754.16,800" fill="#7A4E9D" stroke="#B78FE0" stroke-width="1.75"/>
+      <text x="766.66" y="803.8" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+      <text x="745.32" y="810.12" text-anchor="middle" fill="#B78FE0" font-family="monospace" font-size="10" font-weight="bold">+1</text>
+    </g>
+    <g data-route-from="sys_brine_gate" data-route-to="sys_marrow_bend" data-jump-distance="1" data-hazard-modifier="0">
+      <title>Brine Gate to Marrow Bend — Jump 1, Hazard +0</title>
+      <line x1="400" y1="733.33" x2="333.33" y2="433.33" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="366.66" cy="583.33" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="366.66" y="587.13" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+    </g>
+    <g data-route-from="sys_marrow_bend" data-route-to="sys_lumen_cross" data-jump-distance="2" data-hazard-modifier="1">
+      <title>Marrow Bend to Lumen Cross — Jump 2, Hazard +1</title>
+      <line x1="335.48" y1="434.4" x2="468.82" y2="167.74" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <line x1="331.18" y1="432.26" x2="464.52" y2="165.6" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <polygon points="400,287.5 412.5,300 400,312.5 387.5,300" fill="#7A4E9D" stroke="#B78FE0" stroke-width="1.75"/>
+      <text x="400" y="303.8" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">2</text>
+      <text x="420.12" y="313.06" text-anchor="middle" fill="#B78FE0" font-family="monospace" font-size="10" font-weight="bold">+1</text>
+    </g>
+    <g data-route-from="sys_vanguard_gate" data-route-to="sys_velar_crossing" data-jump-distance="1" data-hazard-modifier="0">
+      <title>Vanguard Gate to Velar Crossing — Jump 1, Hazard +0</title>
+      <line x1="1000" y1="500" x2="866.67" y2="233.33" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="933.34" cy="366.67" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="933.34" y="370.47" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+    </g>
+    <g data-route-from="sys_vanguard_gate" data-route-to="sys_korra_belt" data-jump-distance="2" data-hazard-modifier="0">
+      <title>Vanguard Gate to Korra Belt — Jump 2, Hazard +0</title>
+      <line x1="1000" y1="500" x2="1133.33" y2="766.67" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="1066.66" cy="633.34" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="1066.66" y="637.13" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">2</text>
+    </g>
+    <g data-route-from="sys_vanguard_gate" data-route-to="sys_ashen_shoal" data-jump-distance="1" data-hazard-modifier="0">
+      <title>Vanguard Gate to Ashen Shoal — Jump 1, Hazard +0</title>
+      <line x1="1000" y1="500" x2="1266.67" y2="366.67" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="1133.34" cy="433.34" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="1133.34" y="437.14" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+    </g>
+    <g data-route-from="sys_velar_crossing" data-route-to="sys_sable_watch" data-jump-distance="1" data-hazard-modifier="0">
+      <title>Velar Crossing to Sable Watch — Jump 1, Hazard +0</title>
+      <line x1="866.67" y1="233.33" x2="1066.67" y2="100" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="966.67" cy="166.67" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="966.67" y="170.47" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">1</text>
+    </g>
+    <g data-route-from="sys_velar_crossing" data-route-to="sys_lumen_cross" data-jump-distance="2" data-hazard-modifier="0">
+      <title>Velar Crossing to Lumen Cross — Jump 2, Hazard +0</title>
+      <line x1="866.67" y1="233.33" x2="466.67" y2="166.67" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="666.67" cy="200" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="666.67" y="203.8" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">2</text>
+    </g>
+    <g data-route-from="sys_korra_belt" data-route-to="sys_red_anchorage" data-jump-distance="2" data-hazard-modifier="1">
+      <title>Korra Belt to Red Anchorage — Jump 2, Hazard +1</title>
+      <line x1="1132.44" y1="764.44" x2="799.11" y2="897.77" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <line x1="1134.22" y1="768.9" x2="800.89" y2="902.23" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <polygon points="966.66,820.84 979.16,833.34 966.66,845.84 954.16,833.34" fill="#7A4E9D" stroke="#B78FE0" stroke-width="1.75"/>
+      <text x="966.66" y="837.13" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">2</text>
+      <text x="958.31" y="815.44" text-anchor="middle" fill="#B78FE0" font-family="monospace" font-size="10" font-weight="bold">+1</text>
+    </g>
+    <g data-route-from="sys_korra_belt" data-route-to="sys_ashen_shoal" data-jump-distance="2" data-hazard-modifier="0">
+      <title>Korra Belt to Ashen Shoal — Jump 2, Hazard +0</title>
+      <line x1="1133.33" y1="766.67" x2="1266.67" y2="366.67" stroke="#3FA7D6" stroke-width="1.5" stroke-opacity="0.88"/>
+      <circle cx="1200" cy="566.67" r="10" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.5"/>
+      <text x="1200" y="570.47" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">2</text>
+    </g>
+    <g data-route-from="sys_sable_watch" data-route-to="sys_ashen_shoal" data-jump-distance="2" data-hazard-modifier="1">
+      <title>Sable Watch to Ashen Shoal — Jump 2, Hazard +1</title>
+      <line x1="1064.75" y1="101.44" x2="1264.75" y2="368.11" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <line x1="1068.59" y1="98.56" x2="1268.59" y2="365.23" stroke="#B78FE0" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.9"/>
+      <polygon points="1166.67,220.84 1179.17,233.34 1166.67,245.84 1154.17,233.34" fill="#7A4E9D" stroke="#B78FE0" stroke-width="1.75"/>
+      <text x="1166.67" y="237.14" text-anchor="middle" fill="#EDF2F5" font-family="monospace" font-size="11" font-weight="bold">2</text>
+      <text x="1148.67" y="249.83" text-anchor="middle" fill="#B78FE0" font-family="monospace" font-size="10" font-weight="bold">+1</text>
+    </g>
+  </g>
+
+  <!-- Star Systems (12 focusable nodes) -->
+  <g id="star_systems">
+    <g id="sys_kestrel_reach" role="button" tabindex="0" data-system-id="sys_kestrel_reach" data-province-id="prov_rim_corridor" aria-label="Kestrel Reach — Scenario 1 Star System">
+      <title>Kestrel Reach (sys_kestrel_reach) — Scenario 1 Star System</title>
+      <circle cx="533.33" cy="566.67" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="533.33" cy="566.67" r="17" fill="#3FA7D6" fill-opacity="0.14" stroke="#74B4FF" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <circle cx="533.33" cy="566.67" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="2"/>
+      <circle cx="533.33" cy="566.67" r="4" fill="#F0A43A"/>
+      <text x="533.33" y="544.67" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Kestrel Reach</text>
+      <text x="533.33" y="528.67" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="10.5">KESTREL MARCHES</text>
+    </g>
+    <g id="sys_cinder_ford" role="button" tabindex="0" data-system-id="sys_cinder_ford" data-province-id="prov_rim_corridor" aria-label="Cinder Ford — Star System">
+      <title>Cinder Ford (sys_cinder_ford) — Star System</title>
+      <circle cx="733.33" cy="700" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="733.33" cy="700" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="733.33" cy="700" r="3.5" fill="#74B4FF"/>
+      <text x="733.33" y="728" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Cinder Ford</text>
+    </g>
+    <g id="sys_brine_gate" role="button" tabindex="0" data-system-id="sys_brine_gate" data-province-id="prov_rim_corridor" aria-label="Brine Gate — Star System">
+      <title>Brine Gate (sys_brine_gate) — Star System</title>
+      <circle cx="400" cy="733.33" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="400" cy="733.33" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="400" cy="733.33" r="3.5" fill="#74B4FF"/>
+      <text x="400" y="761.33" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Brine Gate</text>
+    </g>
+    <g id="sys_talon_drift" role="button" tabindex="0" data-system-id="sys_talon_drift" data-province-id="prov_rim_corridor" aria-label="Talon Drift — Star System">
+      <title>Talon Drift (sys_talon_drift) — Star System</title>
+      <circle cx="633.33" cy="366.67" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="633.33" cy="366.67" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="633.33" cy="366.67" r="3.5" fill="#74B4FF"/>
+      <text x="633.33" y="344.67" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Talon Drift</text>
+    </g>
+    <g id="sys_marrow_bend" role="button" tabindex="0" data-system-id="sys_marrow_bend" data-province-id="prov_rim_corridor" aria-label="Marrow Bend — Star System">
+      <title>Marrow Bend (sys_marrow_bend) — Star System</title>
+      <circle cx="333.33" cy="433.33" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="333.33" cy="433.33" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="333.33" cy="433.33" r="3.5" fill="#74B4FF"/>
+      <text x="333.33" y="411.33" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Marrow Bend</text>
+    </g>
+    <g id="sys_vanguard_gate" role="button" tabindex="0" data-system-id="sys_vanguard_gate" data-province-id="prov_rim_corridor" aria-label="Vanguard Gate — Provincial Capital">
+      <title>Vanguard Gate (sys_vanguard_gate) — Provincial Capital</title>
+      <circle cx="1000" cy="500" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="1000" cy="500" r="22" fill="#C29B57" fill-opacity="0.14" stroke="#C29B57" stroke-width="2"/>
+      <polygon points="992,480 996,472 1000,477 1004,472 1008,480" fill="#C29B57" stroke="#0B0F14" stroke-width="1"/>
+      <rect x="991" y="491" width="18" height="18" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="1000" cy="500" r="4.5" fill="#C29B57"/>
+      <text x="1000" y="470" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Vanguard Gate</text>
+      <text x="1000" y="454" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">PROVINCIAL CAPITAL</text>
+    </g>
+    <g id="sys_velar_crossing" role="button" tabindex="0" data-system-id="sys_velar_crossing" data-province-id="prov_rim_corridor" aria-label="Velar Crossing — Star-Faring Homeworld (Velari Homeworld)">
+      <title>Velar Crossing (sys_velar_crossing) — Star-Faring Homeworld (Velari Homeworld)</title>
+      <circle cx="866.67" cy="233.33" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="866.67" cy="233.33" r="19" fill="#F0A43A" fill-opacity="0.12" stroke="#F0A43A" stroke-width="1.75" stroke-dasharray="6 3"/>
+      <circle cx="866.67" cy="233.33" r="11" fill="#18212A" stroke="#F2B94B" stroke-width="2"/>
+      <polygon points="866.67,227.83 872.17,233.33 866.67,238.83 861.17,233.33" fill="#F2B94B"/>
+      <text x="866.67" y="207.33" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Velar Crossing</text>
+      <text x="866.67" y="191.33" text-anchor="middle" fill="#F2B94B" font-family="monospace" font-size="10.5">VELARI HOMEWORLD</text>
+    </g>
+    <g id="sys_korra_belt" role="button" tabindex="0" data-system-id="sys_korra_belt" data-province-id="prov_rim_corridor" aria-label="Korra Belt — Star-Faring Homeworld (Korran Homeworld)">
+      <title>Korra Belt (sys_korra_belt) — Star-Faring Homeworld (Korran Homeworld)</title>
+      <circle cx="1133.33" cy="766.67" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="1133.33" cy="766.67" r="19" fill="#F0A43A" fill-opacity="0.12" stroke="#F0A43A" stroke-width="1.75" stroke-dasharray="6 3"/>
+      <circle cx="1133.33" cy="766.67" r="11" fill="#18212A" stroke="#F2B94B" stroke-width="2"/>
+      <polygon points="1133.33,761.17 1138.83,766.67 1133.33,772.17 1127.83,766.67" fill="#F2B94B"/>
+      <text x="1133.33" y="796.67" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Korra Belt</text>
+      <text x="1133.33" y="810.67" text-anchor="middle" fill="#F2B94B" font-family="monospace" font-size="10.5">KORRAN HOMEWORLD</text>
+    </g>
+    <g id="sys_ashen_shoal" role="button" tabindex="0" data-system-id="sys_ashen_shoal" data-province-id="prov_rim_corridor" aria-label="Ashen Shoal — Star System">
+      <title>Ashen Shoal (sys_ashen_shoal) — Star System</title>
+      <circle cx="1266.67" cy="366.67" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="1266.67" cy="366.67" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="1266.67" cy="366.67" r="3.5" fill="#74B4FF"/>
+      <text x="1266.67" y="344.67" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Ashen Shoal</text>
+      <text x="1266.67" y="328.67" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="10.5">IRON VEIL GATE</text>
+    </g>
+    <g id="sys_red_anchorage" role="button" tabindex="0" data-system-id="sys_red_anchorage" data-province-id="prov_rim_corridor" aria-label="Red Anchorage — Star System">
+      <title>Red Anchorage (sys_red_anchorage) — Star System</title>
+      <circle cx="800" cy="900" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <circle cx="800" cy="900" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="800" cy="900" r="3.5" fill="#74B4FF"/>
+      <text x="800" y="928" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Red Anchorage</text>
+      <text x="800" y="942" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="10.5">FREE-PORT DRYDOCKS</text>
+    </g>
+    <g id="sys_sable_watch" role="button" tabindex="0" data-system-id="sys_sable_watch" data-province-id="prov_rim_corridor" aria-label="Sable Watch — Sovereign Seat (Archon Verek)">
+      <title>Sable Watch (sys_sable_watch) — Sovereign Seat (Archon Verek)</title>
+      <circle cx="1066.67" cy="100" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <polygon points="1066.67,82 1084.67,100 1066.67,118 1048.67,100" fill="#18212A" stroke="#C29B57" stroke-width="1.75"/>
+      <circle cx="1066.67" cy="100" r="9" fill="#0B0F14" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="1066.67" cy="100" r="3" fill="#C29B57"/>
+      <text x="1066.67" y="74" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Sable Watch</text>
+      <text x="1066.67" y="58" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">ARCHON VEREK</text>
+    </g>
+    <g id="sys_lumen_cross" role="button" tabindex="0" data-system-id="sys_lumen_cross" data-province-id="prov_rim_corridor" aria-label="Lumen Cross — Sovereign Seat (Matriarch Sela)">
+      <title>Lumen Cross (sys_lumen_cross) — Sovereign Seat (Matriarch Sela)</title>
+      <circle cx="466.67" cy="166.67" r="22" fill="#0B0F14" fill-opacity="0.01"/>
+      <polygon points="466.67,148.67 484.67,166.67 466.67,184.67 448.67,166.67" fill="#18212A" stroke="#C29B57" stroke-width="1.75"/>
+      <circle cx="466.67" cy="166.67" r="9" fill="#0B0F14" stroke="#EDF2F5" stroke-width="1.75"/>
+      <circle cx="466.67" cy="166.67" r="3" fill="#C29B57"/>
+      <text x="466.67" y="140.67" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Lumen Cross</text>
+      <text x="466.67" y="124.67" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">MATRIARCH SELA</text>
+    </g>
+  </g>
+
+  <!-- Survey-Plate Title Cartouche -->
+  <g id="title_cartouche">
+    <rect x="36" y="34" width="388" height="66" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5"/>
+    <text x="52" y="61" fill="#EDF2F5" font-family="sans-serif" font-size="16" font-weight="bold">PROVINCE: RIM CORRIDOR</text>
+    <text x="52" y="83" fill="#B8C2CC" font-family="monospace" font-size="11">PROV_RIM_CORRIDOR // 12 SYSTEMS // 18 LANES</text>
+  </g>
+
+  <!-- Astrometric Legend -->
+  <g id="map_legend">
+    <rect x="1318" y="34" width="246" height="192" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5"/>
+    <text x="1334" y="58" fill="#EDF2F5" font-family="sans-serif" font-size="12" font-weight="bold">SURVEY LEGEND</text>
+    <line x1="1334" y1="66" x2="1548" y2="66" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.4"/>
+    <rect x="1341" y="79" width="14" height="14" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
+    <polygon points="1343,79 1345.5,74 1348,77 1350.5,74 1353,79" fill="#C29B57" stroke="#0B0F14" stroke-width="0.8"/>
+    <circle cx="1348" cy="86" r="3" fill="#C29B57"/>
+    <text x="1366" y="90" fill="#EDF2F5" font-family="sans-serif" font-size="11">Provincial Capital</text>
+    <circle cx="1348" cy="112" r="8" fill="#18212A" stroke="#F2B94B" stroke-width="1.75" stroke-dasharray="4 2"/>
+    <text x="1366" y="116" fill="#EDF2F5" font-family="sans-serif" font-size="11">Polity Homeworld</text>
+    <polygon points="1348,130 1356,138 1348,146 1340,138" fill="#18212A" stroke="#C29B57" stroke-width="1.75"/>
+    <text x="1366" y="142" fill="#EDF2F5" font-family="sans-serif" font-size="11">Sovereign Seat</text>
+    <line x1="1336" y1="166" x2="1362" y2="166" stroke="#3FA7D6" stroke-width="2"/>
+    <text x="1366" y="170" fill="#EDF2F5" font-family="sans-serif" font-size="11">Standard Lane (Haz 0)</text>
+    <line x1="1336" y1="191" x2="1362" y2="191" stroke="#B78FE0" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <line x1="1336" y1="196" x2="1362" y2="196" stroke="#B78FE0" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="1366" y="198" fill="#B78FE0" font-family="sans-serif" font-size="11">Hazard Drift Lane (+N)</text>
+    <text x="1334" y="216" fill="#B8C2CC" font-family="monospace" font-size="9.5">PIP NUMBER = JUMP DISTANCE</text>
+  </g>
+</svg>
