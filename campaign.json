@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "0.1.0",
+  "id": "freehold-protocol",
+  "name": "Freehold Protocol",
+  "subtitle": "Rebel Insurgency Campaign for Starcell Engine",
+  "version": "0.1.0",
+  "engineVersion": "^0.1.0",
+  "license": "MIT",
+  "description": "An original Rebel-focused asymmetric galactic insurgency campaign for Starcell Engine.",
+  "defaultPlayerRole": "insurgent",
+  "playableRoles": ["insurgent", "hegemony"],
+  "paths": {
+    "galaxy": "data/galaxy",
+    "factions": "data/factions",
+    "characters": "data/characters",
+    "missions": "data/missions",
+    "events": "data/events",
+    "units": "data/units",
+    "scenarios": "data/scenarios",
+    "assets": "assets"
+  }
+}

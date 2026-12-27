@@ -1,0 +1,14 @@
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Packaging & scratch outputs
+dist/
+build/
+tmp/
+*.log
+.env
+.env.local
