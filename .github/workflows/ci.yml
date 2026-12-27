@@ -27,299 +27,33 @@ jobs:
 
       - name: Repo boundary check (R2 — zero executable JS/TS files)
         run: |
-          node - <<'EOF'
-          const fs = require('node:fs');
-          const path = require('node:path');
-
-          const root = process.cwd();
-          const skipDirs = new Set(['.git', '.ci', 'node_modules']);
-          const forbiddenExt = /\.(js|ts|mjs|cjs)$/i;
-          const violations = [];
-
-          function walk(dir) {
-            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-              if (entry.isDirectory()) {
-                if (skipDirs.has(entry.name)) continue;
-                walk(path.join(dir, entry.name));
-              } else if (entry.isFile() && forbiddenExt.test(entry.name)) {
-                violations.push(path.relative(root, path.join(dir, entry.name)).split(path.sep).join('/'));
-              }
-            }
-          }
-
-          walk(root);
-          if (violations.length > 0) {
-            console.error('FAIL (R2): Executable JS/TS source files are forbidden in freehold-protocol:');
-            for (const v of violations) console.error(`  - ${v}`);
-            process.exit(1);
-          }
-          console.log('OK (R2): Zero executable JS/TS/MJS/CJS files found.');
-          EOF
-
-      - name: JSON syntax validation
-        run: |
-          node - <<'EOF'
-          const fs = require('node:fs');
-          const path = require('node:path');
-
-          const root = process.cwd();
-          const skipDirs = new Set(['.git', '.ci', 'node_modules']);
-          const failures = [];
-          let count = 0;
-
-          function walk(dir) {
-            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-              if (entry.isDirectory()) {
-                if (skipDirs.has(entry.name)) continue;
-                walk(path.join(dir, entry.name));
-              } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
-                const full = path.join(dir, entry.name);
-                const rel = path.relative(root, full).split(path.sep).join('/');
-                count += 1;
-                try {
-                  JSON.parse(fs.readFileSync(full, 'utf8'));
-                } catch (err) {
-                  failures.push(`${rel}: ${err.message}`);
-                }
-              }
-            }
-          }
-
-          walk(root);
-          if (failures.length > 0) {
-            console.error('FAIL: Invalid JSON syntax detected:');
-            for (const f of failures) console.error(`  - ${f}`);
-            process.exit(1);
-          }
-          console.log(`OK: Validated JSON syntax across ${count} file(s).`);
-          EOF
-
-      - name: Clean-room policy check (R1 — campaign mode)
-        run: |
-          node - <<'EOF'
-          const fs = require('node:fs');
-          const path = require('node:path');
-
-          const root = process.cwd();
-          const skipDirs = new Set(['.git', '.ci', 'node_modules']);
-          const allowlist = new Set([
-            'docs/CLEAN_ROOM_AND_LEGAL.md',
-            'CONTRIBUTING.md',
-          ]);
-
-          const rules = [
-            { id: 'third-party-title-1', re: new RegExp('free' + 'dom\\s+in\\s+the\\s+gal' + 'axy', 'i') },
-            { id: 'third-party-title-2', re: new RegExp('the\\s+st' + 'ar\\s+rebell' + 'ions', 'i') },
-            { id: 'third-party-franchise', re: new RegExp('st' + 'ar\\s+wa' + 'rs', 'i') },
-            { id: 'third-party-publisher-1', re: new RegExp('ava' + 'lon\\s+hi' + 'll', 'i') },
-            { id: 'third-party-publisher-2', re: new RegExp('\\b' + 'has' + 'bro\\b', 'i') },
-            { id: 'third-party-publisher-3', re: new RegExp('\\b' + 'lucas' + 'film\\b', 'i') },
-            { id: 'third-party-publisher-4', re: new RegExp('\\b' + 'dis' + 'ney\\b', 'i') },
-            { id: 'third-party-publisher-5', re: new RegExp('\\bSimul' + 'ations\\s+Publ' + 'ications\\b', 'i') },
-            { id: 'third-party-publisher-6', re: new RegExp('\\b' + 'S' + 'PI\\b') },
-          ];
-
-          const violations = [];
-          let scanned = 0;
-
-          function walk(dir) {
-            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-              if (entry.isDirectory()) {
-                if (skipDirs.has(entry.name)) continue;
-                walk(path.join(dir, entry.name));
-              } else if (entry.isFile()) {
-                const full = path.join(dir, entry.name);
-                const rel = path.relative(root, full).split(path.sep).join('/');
-                if (allowlist.has(rel)) continue;
-                const buf = fs.readFileSync(full);
-                if (buf.includes(0)) continue; // skip binary files
-                scanned += 1;
-                const lines = buf.toString('utf8').split(/\r?\n/);
-                for (let i = 0; i < lines.length; i += 1) {
-                  for (const rule of rules) {
-                    if (rule.re.test(lines[i])) {
-                      violations.push(`${rel}:${i + 1} [${rule.id}]`);
-                    }
-                  }
-                }
-              }
-            }
-          }
-
-          walk(root);
-          if (violations.length > 0) {
-            console.error('FAIL (R1): Prohibited third-party IP reference(s) detected:');
-            for (const v of violations) console.error(`  - ${v}`);
-            process.exit(1);
-          }
-          console.log(`OK (R1): Clean-room scan passed across ${scanned} text file(s).`);
-          EOF
-
-      - name: Asset provenance bijection & SPDX allowlist check (R9)
-        run: |
-          node - <<'EOF'
-          const fs = require('node:fs');
-          const path = require('node:path');
-
-          const root = process.cwd();
-          const assetsDir = path.join(root, 'assets');
-          const sourcesPath = path.join(assetsDir, 'SOURCES.md');
-          const allowedLicenses = new Set(['Original (MIT)', 'MIT', 'CC0-1.0', 'CC-BY-4.0']);
-          const placeholderText = '*(No binary/media assets committed yet)*';
-
-          if (!fs.existsSync(sourcesPath)) {
-            console.error('FAIL (R9): Missing assets/SOURCES.md');
-            process.exit(1);
-          }
-
-          const mediaFiles = new Set();
-          function walkAssets(dir) {
-            if (!fs.existsSync(dir)) return;
-            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-              const full = path.join(dir, entry.name);
-              if (entry.isDirectory()) {
-                walkAssets(full);
-              } else if (entry.isFile()) {
-                const rel = path.relative(root, full).split(path.sep).join('/');
-                if (rel === 'assets/SOURCES.md') continue;
-                if (entry.name === 'README.md' || entry.name === '.gitkeep') continue;
-                mediaFiles.add(rel);
-              }
-            }
-          }
-          walkAssets(assetsDir);
-
-          const lines = fs.readFileSync(sourcesPath, 'utf8').split(/\r?\n/);
-          const logged = new Map();
-          const errors = [];
-          let sawPlaceholder = false;
-
-          for (let i = 0; i < lines.length; i += 1) {
-            const trimmed = lines[i].trim();
-            if (!trimmed.startsWith('|')) continue;
-            const cells = trimmed.slice(1, trimmed.endsWith('|') ? -1 : undefined).split('|').map((c) => c.trim());
-            if (cells.length < 3) continue;
-            if (cells[0] === 'File Path' || cells.every((c) => /^-+$/.test(c))) continue;
-
-            const rawPath = cells[0].replace(/^`(.*)`$/, '$1').trim();
-            const license = cells[2].replace(/^`(.*)`$/, '$1').trim();
-
-            if (rawPath === placeholderText) {
-              sawPlaceholder = true;
-              continue;
-            }
-
-            const normPath = rawPath.replace(/^\.\//, '');
-            if (!normPath.startsWith('assets/')) {
-              errors.push(`Line ${i + 1}: Path must start with assets/ (got "${rawPath}")`);
-              continue;
-            }
-            if (logged.has(normPath)) {
-              errors.push(`Line ${i + 1}: Duplicate provenance row for "${normPath}"`);
-              continue;
-            }
-            if (!allowedLicenses.has(license)) {
-              errors.push(`Line ${i + 1}: License "${license}" for "${normPath}" is not in allowlist (${[...allowedLicenses].join(', ')})`);
-            }
-            logged.set(normPath, { line: i + 1, license });
-          }
-
-          if (sawPlaceholder && mediaFiles.size > 0) {
-            errors.push('Remove the initial placeholder row from assets/SOURCES.md once media assets exist.');
-          }
-          for (const file of mediaFiles) {
-            if (!logged.has(file)) {
-              errors.push(`Unlogged media asset: ${file} (must be recorded in assets/SOURCES.md)`);
-            }
-          }
-          for (const [file, info] of logged.entries()) {
-            if (!mediaFiles.has(file)) {
-              errors.push(`Stale/broken provenance row at line ${info.line}: ${file} does not exist`);
-            }
-          }
-
-          if (errors.length > 0) {
-            console.error('FAIL (R9): Asset provenance check failed:');
-            for (const e of errors) console.error(`  - ${e}`);
-            process.exit(1);
-          }
-          console.log(`OK (R9): Provenance bijection verified (${mediaFiles.size} media asset(s)).`);
-          EOF
-
-      - name: Static SVG sanitization check (R3)
-        run: |
-          node - <<'EOF'
-          const fs = require('node:fs');
-          const path = require('node:path');
-
-          const root = process.cwd();
-          const assetsDir = path.join(root, 'assets');
-          const allowedUrls = new Set([
-            'http://www.w3.org/2000/svg',
-            'http://www.w3.org/1999/xlink',
-          ]);
-
-          const forbiddenPatterns = [
-            { label: '<script> element', re: /<script\b/i },
-            { label: 'inline on* event handler', re: /\bon[a-z]+\s*=/i },
-            { label: 'javascript: URI', re: /javascript:/i },
-            { label: '<foreignObject> element', re: /<foreignObject\b/i },
-            { label: 'data: URI embed', re: /\bdata:[^\s"'<>)]+/i },
-          ];
-          const urlPattern = /https?:\/\/[^\s"'<>)]+/gi;
-
-          const violations = [];
-          let svgCount = 0;
-
-          function walkSvgs(dir) {
-            if (!fs.existsSync(dir)) return;
-            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-              const full = path.join(dir, entry.name);
-              if (entry.isDirectory()) {
-                walkSvgs(full);
-              } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.svg')) {
-                svgCount += 1;
-                const rel = path.relative(root, full).split(path.sep).join('/');
-                const content = fs.readFileSync(full, 'utf8');
-                for (const p of forbiddenPatterns) {
-                  if (p.re.test(content)) {
-                    violations.push(`${rel}: forbidden ${p.label}`);
-                  }
-                }
-                for (const match of content.matchAll(urlPattern)) {
-                  const url = match[0];
-                  if (!allowedUrls.has(url)) {
-                    violations.push(`${rel}: forbidden external URL "${url}"`);
-                  }
-                }
-              }
-            }
-          }
-
-          walkSvgs(assetsDir);
-          if (violations.length > 0) {
-            console.error('FAIL (R3): Unsafe SVG content detected:');
-            for (const v of violations) console.error(`  - ${v}`);
-            process.exit(1);
-          }
-          console.log(`OK (R3): SVG sanitization passed across ${svgCount} SVG file(s).`);
-          EOF
+          violations="$(find . \
+            -path './.git' -prune -o \
+            -path './.ci' -prune -o \
+            -path './node_modules' -prune -o \
+            -type f \( -name '*.js' -o -name '*.ts' -o -name '*.mjs' -o -name '*.cjs' \) -print)"
+          if [ -n "$violations" ]; then
+            echo "FAIL (R2): Executable JS/TS source files are forbidden in freehold-protocol:"
+            echo "$violations"
+            exit 1
+          fi
+          echo "OK (R2): Zero executable JS/TS/MJS/CJS files found."
 
       - name: Read pinned starcell-engine lockfile
         id: engine-lock
         run: |
-          node - <<'EOF'
-          const fs = require('node:fs');
-          const lock = JSON.parse(fs.readFileSync('starcell-engine.lock.json', 'utf8'));
-          if (typeof lock.repository !== 'string' || !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(lock.repository)) {
-            throw new Error(`Invalid repository in starcell-engine.lock.json: ${lock.repository}`);
-          }
-          if (typeof lock.commit !== 'string' || !/^[0-9a-f]{40}$/i.test(lock.commit)) {
-            throw new Error(`Invalid commit SHA in starcell-engine.lock.json: ${lock.commit}`);
-          }
-          fs.appendFileSync(process.env.GITHUB_OUTPUT, `repository=${lock.repository}\ncommit=${lock.commit}\n`);
-          console.log(`Pinned engine: ${lock.repository}@${lock.commit} (schema ${lock.schemaVersion})`);
-          EOF
+          node -e '
+            const fs = require("node:fs");
+            const lock = JSON.parse(fs.readFileSync("starcell-engine.lock.json", "utf8"));
+            if (typeof lock.repository !== "string" || !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(lock.repository)) {
+              throw new Error(`Invalid repository in starcell-engine.lock.json: ${lock.repository}`);
+            }
+            if (typeof lock.commit !== "string" || !/^[0-9a-f]{40}$/i.test(lock.commit)) {
+              throw new Error(`Invalid commit SHA in starcell-engine.lock.json: ${lock.commit}`);
+            }
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `repository=${lock.repository}\ncommit=${lock.commit}\n`);
+            console.log(`Pinned engine: ${lock.repository}@${lock.commit} (schema ${lock.schemaVersion})`);
+          '
 
       - name: Checkout pinned starcell-engine
         uses: actions/checkout@v4
@@ -328,9 +62,30 @@ jobs:
           ref: ${{ steps.engine-lock.outputs.commit }}
           path: .ci/starcell-engine
 
-      - name: Validate campaign manifest with pinned starcell-engine
+      - name: Build pinned starcell-engine
         working-directory: .ci/starcell-engine
         run: |
           npm ci
           npm run build
-          node dist/scripts/validate-campaign.js "$GITHUB_WORKSPACE"
+
+      - name: Validate campaign schema & referential integrity
+        working-directory: .ci/starcell-engine
+        run: node dist/scripts/validate-campaign.js "$GITHUB_WORKSPACE"
+
+      - name: Clean-room policy check (campaign mode)
+        working-directory: .ci/starcell-engine
+        run: node dist/scripts/check-clean-room.js --mode campaign --target "$GITHUB_WORKSPACE"
+
+      - name: Static SVG sanitization check
+        working-directory: .ci/starcell-engine
+        run: node dist/scripts/sanitize-svg.js --target "$GITHUB_WORKSPACE"
+
+      - name: Asset provenance bijection check
+        working-directory: .ci/starcell-engine
+        # Note: --check-orphans is deferred until Phase 4 UI consumes the 35 non-catalog UI chrome,
+        # terrain, status, generic fallback, and encounter SVGs that have no schema assetRefs slot.
+        run: node dist/scripts/check-provenance.js --target "$GITHUB_WORKSPACE"
+
+      - name: Action & Galactic Event deck balance check
+        working-directory: .ci/starcell-engine
+        run: node dist/scripts/check-deck-balance.js --target "$GITHUB_WORKSPACE"
