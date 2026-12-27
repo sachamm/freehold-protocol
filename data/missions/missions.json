@@ -841,9 +841,9 @@
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false }],
+        "1": [{ "kind": "summon_sovereign" }],
         "2": [
-          { "kind": "shift_loyalty", "delta": 2, "direction": "toward_actor", "allowTriggerRebellion": false },
+          { "kind": "summon_sovereign" },
           { "kind": "record_popular_surge" }
         ]
       },
@@ -877,8 +877,11 @@
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false }],
-        "2": [{ "kind": "shift_loyalty", "delta": 2, "direction": "toward_actor", "allowTriggerRebellion": false }]
+        "1": [{ "kind": "summon_sovereign" }],
+        "2": [
+          { "kind": "summon_sovereign" },
+          { "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false }
+        ]
       },
       "availableTiers": ["province", "galactic"]
     },
@@ -910,10 +913,13 @@
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "acquire_possession", "count": 1 }],
+        "1": [
+          { "kind": "adjust_resource", "target": "opponent", "currency": "resources", "delta": -2 },
+          { "kind": "adjust_resource", "target": "actor", "currency": "resources", "delta": 2 }
+        ],
         "2": [
-          { "kind": "acquire_possession", "count": 1 },
-          { "kind": "set_intel_objective" }
+          { "kind": "adjust_resource", "target": "opponent", "currency": "resources", "delta": -4 },
+          { "kind": "adjust_resource", "target": "actor", "currency": "resources", "delta": 4 }
         ]
       },
       "availableTiers": ["galactic"]
@@ -1065,7 +1071,7 @@
       },
       "assignPrerequisites": [
         { "kind": "actor_role", "role": "hegemony" },
-        { "kind": "enemy_present_in_environ", "unitKind": "operative" }
+        { "kind": "enemy_prisoner_present", "scope": "environ" }
       ],
       "bonusDrawFormula": {
         "terms": [
