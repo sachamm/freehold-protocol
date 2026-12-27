@@ -27,7 +27,7 @@
 
   <!-- Kestrel Marches sub-sector highlight ring -->
   <ellipse cx="476" cy="566" rx="228" ry="205" fill="#3FA7D6" fill-opacity="0.04" stroke="#3FA7D6" stroke-width="1.25" stroke-dasharray="6 6" stroke-opacity="0.38"/>
-  <text x="276" y="758" fill="#B8C2CC" font-family="monospace" font-size="11" letter-spacing="1">SUB-SECTOR: KESTREL MARCHES</text>
+  <text x="476" y="796" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="11" letter-spacing="1">SUB-SECTOR: KESTREL MARCHES</text>
 
   <!-- Hyperjump Corridors (18 routes) -->
   <g id="space_routes">
@@ -162,7 +162,7 @@
       <circle cx="533.33" cy="566.67" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="2"/>
       <circle cx="533.33" cy="566.67" r="4" fill="#F0A43A"/>
       <text x="533.33" y="544.67" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Kestrel Reach</text>
-      <text x="533.33" y="530.67" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="10.5">KESTREL MARCHES</text>
+      <text x="533.33" y="528.67" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="10.5">KESTREL MARCHES</text>
     </g>
     <g id="sys_cinder_ford" role="button" tabindex="0" data-system-id="sys_cinder_ford" data-province-id="prov_rim_corridor" aria-label="Cinder Ford — Star System">
       <title>Cinder Ford (sys_cinder_ford) — Star System</title>
@@ -200,7 +200,7 @@
       <rect x="991" y="491" width="18" height="18" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.75"/>
       <circle cx="1000" cy="500" r="4.5" fill="#C29B57"/>
       <text x="1000" y="470" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Vanguard Gate</text>
-      <text x="1000" y="456" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">PROVINCIAL CAPITAL</text>
+      <text x="1000" y="454" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">PROVINCIAL CAPITAL</text>
     </g>
     <g id="sys_velar_crossing" role="button" tabindex="0" data-system-id="sys_velar_crossing" data-province-id="prov_rim_corridor" aria-label="Velar Crossing — Star-Faring Homeworld (Velari Homeworld)">
       <title>Velar Crossing (sys_velar_crossing) — Star-Faring Homeworld (Velari Homeworld)</title>
@@ -209,7 +209,7 @@
       <circle cx="866.67" cy="233.33" r="11" fill="#18212A" stroke="#F2B94B" stroke-width="2"/>
       <polygon points="866.67,227.83 872.17,233.33 866.67,238.83 861.17,233.33" fill="#F2B94B"/>
       <text x="866.67" y="207.33" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Velar Crossing</text>
-      <text x="866.67" y="193.33" text-anchor="middle" fill="#F2B94B" font-family="monospace" font-size="10.5">VELARI HOMEWORLD</text>
+      <text x="866.67" y="191.33" text-anchor="middle" fill="#F2B94B" font-family="monospace" font-size="10.5">VELARI HOMEWORLD</text>
     </g>
     <g id="sys_korra_belt" role="button" tabindex="0" data-system-id="sys_korra_belt" data-province-id="prov_rim_corridor" aria-label="Korra Belt — Star-Faring Homeworld (Korran Homeworld)">
       <title>Korra Belt (sys_korra_belt) — Star-Faring Homeworld (Korran Homeworld)</title>
@@ -226,7 +226,7 @@
       <circle cx="1266.67" cy="366.67" r="10" fill="#18212A" stroke="#EDF2F5" stroke-width="1.75"/>
       <circle cx="1266.67" cy="366.67" r="3.5" fill="#74B4FF"/>
       <text x="1266.67" y="344.67" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Ashen Shoal</text>
-      <text x="1266.67" y="330.67" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="10.5">IRON VEIL GATE</text>
+      <text x="1266.67" y="328.67" text-anchor="middle" fill="#B8C2CC" font-family="monospace" font-size="10.5">IRON VEIL GATE</text>
     </g>
     <g id="sys_red_anchorage" role="button" tabindex="0" data-system-id="sys_red_anchorage" data-province-id="prov_rim_corridor" aria-label="Red Anchorage — Star System">
       <title>Red Anchorage (sys_red_anchorage) — Star System</title>
@@ -243,7 +243,7 @@
       <circle cx="1066.67" cy="100" r="9" fill="#0B0F14" stroke="#EDF2F5" stroke-width="1.75"/>
       <circle cx="1066.67" cy="100" r="3" fill="#C29B57"/>
       <text x="1066.67" y="74" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Sable Watch</text>
-      <text x="1066.67" y="60" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">ARCHON VEREK</text>
+      <text x="1066.67" y="58" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">ARCHON VEREK</text>
     </g>
     <g id="sys_lumen_cross" role="button" tabindex="0" data-system-id="sys_lumen_cross" data-province-id="prov_rim_corridor" aria-label="Lumen Cross — Sovereign Seat (Matriarch Sela)">
       <title>Lumen Cross (sys_lumen_cross) — Sovereign Seat (Matriarch Sela)</title>
@@ -252,7 +252,7 @@
       <circle cx="466.67" cy="166.67" r="9" fill="#0B0F14" stroke="#EDF2F5" stroke-width="1.75"/>
       <circle cx="466.67" cy="166.67" r="3" fill="#C29B57"/>
       <text x="466.67" y="140.67" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="13.5" font-weight="bold">Lumen Cross</text>
-      <text x="466.67" y="126.67" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">MATRIARCH SELA</text>
+      <text x="466.67" y="124.67" text-anchor="middle" fill="#C29B57" font-family="monospace" font-size="10.5">MATRIARCH SELA</text>
     </g>
   </g>
 
@@ -268,7 +268,9 @@
     <rect x="1318" y="34" width="246" height="192" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5"/>
     <text x="1334" y="58" fill="#EDF2F5" font-family="sans-serif" font-size="12" font-weight="bold">SURVEY LEGEND</text>
     <line x1="1334" y1="66" x2="1548" y2="66" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.4"/>
-    <circle cx="1348" cy="86" r="8" fill="#9E2A2B" stroke="#C29B57" stroke-width="2"/>
+    <rect x="1341" y="79" width="14" height="14" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
+    <polygon points="1343,79 1345.5,74 1348,77 1350.5,74 1353,79" fill="#C29B57" stroke="#0B0F14" stroke-width="0.8"/>
+    <circle cx="1348" cy="86" r="3" fill="#C29B57"/>
     <text x="1366" y="90" fill="#EDF2F5" font-family="sans-serif" font-size="11">Provincial Capital</text>
     <circle cx="1348" cy="112" r="8" fill="#18212A" stroke="#F2B94B" stroke-width="1.75" stroke-dasharray="4 2"/>
     <text x="1366" y="116" fill="#EDF2F5" font-family="sans-serif" font-size="11">Polity Homeworld</text>
