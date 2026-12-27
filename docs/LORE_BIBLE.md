@@ -199,30 +199,107 @@ Every planetary environ declares one of six canonical terrain specializations, m
 | `prov_iron_veil` | Iron Veil | `6` | `pln_khorvath_forge` | `3` | `prov_core_meridian`, `prov_rim_corridor` |
 | `prov_drift_expanse` | Drift Expanse | `6` | `pln_solis_haven` | `4` | `prov_core_meridian`, `prov_rim_corridor` |
 
+#### Galactic-Plane Map Projection Contract (`map_galaxy_freehold.svg`, `viewBox="0 0 2000 1200"`)
+
+Per [UI_UX_SPEC.md](UI_UX_SPEC.md) §9.3, all 32 Scenario 3 star systems share one unified galactic-plane `(x, y)` coordinate frame in which all 12 `prov_rim_corridor` systems preserve their §4.3 coordinates verbatim (`x ∈ [6, 34]`, `y ∈ [10, 34]`), keeping `map_prov_rim_corridor.svg`'s affine transform 100% invariant. The remaining three provinces occupy non-overlapping regions around `prov_rim_corridor`: `prov_core_meridian` to the north (`x ∈ [8, 32]`, `y ∈ [-22, 1]`), `prov_iron_veil` to the east (`x ∈ [46, 72]`, `y ∈ [-14, 26]`), and `prov_drift_expanse` to the west (`x ∈ [-32, -6]`, `y ∈ [-16, 22]`).
+
+- **Galactic System Extents:** `x ∈ [-32, 72]` (span `104`, midpoint `20`), `y ∈ [-22, 34]` (span `56`, midpoint `6`).
+- **Uniform Aspect-Preserving Affine Projection (`viewBox="0 0 2000 1200"`):**
+  - `scale = 16`
+  - `xOffset = 1000 - 20 * 16 = 680`
+  - `yOffset = 600 - 6 * 16 = 504`
+  - `px = 680 + 16 * x`, `py = 504 + 16 * y`
+- **Pixel Bounds & Spacing Guarantees:** All 32 systems project into `px ∈ [168, 1832]` and `py ∈ [152, 1048]` (`>= 152px` margin on all sides, strictly inside `[100, 1900] × [100, 1100]`). All four province boundary polygons project into `px ∈ [88, 1912]` and `py ∈ [88, 1112]`. Minimum pairwise inter-system Euclidean distance is `101.19px` (`sys_cinder_ford` ↔ `sys_red_anchorage`, `>= 80px`), preventing `>= 32px` hit-target collisions.
+
+#### Province Boundary Polygons (Galactic `(x, y)` Coordinates)
+
+Ordered clockwise vertex arrays in the galactic `(x, y)` frame. Every star system lies strictly inside its own province polygon (`>= 2.00` galactic units / `>= 32.0px` interior edge margin), and all four polygons are simple, non-self-intersecting, and pairwise disjoint.
+
+| Province ID | Ordered Vertex Array `[(x, y), ...]` |
+|---|---|
+| `prov_core_meridian` | `[(4, -26), (36, -26), (37, -14), (36, 4), (20, 6), (4, 4), (3, -14)]` |
+| `prov_rim_corridor` | `[(3, 8), (37, 8), (38, 22), (34, 36), (19, 38), (5, 34), (2, 20)]` |
+| `prov_iron_veil` | `[(43, -10), (65, -19), (77, 12), (56, 31), (42, 18), (41, 4)]` |
+| `prov_drift_expanse` | `[(-37, -10), (-14, -21), (-2, -4), (-1, 10), (-8, 27), (-29, 20)]` |
+
 #### Additional Provinces & Star Systems (20 Systems Beyond Rim Corridor)
 
-| Province | System ID | Display Name | Primary Planet | Special Role |
-|---|---|---|---|---|
-| `prov_core_meridian` | `sys_aurelia` | Aurelia | `pln_aurelia_prime` | Central Government Seat & First Province Capital (`hqForbidden: true`) |
-| `prov_core_meridian` | `sys_meridian_arch` | Meridian Arch | `pln_meridian_arch` | Naval Admiralty drydocks (`hqForbidden: true`) |
-| `prov_core_meridian` | `sys_valen_court` | Valen Court | `pln_valen_court` | Seat of Sovereign `sov_chancellor_orla` |
-| `prov_core_meridian` | `sys_halcyon_ring` | Halcyon Ring | `pln_halcyon_ring` | Core diplomatic enclave |
-| `prov_core_meridian` | `sys_censor_gate` | Censor Gate | `pln_censor_gate` | ISD interrogation prison world (`hqForbidden: true`) |
-| `prov_core_meridian` | `sys_palladium` | Palladium | `pln_palladium` | Treasury vault world |
-| `prov_core_meridian` | `sys_vectis` | Vectis | `pln_vectis` | Core-to-Rim junction hub |
-| `prov_core_meridian` | `sys_calder_bank` | Calder Bank | `pln_calder_bank` | Commercial clearinghouse |
-| `prov_iron_veil` | `sys_khorvath` | Khorvath | `pln_khorvath_forge` | Provincial Capital (`hqForbidden: true`) |
-| `prov_iron_veil` | `sys_tethys` | Tethys | `pln_tethys_deep` | `pol_tethyan` Star-Faring Homeworld |
-| `prov_iron_veil` | `sys_slag_crown` | Slag Crown | `pln_slag_crown` | Heavy armor-plate foundries |
-| `prov_iron_veil` | `sys_ferrum_deep` | Ferrum Deep | `pln_ferrum_deep` | Seat of Sovereign `sov_warden_torv` |
-| `prov_iron_veil` | `sys_anvil_pass` | Anvil Pass | `pln_anvil_pass` | Strategic choke-point fortress |
-| `prov_iron_veil` | `sys_bellows_arc` | Bellows Arc | `pln_bellows_arc` | Seat of Sovereign `sov_guildmaster_tarik` |
-| `prov_drift_expanse` | `sys_solis` | Solis | `pln_solis_haven` | Provincial Capital (`hqForbidden: true`) |
-| `prov_drift_expanse` | `sys_syra_reach` | Syra Reach | `pln_syra_spire` | `pol_syrani` Star-Faring Homeworld |
-| `prov_drift_expanse` | `sys_shatter_belt` | Shatter Belt | `pln_shatter_belt` | Smuggler refit archipelago |
-| `prov_drift_expanse` | `sys_quiet_well` | Quiet Well | `pln_quiet_well` | Seat of Sovereign `sov_oracle_nyx` |
-| `prov_drift_expanse` | `sys_ember_wake` | Ember Wake | `pln_ember_wake` | Volatile geothermal frontier |
-| `prov_drift_expanse` | `sys_far_cairn` | Far Cairn | `pln_far_cairn` | Remote precursor monument world |
+*(For the 12 `prov_rim_corridor` star systems and their canonical `(x, y)` coordinates, see §4.3 above; all 12 coordinates are carried into Scenario 3 verbatim.)*
+
+| Province | System ID | Display Name | Primary Planet | Coordinates `(x, y)` | Special Role |
+|---|---|---|---|---|---|
+| `prov_core_meridian` | `sys_aurelia` | Aurelia | `pln_aurelia_prime` | `(20, -11)` | Central Government Seat & First Province Capital (`hqForbidden: true`) |
+| `prov_core_meridian` | `sys_meridian_arch` | Meridian Arch | `pln_meridian_arch` | `(32, -13)` | Naval Admiralty drydocks (`hqForbidden: true`) |
+| `prov_core_meridian` | `sys_valen_court` | Valen Court | `pln_valen_court` | `(9, -13)` | Seat of Sovereign `sov_chancellor_orla` |
+| `prov_core_meridian` | `sys_halcyon_ring` | Halcyon Ring | `pln_halcyon_ring` | `(8, -2)` | Core diplomatic enclave |
+| `prov_core_meridian` | `sys_censor_gate` | Censor Gate | `pln_censor_gate` | `(13, -22)` | ISD interrogation prison world (`hqForbidden: true`) |
+| `prov_core_meridian` | `sys_palladium` | Palladium | `pln_palladium` | `(26, -22)` | Treasury vault world |
+| `prov_core_meridian` | `sys_vectis` | Vectis | `pln_vectis` | `(20, 1)` | Core-to-Rim junction hub |
+| `prov_core_meridian` | `sys_calder_bank` | Calder Bank | `pln_calder_bank` | `(31, -2)` | Commercial clearinghouse |
+| `prov_iron_veil` | `sys_khorvath` | Khorvath | `pln_khorvath_forge` | `(60, 4)` | Provincial Capital (`hqForbidden: true`) |
+| `prov_iron_veil` | `sys_tethys` | Tethys | `pln_tethys_deep` | `(54, 26)` | `pol_tethyan` Star-Faring Homeworld |
+| `prov_iron_veil` | `sys_slag_crown` | Slag Crown | `pln_slag_crown` | `(64, -14)` | Heavy armor-plate foundries |
+| `prov_iron_veil` | `sys_ferrum_deep` | Ferrum Deep | `pln_ferrum_deep` | `(72, 12)` | Seat of Sovereign `sov_warden_torv` |
+| `prov_iron_veil` | `sys_anvil_pass` | Anvil Pass | `pln_anvil_pass` | `(46, 12)` | Strategic choke-point fortress |
+| `prov_iron_veil` | `sys_bellows_arc` | Bellows Arc | `pln_bellows_arc` | `(48, -4)` | Seat of Sovereign `sov_guildmaster_tarik` |
+| `prov_drift_expanse` | `sys_solis` | Solis | `pln_solis_haven` | `(-18, -2)` | Provincial Capital (`hqForbidden: true`) |
+| `prov_drift_expanse` | `sys_syra_reach` | Syra Reach | `pln_syra_spire` | `(-6, 4)` | `pol_syrani` Star-Faring Homeworld |
+| `prov_drift_expanse` | `sys_shatter_belt` | Shatter Belt | `pln_shatter_belt` | `(-10, 22)` | Smuggler refit archipelago |
+| `prov_drift_expanse` | `sys_quiet_well` | Quiet Well | `pln_quiet_well` | `(-14, -16)` | Seat of Sovereign `sov_oracle_nyx` |
+| `prov_drift_expanse` | `sys_ember_wake` | Ember Wake | `pln_ember_wake` | `(-26, 14)` | Volatile geothermal frontier |
+| `prov_drift_expanse` | `sys_far_cairn` | Far Cairn | `pln_far_cairn` | `(-32, -8)` | Remote precursor monument world |
+
+#### Intra-Province Jump Routes Beyond Rim Corridor (`spaceRoutes`)
+
+*(The 18 internal `prov_rim_corridor` jump routes in §4.3 remain intact and combine with the 28 intra-province routes below plus the 10 inter-province routes for 56 total galactic corridors.)*
+
+| Province | Origin System | Destination System | `jumpDistance` | `hazardModifier` | Route Character |
+|---|---|---|---|---|---|
+| `prov_core_meridian` | `sys_aurelia` | `sys_vectis` | `1` | `0` | Central-to-Rim trunk spine |
+| `prov_core_meridian` | `sys_aurelia` | `sys_meridian_arch` | `1` | `0` | Admiralty dispatch corridor |
+| `prov_core_meridian` | `sys_aurelia` | `sys_valen_court` | `1` | `0` | Chancellery transit lane |
+| `prov_core_meridian` | `sys_aurelia` | `sys_palladium` | `1` | `0` | Treasury bullion escort route |
+| `prov_core_meridian` | `sys_aurelia` | `sys_censor_gate` | `1` | `0` | ISD prisoner transfer lane |
+| `prov_core_meridian` | `sys_vectis` | `sys_halcyon_ring` | `1` | `0` | Western Core diplomatic loop |
+| `prov_core_meridian` | `sys_vectis` | `sys_calder_bank` | `1` | `0` | Eastern Core clearinghouse lane |
+| `prov_core_meridian` | `sys_halcyon_ring` | `sys_valen_court` | `1` | `0` | Aristocratic charter corridor |
+| `prov_core_meridian` | `sys_calder_bank` | `sys_meridian_arch` | `1` | `0` | Naval supply artery |
+| `prov_core_meridian` | `sys_valen_court` | `sys_censor_gate` | `2` | `0` | Northern patrol ring |
+| `prov_core_meridian` | `sys_meridian_arch` | `sys_palladium` | `2` | `0` | Armored reserve corridor |
+| `prov_core_meridian` | `sys_censor_gate` | `sys_palladium` | `2` | `+1` | High-security outer Core perimeter |
+| `prov_iron_veil` | `sys_khorvath` | `sys_anvil_pass` | `1` | `0` | Fortress supply trunk |
+| `prov_iron_veil` | `sys_khorvath` | `sys_bellows_arc` | `1` | `0` | Smelter guild highway |
+| `prov_iron_veil` | `sys_khorvath` | `sys_slag_crown` | `1` | `+1` | Heavy foundry ore lane |
+| `prov_iron_veil` | `sys_khorvath` | `sys_ferrum_deep` | `1` | `0` | Deep-mine garrison spur |
+| `prov_iron_veil` | `sys_khorvath` | `sys_tethys` | `2` | `0` | Hydro-coolant freight corridor |
+| `prov_iron_veil` | `sys_anvil_pass` | `sys_bellows_arc` | `1` | `0` | Western Veil picket line |
+| `prov_iron_veil` | `sys_anvil_pass` | `sys_tethys` | `2` | `+1` | Southern Veil patrol route |
+| `prov_iron_veil` | `sys_slag_crown` | `sys_ferrum_deep` | `2` | `+1` | Slag-field outer bypass |
+| `prov_drift_expanse` | `sys_solis` | `sys_syra_reach` | `1` | `0` | Provincial capital courier lane |
+| `prov_drift_expanse` | `sys_solis` | `sys_quiet_well` | `1` | `+1` | Syrani archive approach |
+| `prov_drift_expanse` | `sys_solis` | `sys_ember_wake` | `2` | `+1` | Geothermal frontier spur |
+| `prov_drift_expanse` | `sys_solis` | `sys_far_cairn` | `2` | `+2` | Deep-drift monument run |
+| `prov_drift_expanse` | `sys_syra_reach` | `sys_shatter_belt` | `2` | `+1` | Archipelago smuggler track |
+| `prov_drift_expanse` | `sys_shatter_belt` | `sys_ember_wake` | `2` | `+1` | Unpatrolled rimward rift |
+| `prov_drift_expanse` | `sys_quiet_well` | `sys_far_cairn` | `2` | `+2` | Precursor nebula drift |
+| `prov_drift_expanse` | `sys_ember_wake` | `sys_far_cairn` | `2` | `+2` | Outer Expanse hazard loop |
+
+#### Inter-Province Jump Routes (`spaceRoutes`)
+
+Matches the Provincial Summary adjacency graph 1:1 across all 5 adjacent province pairs. By design, there is **no direct jump corridor** between `prov_iron_veil` and `prov_drift_expanse`; transit between them passes through `prov_core_meridian` or `prov_rim_corridor`.
+
+| Province Pair | Origin System | Destination System | `jumpDistance` | `hazardModifier` | Route Character |
+|---|---|---|---|---|---|
+| `prov_core_meridian` ↔ `prov_rim_corridor` | `sys_vectis` | `sys_velar_crossing` | `1` | `0` | Primary Core-to-Rim transit spine |
+| `prov_core_meridian` ↔ `prov_rim_corridor` | `sys_calder_bank` | `sys_sable_watch` | `2` | `0` | Eastern charter customs lane |
+| `prov_core_meridian` ↔ `prov_iron_veil` | `sys_calder_bank` | `sys_bellows_arc` | `2` | `0` | Core-Veil industrial excise trunk |
+| `prov_core_meridian` ↔ `prov_iron_veil` | `sys_meridian_arch` | `sys_slag_crown` | `2` | `+1` | Admiralty armor-plate corridor |
+| `prov_core_meridian` ↔ `prov_drift_expanse` | `sys_halcyon_ring` | `sys_syra_reach` | `2` | `0` | Diplomatic archive corridor |
+| `prov_core_meridian` ↔ `prov_drift_expanse` | `sys_valen_court` | `sys_quiet_well` | `2` | `+1` | High-latitude courier rift |
+| `prov_rim_corridor` ↔ `prov_iron_veil` | `sys_ashen_shoal` | `sys_anvil_pass` | `1` | `0` | Border trade lane & fortified gate |
+| `prov_rim_corridor` ↔ `prov_iron_veil` | `sys_korra_belt` | `sys_tethys` | `2` | `+1` | Korran-Tethyan guild bypass |
+| `prov_rim_corridor` ↔ `prov_drift_expanse` | `sys_lumen_cross` | `sys_syra_reach` | `2` | `0` | Lumen Cross gateway corridor |
+| `prov_rim_corridor` ↔ `prov_drift_expanse` | `sys_marrow_bend` | `sys_shatter_belt` | `2` | `+2` | Smuggler deep-drift crossing |
 
 #### 10 Planetary Secret Archetypes (Tier 3 `data/events/`)
 
@@ -302,25 +379,33 @@ Every planetary environ declares one of six canonical terrain specializations, m
 | `sov_guildmaster_tarik` | Guildmaster Tarik | `prov_iron_veil` | `pln_bellows_arc` | `both` | Korran smelter baron; strengthens industrial uprisings |
 | `sov_oracle_nyx` | Archivist-Oracle Nyx | `prov_drift_expanse` | `pln_quiet_well` | `insurgent` | Reclusive Syrani keeper; unlocks archive intelligence bonuses |
 
-### 5.4 Military Unit Templates (`units.json` — 15 Canonical Templates)
+### 5.4 Military Unit Templates (`units.json` — 21 Canonical Templates)
 
-| Unit ID | Role | Display Name | `unitClass` | `recruitmentCategory` | Key Mechanical Profile |
+*Includes all **17** templates shipped in `data/units/units.json` (5 Hegemony + 12 Insurgent covering all 6 `environAffinity` terrain types across garrison and mobile lines) plus **4** Tier 2–3 Hegemony heavy space templates (`unit_heg_carrier_wing`, `unit_heg_dreadnought_group`, `unit_heg_siege_barrage`, `unit_heg_worldbreaker_array`).*
+
+| Unit ID | Role | Display Name | `unitClass` / S1 `category` | `recruitmentCategory` / `environAffinity` | Key Mechanical Profile |
 |---|---|---|---|---|---|
-| `unit_heg_militia` | `hegemony` | Directorate Militia | `garrison` | `any` | Low-cost planetary police; non-mobile surface defense |
-| `unit_heg_line_regiment` | `hegemony` | Line Regiment | `ground` | `any` | Standard mobile infantry; urban/wild frontline backbone |
-| `unit_heg_iron_vanguard` | `hegemony` | Iron Vanguard | `elite` | `any` | High-endurance shock troops; unpaid upkeep downgrades to `unit_heg_line_regiment` |
-| `unit_heg_isd_hunters` | `hegemony` | ISD Hunter Squad | `specialist_ambush` | `any` | `ambushOnCharacterSearch: true`; counter-insurgency specialists |
-| `unit_heg_patrol_corvette` | `hegemony` | Patrol Corvette | `space` | `space` | Fast orbital interceptor (`canInterceptInOrbit: true`) |
-| `unit_heg_carrier_wing` | `hegemony` | Assault Carrier | `space` | `space` | High `transportCapacity` for interplanetary landings |
-| `unit_heg_dreadnought_group` | `hegemony` | Dreadnought Group | `space` | `space` | Heavy orbital battle group (`canRakeFire: true`, `canOrbitalAssault: true`) |
-| `unit_heg_siege_barrage` | `hegemony` | Siege Barrage Wing | `space` | `space` | Tier 3 `atrocityCapabilities: ["devastate_environ"]` |
-| `unit_heg_worldbreaker_array` | `hegemony` | Worldbreaker Array | `space` | `space` | Tier 3 `atrocityCapabilities: ["devastate_environ", "destroy_planet"]` |
-| `unit_ins_uprising_militia` | `insurgent` | Uprising Militia | `detachment` | `urban` | `recruitmentSources: ["uprising"]`; spawned during local rebellions, non-mobile planetary defenders |
-| `unit_ins_civic_cell` | `insurgent` | Civic Insurgent Cell | `detachment` | `urban` | Purchased under `urban` category; strong in `terr_arcology` / `terr_foundry` |
-| `unit_ins_frontier_rangers` | `insurgent` | Frontier Rangers | `detachment` | `wild` | Purchased under `wild` category; strong in `terr_badlands` / `terr_canopy` |
-| `unit_ins_raider_corvette` | `insurgent` | Raider Corvette | `space` | `space` | High-evasion mobile raider (`canInterceptInOrbit: true`) |
-| `unit_ins_blockade_runner` | `insurgent` | Blockade Runner | `space` | `space` | Light stealth transport carrier |
-| `unit_ins_compact_commandos` | `insurgent` | Compact Commandos | `elite` | `any` | `recruitmentSources: ["hq_only"]`; elite covert strike battalion |
+| `unit_heg_militia` | `hegemony` | Directorate Militia | `garrison` / `militia` | `any` / `—` | Low-cost planetary police; non-mobile surface defense |
+| `unit_heg_line_regiment` | `hegemony` | Line Regiment | `ground` / `line` | `any` / `—` | Standard mobile infantry; urban/wild frontline backbone |
+| `unit_heg_iron_vanguard` | `hegemony` | Iron Vanguard | `elite` / `line` | `any` / `—` | High-endurance shock troops (T2–T3); unpaid upkeep downgrades to `unit_heg_line_regiment` |
+| `unit_heg_isd_hunters` | `hegemony` | ISD Hunter Squad | `specialist_ambush` / `patrol` | `any` / `—` | `ambushOnCharacterSearch: true`; counter-insurgency specialists |
+| `unit_heg_patrol_corvette` | `hegemony` | Patrol Corvette | `space` / `patrol` | `space` / `—` | Fast orbital interceptor (`canInterceptInOrbit: true`) |
+| `unit_heg_carrier_wing` | `hegemony` | Assault Carrier | `space` / `—` *(T2–T3)* | `space` / `—` | High `transportCapacity` for interplanetary landings |
+| `unit_heg_dreadnought_group` | `hegemony` | Dreadnought Group | `space` / `—` *(T2–T3)* | `space` / `—` | Heavy orbital battle group (`canRakeFire: true`, `canOrbitalAssault: true`) |
+| `unit_heg_siege_barrage` | `hegemony` | Siege Barrage Wing | `space` / `—` *(T3)* | `space` / `—` | Tier 3 `atrocityCapabilities: ["devastate_environ"]` |
+| `unit_heg_worldbreaker_array` | `hegemony` | Worldbreaker Array | `space` / `—` *(T3)* | `space` / `—` | Tier 3 `atrocityCapabilities: ["devastate_environ", "destroy_planet"]` |
+| `unit_ins_uprising_militia` | `insurgent` | Uprising Militia | `detachment` / `insurgent_garrison` | `urban` / `urban` | `recruitmentSources: ["uprising"]`; non-mobile `terr_arcology` / `terr_foundry` planetary defenders |
+| `unit_ins_canopy_militia` | `insurgent` | Canopy Uprising Militia | `detachment` / `insurgent_garrison` | `wild` / `wild` | `recruitmentSources: ["uprising"]`; non-mobile `terr_canopy` uprising defenders |
+| `unit_ins_pelagic_militia` | `insurgent` | Pelagic Uprising Militia | `detachment` / `insurgent_garrison` | `wild` / `liquid` | `recruitmentSources: ["uprising"]`; non-mobile `terr_submerged` uprising defenders |
+| `unit_ins_vault_militia` | `insurgent` | Citadel Uprising Militia | `detachment` / `insurgent_garrison` | `urban` / `subterranean` | `recruitmentSources: ["uprising"]`; non-mobile subterranean `terr_citadel` uprising defenders |
+| `unit_ins_badlands_militia` | `insurgent` | Badlands Uprising Militia | `detachment` / `insurgent_garrison` | `wild` / `fire` | `recruitmentSources: ["uprising"]`; non-mobile `terr_badlands` uprising defenders |
+| `unit_ins_crag_militia` | `insurgent` | Watchtower Uprising Militia | `detachment` / `insurgent_garrison` | `wild` / `air` | `recruitmentSources: ["uprising"]`; non-mobile high-altitude `terr_citadel` uprising defenders |
+| `unit_ins_civic_cell` | `insurgent` | Civic Insurgent Cell | `detachment` / `insurgent_mobile` | `urban` / `urban` | Purchased under `urban` category; mobile fighters strong in `terr_arcology` / `terr_foundry` |
+| `unit_ins_frontier_rangers` | `insurgent` | Frontier Rangers | `detachment` / `insurgent_mobile` | `wild` / `wild` | Purchased under `wild` category; mobile scouts strong in `terr_canopy` |
+| `unit_ins_badlands_raiders` | `insurgent` | Badlands Raider Column | `detachment` / `insurgent_mobile` | `wild` / `fire` | Purchased under `wild` category; mobile strike column strong in `terr_badlands` |
+| `unit_ins_raider_corvette` | `insurgent` | Raider Corvette | `space` / `insurgent_mobile` | `space` / `air` | High-evasion mobile raider (`canInterceptInOrbit: true`); atmospheric/orbital skirmisher |
+| `unit_ins_blockade_runner` | `insurgent` | Blockade Runner | `space` / `insurgent_mobile` | `space` / `liquid` | Light stealth transport carrier; hydro-capable blockade skimmer |
+| `unit_ins_compact_commandos` | `insurgent` | Compact Commandos | `elite` / `insurgent_mobile` | `any` / `subterranean` | `recruitmentSources: ["hq_only"]`; elite covert strike battalion |
 
 ### 5.5 Original Possessions (`data/possessions/` — 24 Canonical Items)
 
