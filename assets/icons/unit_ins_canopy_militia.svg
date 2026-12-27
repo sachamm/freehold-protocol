@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Canopy Uprising Militia Unit Icon">
+  <title>Canopy Uprising Militia</title>
+  <polygon points="14,3 34,3 45,14 45,34 34,45 14,45 3,34 3,14" fill="#0B0F14" stroke="#F0A43A" stroke-width="2"/>
+  <polygon points="16,7 32,7 41,16 41,32 32,41 16,41 7,32 7,16" fill="#1B2430" stroke="#F2B94B" stroke-width="1" stroke-dasharray="4 2"/>
+  <!-- Layered canopy fronds -->
+  <polygon points="24,10 34,22 28,22 36,33 12,33 20,22 14,22" fill="#4CC38A" fill-opacity="0.25" stroke="#4CC38A" stroke-width="1.75" stroke-linejoin="miter"/>
+  <line x1="24" y1="14" x2="24" y2="38" stroke="#F2B94B" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="18,28 24,22 30,28" fill="none" stroke="#E8E4DA" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="miter"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Establish Safehouse Mission Icon">
+  <title>Mission B: Establish Safehouse</title>
+  <polygon points="10,2 22,2 30,10 30,22 22,30 10,30 2,22 2,10" fill="#0B0F14" stroke="#F0A43A" stroke-width="1.75"/>
+  <!-- Concealed shelter roof and beacon -->
+  <polygon points="16,7 26,16 23,16 23,24 9,24 9,16 6,16" fill="#1B2430" stroke="#F2B94B" stroke-width="1.5" stroke-linejoin="miter"/>
+  <rect x="14" y="17" width="4" height="7" fill="#D9822B"/>
+  <circle cx="16" cy="13" r="1.8" fill="#4CC38A"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="PDB Up Badge">
+  <title>Badge: Planetary Defense Base Up</title>
+  <!-- Operational orbital-defense shield -->
+  <path d="M16,3 L28,7.5 V16.5 C28,23 22.8,27.2 16,29.5 C9.2,27.2 4,23 4,16.5 V7.5 Z" fill="#0B0F14" stroke="#74B4FF" stroke-width="2" stroke-linejoin="miter"/>
+  <!-- Active orbital defense dome and emitter -->
+  <path d="M9.5,20 A6.5,6.5 0 0,1 22.5,20 Z" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5"/>
+  <line x1="16" y1="7" x2="16" y2="14" stroke="#4CC38A" stroke-width="2.25" stroke-linecap="round"/>
+  <path d="M11.5,11 A6,6 0 0,1 20.5,11" fill="none" stroke="#4CC38A" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

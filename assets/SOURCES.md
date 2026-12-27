@@ -8,4 +8,72 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 
 | File Path | Author / Tool | License | Notes / Provenance |
 |---|---|---|---|
-| *(No binary/media assets committed yet)* | — | — | Initial repository scaffold |
+| `assets/icons/crest_freehold_compact.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original faction crest for The Freehold Compact (notched bevel octagon + open-ring compass star) |
+| `assets/icons/crest_sovereign_directorate.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original faction crest for The Sovereign Directorate (double-rule square + hexagonal plumb-line seal) |
+| `assets/icons/unit_heg_militia.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Directorate Militia (`unit_heg_militia`) |
+| `assets/icons/unit_heg_patrol_corvette.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Patrol Corvette (`unit_heg_patrol_corvette`) |
+| `assets/icons/unit_heg_line_regiment.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Line Regiment (`unit_heg_line_regiment`) |
+| `assets/icons/unit_heg_isd_hunters.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for ISD Hunter Squad (`unit_heg_isd_hunters`) |
+| `assets/icons/unit_heg_iron_vanguard.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Iron Vanguard (`unit_heg_iron_vanguard`) |
+| `assets/icons/unit_ins_uprising_militia.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Uprising Militia (`unit_ins_uprising_militia`) |
+| `assets/icons/unit_ins_canopy_militia.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Canopy Uprising Militia (`unit_ins_canopy_militia`) |
+| `assets/icons/unit_ins_pelagic_militia.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Pelagic Uprising Militia (`unit_ins_pelagic_militia`) |
+| `assets/icons/unit_ins_vault_militia.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Citadel Uprising Militia (`unit_ins_vault_militia`) |
+| `assets/icons/unit_ins_badlands_militia.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Badlands Uprising Militia (`unit_ins_badlands_militia`) |
+| `assets/icons/unit_ins_crag_militia.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Watchtower Uprising Militia (`unit_ins_crag_militia`) |
+| `assets/icons/unit_ins_civic_cell.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Civic Insurgent Cell (`unit_ins_civic_cell`) |
+| `assets/icons/unit_ins_frontier_rangers.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Frontier Rangers (`unit_ins_frontier_rangers`) |
+| `assets/icons/unit_ins_raider_corvette.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Raider Corvette (`unit_ins_raider_corvette`) |
+| `assets/icons/unit_ins_blockade_runner.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Blockade Runner (`unit_ins_blockade_runner`) |
+| `assets/icons/unit_ins_compact_commandos.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Compact Commandos (`unit_ins_compact_commandos`) |
+| `assets/icons/unit_ins_badlands_raiders.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Badlands Raider Column (`unit_ins_badlands_raiders`) |
+| `assets/icons/mission_S.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Sabotage (`S`) |
+| `assets/icons/mission_D.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Diplomacy (`D`) |
+| `assets/icons/mission_R_start.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Ignite Uprising (`R_start`) |
+| `assets/icons/mission_R_stop.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Pacify Uprising (`R_stop`) |
+| `assets/icons/mission_C.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Civic Coup / Regime Purge (`C`) |
+| `assets/icons/mission_I.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Reconnaissance / Surveillance (`I`) |
+| `assets/icons/mission_F.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Extract Detainees / Recover Officers (`F`) |
+| `assets/icons/mission_A.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Targeted Elimination / Sanction Target (`A`) |
+| `assets/icons/mission_B.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Establish Safehouse (`B`) |
+| `assets/icons/mission_T.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Turn Garrison (`T`) |
+| `assets/icons/mission_G.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Recruit Operative (`G`) |
+| `assets/icons/mission_P.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Acquire Contraband (`P`) |
+| `assets/icons/terrain_arcology.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original terrain icon for Arcology Sprawl (`terr_arcology`) |
+| `assets/icons/terrain_foundry.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original terrain icon for Industrial Foundry (`terr_foundry`) |
+| `assets/icons/terrain_canopy.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original terrain icon for Deep Canopy (`terr_canopy`) |
+| `assets/icons/terrain_badlands.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original terrain icon for Cinder Badlands (`terr_badlands`) |
+| `assets/icons/terrain_submerged.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original terrain icon for Abyssal Trench (`terr_submerged`) |
+| `assets/icons/terrain_citadel.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original terrain icon for Highland Citadel (`terr_citadel`) |
+| `assets/icons/status_detected.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original status icon for Detected operative state |
+| `assets/icons/status_wounded.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original status icon for Wounded operative state |
+| `assets/icons/status_prisoner.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original status icon for Prisoner custody state |
+| `assets/icons/status_healing_ready.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original status icon for Healing Ready state |
+| `assets/icons/status_concealed_stack.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original status icon for Concealed military stack |
+| `assets/icons/status_reaction_available.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original status icon for Reaction Available indicator |
+| `assets/icons/pos_weapon.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Weapon possessions |
+| `assets/icons/pos_object.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Object possessions |
+| `assets/icons/pos_companion.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Companion possessions |
+| `assets/icons/trp_insurgent.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Freehold Compact personal transports |
+| `assets/icons/trp_hegemony.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Sovereign Directorate personal transports |
+| `assets/icons/cr_unique.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Unique Creature encounters |
+| `assets/icons/pop_sentry.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Auto-Sentry fallback encounters |
+| `assets/portraits/portrait_op_talia_voss.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Talia Voss (`op_talia_voss`) |
+| `assets/portraits/portrait_op_bren_kalloway.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Bren Kalloway (`op_bren_kalloway`) |
+| `assets/portraits/portrait_op_mira_solen.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Mira Solen (`op_mira_solen`) |
+| `assets/portraits/portrait_op_corin_hale.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Corin Hale (`op_corin_hale`) |
+| `assets/portraits/portrait_op_vesper_lin.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Vesper Lin (`op_vesper_lin`) |
+| `assets/portraits/portrait_op_dax_morr.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Dax Morr (`op_dax_morr`) |
+| `assets/portraits/portrait_op_sera_kade.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Sera Kade (`op_sera_kade`) |
+| `assets/portraits/portrait_cmd_marcus_halden.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Sector Marshal Halden (`cmd_marcus_halden`) |
+| `assets/portraits/portrait_cmd_veronica_kess.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Inquisitor Kess (`cmd_veronica_kess`) |
+| `assets/portraits/portrait_cmd_aldrich_vorn.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Commissar Vorn (`cmd_aldrich_vorn`) |
+| `assets/portraits/portrait_cmd_helena_drake.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Captain Drake (`cmd_helena_drake`) |
+| `assets/portraits/portrait_cmd_cassian_ruth.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Agent Ruth (`cmd_cassian_ruth`) |
+| `assets/maps/map_sys_kestrel_reach.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original Survey-Plate star system chart for Kestrel Reach (`sys_kestrel_reach`) |
+| `assets/ui/badge_rebellion.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original UI warning badge for Active Rebellion (`#F16A6F` triangle) |
+| `assets/ui/badge_pdb_up.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original UI badge for operational Planetary Defense Base (`up`) |
+| `assets/ui/badge_pdb_down.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original UI badge for suppressed Planetary Defense Base (`down`) |
+| `assets/ui/badge_hq_hidden.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original UI badge for concealed Command Cell (Hidden HQ) |
+| `assets/ui/badge_hazard.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original UI badge for Hyperjump Drift Hazard (`#7A4E9D` fill + `#B78FE0` border) |
+| `assets/ui/theme-tokens.json` | Freehold Protocol Contributors (hand-authored JSON) | Original (MIT) | Wave 2D declarative WCAG 2.1 Survey-Plate theme tokens (`--sc-*` custom properties) |

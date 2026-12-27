@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Freehold Compact Transport Glyph">
+  <title>Transport: Freehold Compact</title>
+  <polygon points="10,2 22,2 30,10 30,22 22,30 10,30 2,22 2,10" fill="#0B0F14" stroke="#F0A43A" stroke-width="1.75"/>
+  <!-- Sleek courier transport silhouette -->
+  <polygon points="16,6 24,22 18.5,20 16,25 13.5,20 8,22" fill="#D9822B" stroke="#F2B94B" stroke-width="1.5" stroke-linejoin="miter"/>
+  <circle cx="16" cy="14.5" r="2" fill="#0B0F14"/>
+</svg>

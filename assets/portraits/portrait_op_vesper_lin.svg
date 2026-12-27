@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Vesper Lin">
+  <title>Vesper Lin — Freehold Compact Stealth Operative</title>
+  <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
+  <!-- Deep stealth cowl / hood -->
+  <polygon points="20,116 32,78 40,34 64,18 88,34 96,78 108,116" fill="#10161B" stroke="#B8C2CC" stroke-width="2"/>
+  <polygon points="44,44 64,28 84,44 80,68 64,78 48,68" fill="#0B0F14" stroke="#F0A43A" stroke-width="1.5"/>
+  <!-- Upper face band -->
+  <polygon points="49,44 79,44 77,55 51,55" fill="#E8E4DA"/>
+  <!-- Sharp stealth eyes -->
+  <polygon points="52,48 61,49 59,51 53,51" fill="#0B0F14"/>
+  <polygon points="76,48 67,49 69,51 75,51" fill="#0B0F14"/>
+  <!-- Geometric half-mask respirator -->
+  <polygon points="50,55 78,55 74,71 64,76 54,71" fill="#2E3A46" stroke="#F2B94B" stroke-width="1.5"/>
+  <line x1="58" y1="62" x2="70" y2="62" stroke="#EDF2F5" stroke-width="1.5"/>
+  <line x1="60" y1="67" x2="68" y2="67" stroke="#EDF2F5" stroke-width="1.5"/>
+</svg>

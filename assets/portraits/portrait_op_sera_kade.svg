@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Sera Kade">
+  <title>Sera Kade — Freehold Compact Field Medic</title>
+  <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
+  <!-- Medical coat & clean collar -->
+  <path d="M22,116 L32,86 L52,78 L64,86 L76,78 L96,86 L106,116 Z" fill="#2E3A46" stroke="#EDF2F5" stroke-width="2"/>
+  <polygon points="52,78 64,98 76,78" fill="#0B0F14" stroke="#4CC38A" stroke-width="1.75"/>
+  <!-- Field triage emerald cross badge -->
+  <path d="M84,94 H88 V98 H92 V102 H88 V106 H84 V102 H80 V98 H84 Z" fill="#4CC38A"/>
+  <!-- Neck & head -->
+  <rect x="57" y="66" width="14" height="14" fill="#E8E4DA" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,26 80,36 79,58 64,70 49,58 48,36" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
+  <!-- Neat tied hair crown -->
+  <circle cx="64" cy="21" r="8" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <polygon points="46,44 48,27 64,21 80,27 82,44 75,34 53,34" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Diagnostic earpiece -->
+  <circle cx="81" cy="50" r="3" fill="#4CC38A" stroke="#0B0F14" stroke-width="1.25"/>
+  <!-- Calm eyes & expression -->
+  <line x1="54" y1="46" x2="60" y2="46" stroke="#0B0F14" stroke-width="2.25" stroke-linecap="round"/>
+  <line x1="68" y1="46" x2="74" y2="46" stroke="#0B0F14" stroke-width="2.25" stroke-linecap="round"/>
+  <line x1="59" y1="59" x2="69" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Diplomacy Mission Icon">
+  <title>Mission D: Diplomacy</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Balanced treaty scales -->
+  <line x1="16" y1="7" x2="16" y2="24" stroke="#EDF2F5" stroke-width="1.75" stroke-linecap="round"/>
+  <line x1="11" y1="24" x2="21" y2="24" stroke="#C29B57" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="11" x2="24" y2="11" stroke="#F2B94B" stroke-width="1.75" stroke-linecap="round"/>
+  <path d="M8,11 L5.5,18 A3.5,3.5 0 0,0 10.5,18 Z" fill="#3FA7D6" stroke="#EDF2F5" stroke-width="1.25"/>
+  <path d="M24,11 L21.5,18 A3.5,3.5 0 0,0 26.5,18 Z" fill="#3FA7D6" stroke="#EDF2F5" stroke-width="1.25"/>
+</svg>

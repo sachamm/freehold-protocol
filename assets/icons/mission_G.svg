@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Recruit Operative Mission Icon">
+  <title>Mission G: Recruit Operative</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Operative silhouette + recruitment plus -->
+  <circle cx="13" cy="11.5" r="3.8" fill="#EDF2F5"/>
+  <path d="M6.5,24 C6.5,19 9.2,17 13,17 C16.8,17 19.5,19 19.5,24 Z" fill="#E8E4DA"/>
+  <line x1="23" y1="9" x2="23" y2="17" stroke="#4CC38A" stroke-width="2.25" stroke-linecap="round"/>
+  <line x1="19" y1="13" x2="27" y2="13" stroke="#4CC38A" stroke-width="2.25" stroke-linecap="round"/>
+</svg>

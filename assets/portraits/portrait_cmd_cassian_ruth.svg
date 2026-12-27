@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Agent Ruth">
+  <title>Agent Ruth — Sovereign Directorate ISD Field Tracker</title>
+  <rect x="4" y="4" width="120" height="120" fill="#0B0F14" stroke="#74B4FF" stroke-width="3"/>
+  <rect x="10" y="10" width="108" height="108" fill="#18212A" stroke="#EDF2F5" stroke-width="1.5"/>
+  <!-- ISD field-tracker tactical coat & collar -->
+  <path d="M18,114 L28,82 L48,74 L64,84 L80,74 L100,82 L110,114 Z" fill="#2E3A46" stroke="#EDF2F5" stroke-width="2"/>
+  <polygon points="48,74 64,90 80,74 78,66 64,76 50,66" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
+  <!-- Neck & angular tracker jaw -->
+  <rect x="57" y="65" width="14" height="12" fill="#EDF2F5" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,25 81,35 80,58 64,70 48,58 47,35" fill="#EDF2F5" stroke="#0B0F14" stroke-width="2"/>
+  <!-- Cropped hair -->
+  <polygon points="46,38 48,24 64,19 80,24 82,38 75,30 53,30" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Dual rangefinder visor -->
+  <polygon points="47,42 81,42 79,52 67,52 64,48 61,52 49,52" fill="#0B0F14" stroke="#74B4FF" stroke-width="1.75"/>
+  <line x1="52" y1="47" x2="60" y2="47" stroke="#F16A6F" stroke-width="2" stroke-linecap="round"/>
+  <line x1="68" y1="47" x2="76" y2="47" stroke="#F16A6F" stroke-width="2" stroke-linecap="round"/>
+  <!-- Mouth -->
+  <line x1="58" y1="60" x2="70" y2="60" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+</svg>
