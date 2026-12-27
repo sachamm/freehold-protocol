@@ -30,8 +30,8 @@
 | **Rebellion Scarlet** | Political state | `#D64045` | Active rebellion and uprising alerts |
 
 ### 1.3 Naming & Canonical ID Conventions
-- **Canonical IDs:** Strictly lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across the entire campaign, with domain prefixes (`prov_`, `sys_`, `pln_`, `env_`, `terr_`, `pol_`, `op_`, `cmd_`, `sov_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `sec_`).
-- **Display Names:** Short, counter-readable proper nouns (1–2 words where possible, targeting `<= 18` characters for map and token labels).
+- **Canonical IDs:** Strictly lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across the entire campaign, with domain prefixes (`faction_`, `crest_`, `prov_`, `sys_`, `pln_`, `env_`, `terr_`, `pol_`, `op_`, `cmd_`, `sov_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `sec_`).
+- **Display Names:** Short, counter-readable proper nouns (1–2 words where possible for map labels; longer titles use short counter abbreviations on tokens).
 - **Strict Originality:** Zero third-party franchise titles, trademarked terms, legacy dynastic-regime clichés, or thinly disguised homages. Refer to the factions exclusively as **The Freehold Compact** (`insurgent`) and **The Sovereign Directorate** (`hegemony`).
 
 ---
@@ -45,7 +45,7 @@
 - **Galactic Resource Cap:** `199` (exempt from regular unit upkeep; stored reserves are wiped if the Hidden HQ is destroyed).
 
 ### 2.2 The Sovereign Directorate (`faction_sovereign_directorate` — `role: "hegemony"`)
-- **Identity:** An entrenched core-world administrative autocracy that imposes interstellar order through Provincial Governors, the Directorate Navy, Planetary Defense Bureaus (PDBs), and the Internal Security Directorate (ISD).
+- **Identity:** An entrenched core-world administrative autocracy that imposes interstellar order through Provincial Governors, the Directorate Navy, Planetary Defense Bases (PDBs), and the Internal Security Directorate (ISD).
 - **Political Structure:** Governed from the **Central Government Seat** on **Aurelia Prime** (`pln_aurelia_prime`) in the **Core Meridian** (`prov_core_meridian`), with tax collection and fleet staging delegated to four Provincial Capitals.
 - **Military Doctrine:** Orbital supremacy, multi-tiered defense bases, sector-wide search sweeps, counter-insurgency hunter teams, and—under Tier 3 Atrocity Protocols—exemplary devastation of rebellious environs or worlds.
 - **Galactic Resource Cap:** `99` (subject to scheduled single-province taxation and compulsory maintenance before discretionary purchases).
@@ -153,8 +153,8 @@ Every planetary environ declares one of six canonical terrain specializations, m
 | `sys_talon_drift` | Talon Drift | `pln_talon_drift` | `(15, 18)` | Kestrel Marches lore neighbor; asteroid listening post |
 | `sys_marrow_bend` | Marrow Bend | `pln_marrow_bend` | `(6, 20)` | Kestrel Marches lore neighbor; wild spore-world |
 | `sys_vanguard_gate` | Vanguard Gate | `pln_vanguard_station` (Provincial Capital) | `(26, 22)` | `hqForbidden: true`; Directorate regional fleet bastion |
-| `sys_velar_crossing` | Velar Crossing | `pln_velar_prime` (`pol_velari` Homeworld) | `(22, 14)` | Star-faring navigator nexus; `hqForbidden: false` (homeworld excluded from HQ) |
-| `sys_korra_belt` | Korra Belt | `pln_korra_forge` (`pol_korran` Homeworld) | `(30, 30)` | Foundry guild homeworld |
+| `sys_velar_crossing` | Velar Crossing | `pln_velar_prime` (`pol_velari` Homeworld) | `(22, 14)` | Star-faring navigator nexus (`hqForbidden: false` at system level; homeworld planet excluded from HQ by rule) |
+| `sys_korra_belt` | Korra Belt | `pln_korra_forge` (`pol_korran` Homeworld) | `(30, 30)` | Foundry guild homeworld (`hqForbidden: false` at system level; homeworld planet excluded from HQ by rule) |
 | `sys_ashen_shoal` | Ashen Shoal | `pln_ashen_shoal` | `(34, 18)` | Border trade lane toward `prov_iron_veil` |
 | `sys_red_anchorage` | Red Anchorage | `pln_red_anchorage` | `(20, 34)` | Free-port anchorage with hidden drydocks |
 | `sys_sable_watch` | Sable Watch | `pln_sable_citadel` | `(28, 10)` | Seat of Sovereign `sov_archon_verek` |
@@ -214,7 +214,7 @@ Every planetary environ declares one of six canonical terrain specializations, m
 | `prov_iron_veil` | `sys_slag_crown` | Slag Crown | `pln_slag_crown` | Heavy armor-plate foundries |
 | `prov_iron_veil` | `sys_ferrum_deep` | Ferrum Deep | `pln_ferrum_deep` | Seat of Sovereign `sov_warden_torv` |
 | `prov_iron_veil` | `sys_anvil_pass` | Anvil Pass | `pln_anvil_pass` | Strategic choke-point fortress |
-| `prov_iron_veil` | `sys_bellows_arc` | Bellows Arc | `pln_bellows_arc` | Seat of Sovereign `sov_guildmaster_kess` |
+| `prov_iron_veil` | `sys_bellows_arc` | Bellows Arc | `pln_bellows_arc` | Seat of Sovereign `sov_guildmaster_tarik` |
 | `prov_drift_expanse` | `sys_solis` | Solis | `pln_solis_haven` | Provincial Capital (`hqForbidden: true`) |
 | `prov_drift_expanse` | `sys_syra_reach` | Syra Reach | `pln_syra_spire` | `pol_syrani` Star-Faring Homeworld |
 | `prov_drift_expanse` | `sys_shatter_belt` | Shatter Belt | `pln_shatter_belt` | Smuggler refit archipelago |
@@ -250,7 +250,7 @@ Every planetary environ declares one of six canonical terrain specializations, m
 | `op_talia_voss` | Talia Voss | `S1` | Diplomacy / Leadership | Mission-category bonus (`diplomacy`) | `pln_kestrel_prime` | `trp_glass_wren` |
 | `op_bren_kalloway` | Bren Kalloway | `S1` | Intelligence / Sabotage | Orbital secret detection (with relay) | `pln_verdigris` | `trp_cinder_dart` |
 | `op_mira_solen` | Mira Solen | `S1` | Combat / Ground Leader | Exceptional ground combat endurance | `pln_thalassa_iv` | `trp_salt_needle` |
-| `op_corin_hale` | Corin Hale | `S1` | Navigation / Piloting | Exceptional movement / drift recovery | `pln_velar_prime` | `trp_velar_kite` |
+| `op_corin_hale` | Corin Hale | `S1` | Navigation / Piloting | Exceptional movement / drift recovery | `pln_kestrel_prime` | `trp_velar_kite` |
 | `op_vesper_lin` | Vesper Lin | `S1` | Stealth / Sabotage | Stealth/evasion modifier | `pln_kestrel_prime` | — |
 | `op_dax_morr` | Dax Morr | `S1` | Combat / Extraction | Rescue & prison-break specialist | `pln_verdigris` | — |
 | `op_sera_kade` | Sera Kade | `S1` | Medical / Diplomacy | Medical healing timing hook | `pln_thalassa_iv` | — |
@@ -279,7 +279,7 @@ Every planetary environ declares one of six canonical terrain specializations, m
 | `cmd_aldrich_vorn` | Commissar Vorn | `S1` | Political Commissar | Stop Rebellion & loyalty enforcement | `false` |
 | `cmd_helena_drake` | Captain Drake | `S1` | Orbital Patrol Commander | Space leadership & blockade interception | `false` |
 | `cmd_cassian_ruth` | Agent Ruth | `S1` | ISD Field Tracker | High intelligence & wild-environ pursuit | `false` |
-| `cmd_tiberius_voss` | High Admiral Voss | `S2` | Naval Admiral | Elite space leadership (`prov_rim_corridor`) | `false` |
+| `cmd_tiberius_varn` | High Admiral Varn | `S2` | Naval Admiral | Elite space leadership (`prov_rim_corridor`) | `false` |
 | `cmd_sylvia_marn` | Prefect Marn | `S2` | Provincial Governor | Diplomacy & tax-enforcement specialist | `false` |
 | `cmd_gideon_khor` | Colonel Khor | `S2` | Shock Assault Leader | Ground leadership & elite squad synergy | `false` |
 | `cmd_nadia_crane` | Hunter-Agent Crane | `S2` | Covert Assassin | Stealth tracking & operative combat | `true` |
@@ -297,7 +297,7 @@ Every planetary environ declares one of six canonical terrain specializations, m
 | `sov_matriarch_sela` | Matriarch Sela | `prov_rim_corridor` | `pln_lumen_prime` | `both` | Free-port charter elder; boosts diplomacy and loyalty shifts |
 | `sov_chancellor_orla` | Chancellor Orla | `prov_core_meridian` | `pln_valen_court` | `both` | Core aristocratic house; high political sway in Core Meridian |
 | `sov_warden_torv` | Iron Warden Torv | `prov_iron_veil` | `pln_ferrum_deep` | `both` | Foundry syndicate sovereign; bolsters garrison defense |
-| `sov_guildmaster_kess` | Guildmaster Kess | `prov_iron_veil` | `pln_bellows_arc` | `both` | Korran smelter baron; strengthens industrial uprisings |
+| `sov_guildmaster_tarik` | Guildmaster Tarik | `prov_iron_veil` | `pln_bellows_arc` | `both` | Korran smelter baron; strengthens industrial uprisings |
 | `sov_oracle_nyx` | Archivist-Oracle Nyx | `prov_drift_expanse` | `pln_quiet_well` | `insurgent` | Reclusive Syrani keeper; unlocks archive intelligence bonuses |
 
 ### 5.4 Military Unit Templates (`units.json` — 15 Canonical Templates)
@@ -313,7 +313,7 @@ Every planetary environ declares one of six canonical terrain specializations, m
 | `unit_heg_dreadnought_group` | `hegemony` | Dreadnought Group | `space` | `space` | Heavy orbital battle group (`canRakeFire: true`, `canOrbitalAssault: true`) |
 | `unit_heg_siege_barrage` | `hegemony` | Siege Barrage Wing | `space` | `space` | Tier 3 `atrocityCapabilities: ["devastate_environ"]` |
 | `unit_heg_worldbreaker_array` | `hegemony` | Worldbreaker Array | `space` | `space` | Tier 3 `atrocityCapabilities: ["devastate_environ", "destroy_planet"]` |
-| `unit_ins_uprising_militia` | `insurgent` | Uprising Militia | `detachment` | `urban` | Spawned during local rebellions; non-mobile planetary defenders |
+| `unit_ins_uprising_militia` | `insurgent` | Uprising Militia | `detachment` | `urban` | `recruitmentSources: ["uprising"]`; spawned during local rebellions, non-mobile planetary defenders |
 | `unit_ins_civic_cell` | `insurgent` | Civic Insurgent Cell | `detachment` | `urban` | Purchased under `urban` category; strong in `terr_arcology` / `terr_foundry` |
 | `unit_ins_frontier_rangers` | `insurgent` | Frontier Rangers | `detachment` | `wild` | Purchased under `wild` category; strong in `terr_badlands` / `terr_canopy` |
 | `unit_ins_raider_corvette` | `insurgent` | Raider Corvette | `space` | `space` | High-evasion mobile raider (`canInterceptInOrbit: true`) |
