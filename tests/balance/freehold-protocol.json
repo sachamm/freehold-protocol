@@ -6,7 +6,7 @@
   "scenarioIds": [
     "scn_freehold_protocol"
   ],
-  "pairedSeeds": 600,
+  "pairedSeeds": 1300,
   "roleSwappedPairs": true,
   "tostEquivalenceBand": [0.45, 0.55],
   "tostAlpha": 0.05,
