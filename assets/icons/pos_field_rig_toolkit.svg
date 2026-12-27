@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Field Rig Toolkit Possession Glyph">
+  <title>Possession: Field Rig Toolkit</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Crossed spanner wrench and calibration driver -->
+  <path d="M8,22 L19,11 C19.5,8.5 22,7.5 24,9 L21.5,11.5 L23,13 L25.5,10.5 C26.5,12.5 25.5,15 23,15.5 L12,26 Z" fill="#EDF2F5" stroke="#0B0F14" stroke-width="1" stroke-linejoin="round"/>
+  <line x1="8.5" y1="8.5" x2="23.5" y2="23.5" stroke="#F0A43A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="8.5" cy="8.5" r="2" fill="#F2B94B"/>
+</svg>

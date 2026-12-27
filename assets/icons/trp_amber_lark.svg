@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Amber Lark Transport Glyph">
+  <title>Transport: Amber Lark</title>
+  <polygon points="10,2 22,2 30,10 30,22 22,30 10,30 2,22 2,10" fill="#0B0F14" stroke="#F0A43A" stroke-width="1.75"/>
+  <!-- Broad-hull armed blockade-runner with forward twin mandibles -->
+  <polygon points="12,7 14,13 18,13 20,7 24,14 23,23 16,25.5 9,23 8,14" fill="#D9822B" stroke="#EDF2F5" stroke-width="1.5" stroke-linejoin="miter"/>
+  <rect x="13" y="16" width="6" height="4.5" rx="1" fill="#0B0F14"/>
+</svg>

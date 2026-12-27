@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Thornmaw Matriarch Unique Creature Glyph">
+  <title>Unique Creature: Thornmaw Matriarch</title>
+  <polygon points="16,2 30,16 16,30 2,16" fill="#0B0F14" stroke="#E09F3E" stroke-width="1.75"/>
+  <!-- Canopy apex ambush predator jagged thorny jaws and eyes -->
+  <path d="M9,18 L12,11 L15,15 L17,11 L20,15 L23,18 L19.5,22.5 L16,19.5 L12.5,22.5 Z" fill="#2E3A46" stroke="#4CC38A" stroke-width="1.5" stroke-linejoin="miter"/>
+  <path d="M11.5,18.5 L13.5,16 L16,18.5 L18.5,16 L20.5,18.5" fill="none" stroke="#EDF2F5" stroke-width="1.35" stroke-linejoin="miter"/>
+  <circle cx="13.5" cy="13.5" r="1.4" fill="#F16A6F"/>
+  <circle cx="18.5" cy="13.5" r="1.4" fill="#F16A6F"/>
+</svg>

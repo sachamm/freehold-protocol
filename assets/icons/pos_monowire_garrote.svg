@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Monowire Garrote Possession Glyph">
+  <title>Possession: Monowire Garrote</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Twin spool handles linked by tensioned monofilament loop -->
+  <path d="M9.5,21 C8,12 12,7 16,7 C20,7 24,12 22.5,21" fill="none" stroke="#F16A6F" stroke-width="1.5" stroke-dasharray="2.5 1.5"/>
+  <rect x="6" y="19" width="4.5" height="6.5" rx="1.5" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5"/>
+  <rect x="21.5" y="19" width="4.5" height="6.5" rx="1.5" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5"/>
+  <line x1="12" y1="13" x2="20" y2="13" stroke="#F2B94B" stroke-width="1.25" stroke-linecap="round"/>
+</svg>

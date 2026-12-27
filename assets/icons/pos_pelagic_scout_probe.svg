@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Pelagic Scout Probe Companion Glyph">
+  <title>Possession: Pelagic Scout Probe</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Hydrodynamic submersible scout dome with trailing fins -->
+  <path d="M10,15 C10,9.5 22,9.5 22,15 L20,19 L12,19 Z" fill="#2E3A46" stroke="#3FA7D6" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="16" cy="14" r="2.2" fill="#4CC38A"/>
+  <path d="M12,19 L10,25 M16,19 L16,25.5 M20,19 L22,25" fill="none" stroke="#EDF2F5" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

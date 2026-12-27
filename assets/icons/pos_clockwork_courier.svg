@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Clockwork Courier Companion Glyph">
+  <title>Possession: Clockwork Courier</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Mechanical winged courier bird with brass gear core -->
+  <polygon points="6,14 14,11 16,7 18,11 26,14 21,18 16,24 11,18" fill="#2E3A46" stroke="#C29B57" stroke-width="1.5" stroke-linejoin="miter"/>
+  <circle cx="16" cy="15.5" r="3" fill="#0B0F14" stroke="#F2B94B" stroke-width="1.4"/>
+  <circle cx="16" cy="15.5" r="1" fill="#EDF2F5"/>
+</svg>

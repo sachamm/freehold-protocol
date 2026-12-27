@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Forged Transit Charter Possession Glyph">
+  <title>Possession: Forged Transit Charter</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Official transit dossier folio with counterfeit seal -->
+  <path d="M8,6 L19,6 L24,11 L24,26 L8,26 Z" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5" stroke-linejoin="miter"/>
+  <line x1="11" y1="12" x2="20" y2="12" stroke="#B8C2CC" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="11" y1="16" x2="18" y2="16" stroke="#B8C2CC" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="19" cy="21" r="3" fill="#C29B57" stroke="#0B0F14" stroke-width="1"/>
+</svg>

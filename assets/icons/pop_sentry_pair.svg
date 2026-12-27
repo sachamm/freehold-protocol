@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Paired Patrol Drones Encounter Glyph">
+  <title>Sentry Fallback: Paired Patrol Drones</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Twin linked patrol sentry drones with interlocking scan beam -->
+  <line x1="11.5" y1="12" x2="20.5" y2="20" stroke="#74B4FF" stroke-width="1.5" stroke-dasharray="2 1.5"/>
+  <circle cx="11.5" cy="12" r="4.8" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5"/>
+  <circle cx="11.5" cy="12" r="1.9" fill="#F16A6F"/>
+  <circle cx="20.5" cy="20" r="4.8" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5"/>
+  <circle cx="20.5" cy="20" r="1.9" fill="#F16A6F"/>
+</svg>
