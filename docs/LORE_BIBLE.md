@@ -29,6 +29,8 @@
 | **Unrest Amber** | Political track | `#E09F3E` | Unrest threshold markers |
 | **Rebellion Scarlet** | Political state | `#D64045` | Active rebellion and uprising alerts |
 
+> **UI Contrast Reconciliation:** Per [UI_UX_SPEC.md](UI_UX_SPEC.md) §7.1, `#D9822B` (Freehold Amber) and `#9E2A2B` (Directorate Crimson) remain canonical solid crest/badge fills (`6.57:1` / `6.60:1` with badge text), while dark-surface chip strokes and text pair with Survey-Plate high-contrast tokens (`#F0A43A` Freehold Amber Stroke for `insurgent`, `#74B4FF` Directorate Sky Stroke for `hegemony`, `#B78FE0` Hazard Lavender Stroke for drift lanes, and `#F16A6F` Rebellion Coral superseding `#D64045` on dark surfaces).
+
 ### 1.3 Naming & Canonical ID Conventions
 - **Canonical IDs:** Strictly lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across the entire campaign, with domain prefixes (`faction_`, `crest_`, `prov_`, `sys_`, `pln_`, `env_`, `terr_`, `pol_`, `op_`, `cmd_`, `sov_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `sec_`).
 - **Display Names:** Short, counter-readable proper nouns (1–2 words where possible for map labels; longer titles use short counter abbreviations on tokens).
@@ -102,9 +104,9 @@ Every planetary environ declares one of six canonical terrain specializations, m
 
 | Planet ID | Display Name | Initial PDB | Loyalty (Min/Max/Init) | Political State / Controller | Star-Faring Polities | Local Populace |
 |---|---|---|---|---|---|---|
-| `pln_kestrel_prime` | Kestrel Prime | Level 1 `up` | `-3 / +3 / 0` | `hegemony_state` / `hegemony` | `pol_velari`, `pol_korran` | `pop_free_stevedores` |
-| `pln_verdigris` | Verdigris | Level 0 `up` | `-3 / +3 / -1` | `hegemony_state` / `hegemony` | `pol_korran` | `pop_canopy_foragers` |
-| `pln_thalassa_iv` | Thalassa IV | Level 0 `down` | `-3 / +3 / +1` | `hegemony_state` / `hegemony` | `pol_tethyan` | `pop_pelagic_divers` |
+| `pln_kestrel_prime` | Kestrel Prime | Level 1 `up` | `-2 / +2 / 0` | `hegemony_state` / `hegemony` | `pol_velari`, `pol_korran` | `pop_free_stevedores` |
+| `pln_verdigris` | Verdigris | Level 0 `up` | `-2 / +2 / -1` | `hegemony_state` / `hegemony` | `pol_korran` | `pop_canopy_foragers` |
+| `pln_thalassa_iv` | Thalassa IV | Level 0 `down` | `-2 / +2 / +1` | `hegemony_state` / `hegemony` | `pol_tethyan` | `pop_pelagic_divers` |
 
 #### Active Environs in `sys_kestrel_reach`
 
