@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Pelagic Divers Local Populace Glyph">
+  <title>Local Populace: Pelagic Divers</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Deep-ocean pressure-suit diving helmet with barred viewport -->
+  <circle cx="16" cy="15.5" r="7.5" fill="#2E3A46" stroke="#3FA7D6" stroke-width="1.5"/>
+  <circle cx="16" cy="15.5" r="3.8" fill="#0B0F14" stroke="#EDF2F5" stroke-width="1.4"/>
+  <line x1="16" y1="11.7" x2="16" y2="19.3" stroke="#EDF2F5" stroke-width="1.1"/>
+  <line x1="12.2" y1="15.5" x2="19.8" y2="15.5" stroke="#EDF2F5" stroke-width="1.1"/>
+  <path d="M9.5,24.5 H22.5" fill="none" stroke="#C29B57" stroke-width="2" stroke-linecap="round"/>
+</svg>

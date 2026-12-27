@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Iron Sparrow Transport Glyph">
+  <title>Transport: Iron Sparrow</title>
+  <polygon points="10,2 22,2 30,10 30,22 22,30 10,30 2,22 2,10" fill="#0B0F14" stroke="#F0A43A" stroke-width="1.75"/>
+  <!-- Heavy-shielded Korran utility freighter with dual side cargo pods -->
+  <rect x="12" y="7" width="8" height="18" rx="1.5" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5"/>
+  <rect x="7" y="12" width="4" height="10" rx="1" fill="#D9822B" stroke="#F2B94B" stroke-width="1.25"/>
+  <rect x="21" y="12" width="4" height="10" rx="1" fill="#D9822B" stroke="#F2B94B" stroke-width="1.25"/>
+  <line x1="14" y1="10.5" x2="18" y2="10.5" stroke="#3FA7D6" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Chameleon Cloak Possession Glyph">
+  <title>Possession: Chameleon Cloak</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Hooded refractive stealth mantle with broken contour -->
+  <path d="M16,6 L21,10 L24,25 L16,22.5 L8,25 L11,10 Z" fill="#2E3A46" stroke="#4CC38A" stroke-width="1.5" stroke-linejoin="miter"/>
+  <path d="M12.5,14 L19.5,14 M11,18.5 L21,18.5" fill="none" stroke="#EDF2F5" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+  <circle cx="16" cy="10" r="1.6" fill="#F2B94B"/>
+</svg>

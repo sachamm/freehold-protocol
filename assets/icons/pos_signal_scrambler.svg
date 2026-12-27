@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Signal Scrambler Possession Glyph">
+  <title>Possession: Signal Scrambler</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Jamming emitter core with disrupted jagged waveform -->
+  <path d="M6,16 L9.5,11 L13,20 L16,10 L19.5,21 L22.5,12 L26,16" fill="none" stroke="#B78FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="7" y1="24" x2="25" y2="8" stroke="#F16A6F" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="16" cy="16" r="2.2" fill="#EDF2F5"/>
+</svg>

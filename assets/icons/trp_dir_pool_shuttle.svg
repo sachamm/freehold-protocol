@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Directorate Pool Shuttle Transport Glyph">
+  <title>Transport: Directorate Pool Shuttle</title>
+  <rect x="2" y="2" width="28" height="28" fill="#0B0F14" stroke="#74B4FF" stroke-width="1.75"/>
+  <rect x="5" y="5" width="22" height="22" fill="#18212A" stroke="#B8C2CC" stroke-width="1"/>
+  <!-- Standard administrative armored garrison shuttle -->
+  <polygon points="12,8 20,8 23.5,23 8.5,23" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5" stroke-linejoin="miter"/>
+  <rect x="12.5" y="11" width="7" height="3.5" fill="#74B4FF"/>
+  <line x1="16" y1="16.5" x2="16" y2="21.5" stroke="#C29B57" stroke-width="1.75"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Velar Kite Transport Glyph">
+  <title>Transport: Velar Kite</title>
+  <polygon points="10,2 22,2 30,10 30,22 22,30 10,30 2,22 2,10" fill="#0B0F14" stroke="#F0A43A" stroke-width="1.75"/>
+  <!-- Wide diamond-sail long-range navigator yacht -->
+  <polygon points="16,6 26,16 16,25 6,16" fill="#2E3A46" stroke="#F2B94B" stroke-width="1.5" stroke-linejoin="miter"/>
+  <line x1="16" y1="6.5" x2="16" y2="25.5" stroke="#3FA7D6" stroke-width="1.6"/>
+  <circle cx="16" cy="15.5" r="2.2" fill="#EDF2F5"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Canopy Foragers Local Populace Glyph">
+  <title>Local Populace: Canopy Foragers</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Wild canopy leaf-crest silhouette crossed by scout spear -->
+  <path d="M16,6 C22,9 24,16 16,24 C8,16 10,9 16,6 Z" fill="#2E3A46" stroke="#4CC38A" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="8" y1="24" x2="24" y2="8" stroke="#EDF2F5" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="25.5,6.5 23.5,11 21,8.5" fill="#F2B94B"/>
+</svg>
