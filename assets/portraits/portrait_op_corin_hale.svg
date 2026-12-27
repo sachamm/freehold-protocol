@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Corin Hale">
+  <title>Corin Hale — Freehold Compact Navigator</title>
+  <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
+  <!-- Jump-lane trajectory arc behind portrait -->
+  <path d="M18,74 A52,32 0 0,1 110,42" fill="none" stroke="#3FA7D6" stroke-width="1.75" stroke-dasharray="5 3"/>
+  <!-- Flight suit collar and shoulders -->
+  <path d="M22,116 L32,85 L52,78 L64,86 L76,78 L96,85 L106,116 Z" fill="#2E3A46" stroke="#E8E4DA" stroke-width="2"/>
+  <path d="M46,80 L54,96 L74,96 L82,80" fill="none" stroke="#3FA7D6" stroke-width="2.25"/>
+  <!-- Head & neck -->
+  <rect x="57" y="66" width="14" height="14" fill="#E8E4DA" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,26 81,36 79,59 64,70 49,59 47,36" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
+  <!-- Windswept hair + raised pilot goggles -->
+  <polygon points="45,40 48,22 68,18 84,26 83,40 74,31 54,31" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <rect x="46" y="30" width="36" height="9" rx="3" fill="#0B0F14" stroke="#F2B94B" stroke-width="1.75"/>
+  <rect x="50" y="32" width="11" height="5" rx="1.5" fill="#3FA7D6"/>
+  <rect x="67" y="32" width="11" height="5" rx="1.5" fill="#3FA7D6"/>
+  <!-- Eyes and confident expression -->
+  <line x1="53" y1="48" x2="60" y2="48" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="68" y1="48" x2="75" y2="48" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M59,59 Q64,62 70,58" fill="none" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+</svg>

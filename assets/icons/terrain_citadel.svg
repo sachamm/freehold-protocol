@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Highland Citadel Terrain Icon">
+  <title>Terrain: Highland Citadel</title>
+  <rect x="2" y="2" width="44" height="44" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.75"/>
+  <!-- Alpine peak silhouette -->
+  <polygon points="7,40 16,25 32,25 41,40" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Fortified citadel bastion with battlements -->
+  <polygon points="15,29 15,15 19,15 19,18 22,18 22,12 26,12 26,18 29,18 29,15 33,15 33,29" fill="#2E3A46" stroke="#C29B57" stroke-width="1.75" stroke-linejoin="miter"/>
+  <rect x="22" y="22" width="4" height="7" fill="#0B0F14" stroke="#EDF2F5" stroke-width="1.25"/>
+  <line x1="24" y1="7" x2="24" y2="12" stroke="#EDF2F5" stroke-width="1.75"/>
+</svg>

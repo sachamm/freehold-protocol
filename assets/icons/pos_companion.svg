@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Companion Possession Glyph">
+  <title>Possession Category: Companion</title>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Autonomous scout companion drone -->
+  <circle cx="16" cy="14" r="6.5" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5"/>
+  <circle cx="16" cy="14" r="2.5" fill="#3FA7D6"/>
+  <path d="M9.5,14 H6 M26,14 H22.5 M12,20.5 L9,25 M20,20.5 L23,25" stroke="#F2B94B" stroke-width="1.75" stroke-linecap="round"/>
+</svg>

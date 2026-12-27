@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Talia Voss">
+  <title>Talia Voss — Freehold Compact Diplomat</title>
+  <!-- Notched bevel octagon dossier frame -->
+  <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
+  <!-- Geometric dossier backdrop arc -->
+  <circle cx="64" cy="54" r="36" fill="none" stroke="#D9822B" stroke-width="1.25" stroke-opacity="0.45"/>
+  <!-- Shoulders & diplomatic high-collar mantle -->
+  <path d="M22,116 L32,86 L50,78 L64,84 L78,78 L96,86 L106,116 Z" fill="#2E3A46" stroke="#E8E4DA" stroke-width="2"/>
+  <polygon points="44,80 64,96 84,80 76,74 64,82 52,74" fill="#D9822B" stroke="#F2B94B" stroke-width="1.5"/>
+  <!-- Neck & head -->
+  <rect x="57" y="66" width="14" height="14" fill="#E8E4DA" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,26 82,36 80,58 64,70 48,58 46,36" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
+  <!-- Swept geometric hair -->
+  <polygon points="43,48 45,26 64,19 85,27 86,52 80,38 64,31 48,38" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Facial planes -->
+  <line x1="53" y1="46" x2="60" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="68" y1="46" x2="75" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="59" y1="59" x2="69" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+  <!-- Charter envoy compass pin -->
+  <polygon points="40,98 44,92 48,98 44,104" fill="#F2B94B" stroke="#0B0F14" stroke-width="1.25"/>
+</svg>

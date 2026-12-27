@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Bren Kalloway">
+  <title>Bren Kalloway — Freehold Compact Intelligence Specialist</title>
+  <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
+  <!-- Signal scan lines -->
+  <line x1="18" y1="36" x2="36" y2="36" stroke="#3FA7D6" stroke-width="1.5"/>
+  <line x1="92" y1="36" x2="110" y2="36" stroke="#3FA7D6" stroke-width="1.5"/>
+  <!-- Tactical reconnaissance vest & collar -->
+  <path d="M22,116 L31,85 L52,78 L64,83 L76,78 L97,85 L106,116 Z" fill="#2E3A46" stroke="#E8E4DA" stroke-width="2"/>
+  <line x1="44" y1="82" x2="44" y2="116" stroke="#F0A43A" stroke-width="2"/>
+  <line x1="84" y1="82" x2="84" y2="116" stroke="#F0A43A" stroke-width="2"/>
+  <!-- Neck & angular jaw -->
+  <rect x="57" y="67" width="14" height="14" fill="#E8E4DA" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,25 81,35 79,59 64,71 49,59 47,35" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
+  <!-- Sharp cropped hair -->
+  <polygon points="46,42 48,24 68,20 83,29 82,42 75,33 56,31" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Asymmetric signal-optic monocle -->
+  <polygon points="66,42 82,42 80,52 66,52" fill="#0B0F14" stroke="#3FA7D6" stroke-width="2"/>
+  <circle cx="74" cy="47" r="2.2" fill="#F2B94B"/>
+  <line x1="53" y1="47" x2="60" y2="47" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="58" y1="60" x2="69" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+  <!-- Collar antenna -->
+  <line x1="86" y1="82" x2="94" y2="58" stroke="#F2B94B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="94" cy="56" r="2.5" fill="#3FA7D6"/>
+</svg>

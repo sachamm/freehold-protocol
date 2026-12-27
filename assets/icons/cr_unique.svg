@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Unique Creature Glyph">
+  <title>Encounter: Unique Creature</title>
+  <polygon points="16,2 30,16 16,30 2,16" fill="#0B0F14" stroke="#E09F3E" stroke-width="1.75"/>
+  <!-- Apex predator claw slash and eyes -->
+  <path d="M10,22 C11,15 14,11 19,9" fill="none" stroke="#F16A6F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M14,24 C15,17 18,13 23,11" fill="none" stroke="#F16A6F" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="11.5" cy="12.5" r="1.6" fill="#F2B94B"/>
+  <circle cx="21" cy="20.5" r="1.6" fill="#F2B94B"/>
+</svg>

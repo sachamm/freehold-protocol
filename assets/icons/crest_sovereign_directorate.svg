@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Sovereign Directorate Faction Crest">
+  <title>Sovereign Directorate Crest</title>
+  <!-- Double-rule square outer frame with mandatory >=1.5px high-contrast border around crimson fill -->
+  <rect x="4" y="4" width="56" height="56" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="2.5"/>
+  <rect x="8.5" y="8.5" width="47" height="47" fill="#0B0F14" stroke="#74B4FF" stroke-width="1.75"/>
+  <!-- Locked orbital reticle ring -->
+  <circle cx="32" cy="32" r="20" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.75"/>
+  <!-- Reticle cardinal lock ticks -->
+  <line x1="32" y1="9" x2="32" y2="16" stroke="#74B4FF" stroke-width="2"/>
+  <line x1="32" y1="48" x2="32" y2="55" stroke="#74B4FF" stroke-width="2"/>
+  <line x1="9" y1="32" x2="16" y2="32" stroke="#74B4FF" stroke-width="2"/>
+  <line x1="48" y1="32" x2="55" y2="32" stroke="#74B4FF" stroke-width="2"/>
+  <!-- Hexagonal plumb-line seal -->
+  <polygon points="32,16 45,23.5 45,40.5 32,48 19,40.5 19,23.5" fill="#0B0F14" stroke="#C29B57" stroke-width="2"/>
+  <polygon points="32,21 40.5,26 40.5,38 32,43 23.5,38 23.5,26" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
+  <!-- Central vertical plumb-line and bob -->
+  <line x1="32" y1="16" x2="32" y2="45" stroke="#C29B57" stroke-width="2"/>
+  <polygon points="32,27 36,33 32,41 28,33" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.25"/>
+  <circle cx="32" cy="24" r="2" fill="#EDF2F5"/>
+</svg>

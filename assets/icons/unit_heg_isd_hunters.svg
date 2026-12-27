@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet" role="img" aria-label="ISD Hunter Squad Unit Icon">
+  <title>ISD Hunter Squad</title>
+  <rect x="3" y="3" width="42" height="42" fill="#0B0F14" stroke="#74B4FF" stroke-width="2"/>
+  <rect x="7" y="7" width="34" height="34" fill="#18212A" stroke="#C29B57" stroke-width="1.25"/>
+  <!-- Locked hunter reticle -->
+  <circle cx="24" cy="24" r="11" fill="none" stroke="#EDF2F5" stroke-width="1.75"/>
+  <polygon points="24,15 31,24 24,33 17,24" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
+  <line x1="24" y1="10" x2="24" y2="16" stroke="#74B4FF" stroke-width="2"/>
+  <line x1="24" y1="32" x2="24" y2="38" stroke="#74B4FF" stroke-width="2"/>
+  <line x1="10" y1="24" x2="16" y2="24" stroke="#74B4FF" stroke-width="2"/>
+  <line x1="32" y1="24" x2="38" y2="24" stroke="#74B4FF" stroke-width="2"/>
+  <circle cx="24" cy="24" r="2.2" fill="#C29B57"/>
+</svg>

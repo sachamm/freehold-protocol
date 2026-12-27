@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Directorate Militia Unit Icon">
+  <title>Directorate Militia</title>
+  <rect x="3" y="3" width="42" height="42" fill="#0B0F14" stroke="#74B4FF" stroke-width="2"/>
+  <rect x="7" y="7" width="34" height="34" fill="#2E3A46" stroke="#B8C2CC" stroke-width="1.25"/>
+  <!-- Static garrison shield -->
+  <path d="M24,11 L35,15 V25 C35,31.5 29.8,35.5 24,38 C18.2,35.5 13,31.5 13,25 V15 Z" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.75" stroke-linejoin="miter"/>
+  <!-- Infantry diagonal sash -->
+  <line x1="16" y1="18" x2="32" y2="30" stroke="#EDF2F5" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="24" cy="24" r="3" fill="#C29B57" stroke="#0B0F14" stroke-width="1"/>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "--sc-surface-canvas": "#0B0F14",
+  "--sc-surface-shell": "#10161B",
+  "--sc-surface-panel": "#18212A",
+  "--sc-surface-briefing-fill": "#1B2430",
+  "--sc-surface-counter-fill": "#2E3A46",
+  "--sc-text-primary": "#EDF2F5",
+  "--sc-text-counter": "#E8E4DA",
+  "--sc-text-secondary": "#B8C2CC",
+  "--sc-insurgent-stroke": "#F0A43A",
+  "--sc-insurgent-highlight": "#F2B94B",
+  "--sc-insurgent-badge-fill": "#D9822B",
+  "--sc-hegemony-stroke": "#74B4FF",
+  "--sc-hegemony-badge-fill": "#9E2A2B",
+  "--sc-accent-authority": "#C29B57",
+  "--sc-route-jump": "#3FA7D6",
+  "--sc-hazard-badge-fill": "#7A4E9D",
+  "--sc-hazard-stroke": "#B78FE0",
+  "--sc-status-unrest": "#E09F3E",
+  "--sc-status-rebellion": "#F16A6F",
+  "--sc-status-alert": "#FF6FA8",
+  "--sc-status-ready": "#4CC38A"
+}

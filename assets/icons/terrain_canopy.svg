@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Deep Canopy Terrain Icon">
+  <title>Terrain: Deep Canopy</title>
+  <rect x="2" y="2" width="44" height="44" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.75"/>
+  <!-- Layered jungle canopy domes -->
+  <path d="M8,32 C8,22 14,16 24,16 C34,16 40,22 40,32 Z" fill="#18212A" stroke="#4CC38A" stroke-width="1.75"/>
+  <path d="M14,22 C16,13 20,9 24,9 C28,9 32,13 34,22" fill="none" stroke="#EDF2F5" stroke-width="1.75" stroke-linecap="round"/>
+  <!-- Trunks and wetland roots -->
+  <line x1="24" y1="16" x2="24" y2="40" stroke="#E8E4DA" stroke-width="2"/>
+  <line x1="16" y1="26" x2="16" y2="40" stroke="#B8C2CC" stroke-width="1.5"/>
+  <line x1="32" y1="26" x2="32" y2="40" stroke="#B8C2CC" stroke-width="1.5"/>
+  <line x1="8" y1="40" x2="40" y2="40" stroke="#4CC38A" stroke-width="1.75"/>
+</svg>

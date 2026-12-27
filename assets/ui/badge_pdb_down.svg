@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="PDB Down Badge">
+  <title>Badge: Planetary Defense Base Down</title>
+  <!-- Suppressed / offline PDB shield with dashed border -->
+  <path d="M16,3 L28,7.5 V16.5 C28,23 22.8,27.2 16,29.5 C9.2,27.2 4,23 4,16.5 V7.5 Z" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.75" stroke-dasharray="4 2" stroke-linejoin="miter"/>
+  <path d="M10,20 A6,6 0 0,1 22,20 Z" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Diagonal suppression slash -->
+  <line x1="7" y1="25" x2="25" y2="7" stroke="#E09F3E" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

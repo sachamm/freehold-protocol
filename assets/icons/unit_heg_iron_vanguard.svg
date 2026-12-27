@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Iron Vanguard Unit Icon">
+  <title>Iron Vanguard</title>
+  <rect x="3" y="3" width="42" height="42" fill="#0B0F14" stroke="#74B4FF" stroke-width="2"/>
+  <rect x="7" y="7" width="34" height="34" fill="#2E3A46" stroke="#C29B57" stroke-width="1.5"/>
+  <!-- Heavy armored double chevron -->
+  <polygon points="24,10 36,21 36,27 24,16 12,27 12,21" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5" stroke-linejoin="miter"/>
+  <polygon points="24,20 36,31 36,37 24,26 12,37 12,31" fill="#C29B57" stroke="#0B0F14" stroke-width="1.25" stroke-linejoin="miter"/>
+  <!-- Elite crown diamond -->
+  <polygon points="24,30 28,34 24,38 20,34" fill="#EDF2F5"/>
+</svg>

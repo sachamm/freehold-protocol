@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Captain Drake">
+  <title>Captain Drake — Sovereign Directorate Orbital Patrol</title>
+  <rect x="4" y="4" width="120" height="120" fill="#0B0F14" stroke="#74B4FF" stroke-width="3"/>
+  <rect x="10" y="10" width="108" height="108" fill="#18212A" stroke="#EDF2F5" stroke-width="1.5"/>
+  <!-- Orbital reticle backdrop -->
+  <circle cx="64" cy="54" r="36" fill="none" stroke="#74B4FF" stroke-width="1.25" stroke-dasharray="6 4"/>
+  <!-- Naval bridge officer uniform -->
+  <path d="M18,114 L28,84 L50,76 L64,84 L78,76 L100,84 L110,114 Z" fill="#2E3A46" stroke="#EDF2F5" stroke-width="2"/>
+  <path d="M48,78 L64,96 L80,78" fill="none" stroke="#74B4FF" stroke-width="2.5"/>
+  <line x1="30" y1="90" x2="42" y2="90" stroke="#C29B57" stroke-width="2.5"/>
+  <line x1="86" y1="90" x2="98" y2="90" stroke="#C29B57" stroke-width="2.5"/>
+  <!-- Neck & head -->
+  <rect x="57" y="66" width="14" height="14" fill="#EDF2F5" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,25 81,35 79,59 64,70 49,59 47,35" fill="#EDF2F5" stroke="#0B0F14" stroke-width="2"/>
+  <!-- Crisp geometric bob -->
+  <polygon points="45,46 47,25 64,19 81,25 83,46 77,34 64,30 51,34" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Bridge comms headset boom -->
+  <path d="M46,44 V56 L58,61" fill="none" stroke="#74B4FF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="46" cy="50" r="3" fill="#0B0F14" stroke="#EDF2F5" stroke-width="1.5"/>
+  <!-- Focused gaze -->
+  <line x1="53" y1="46" x2="60" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="68" y1="46" x2="75" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="60" y1="59" x2="69" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+</svg>

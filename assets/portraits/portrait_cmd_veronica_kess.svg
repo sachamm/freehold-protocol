@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Inquisitor Kess">
+  <title>Inquisitor Kess — Sovereign Directorate Counter-Insurgency</title>
+  <rect x="4" y="4" width="120" height="120" fill="#0B0F14" stroke="#74B4FF" stroke-width="3"/>
+  <rect x="10" y="10" width="108" height="108" fill="#18212A" stroke="#EDF2F5" stroke-width="1.5"/>
+  <!-- High flared inquisitorial collar -->
+  <path d="M18,114 L28,82 L44,64 L54,78 L64,84 L74,78 L84,64 L100,82 L110,114 Z" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="2"/>
+  <polygon points="34,114 44,82 64,96 84,82 94,114" fill="#2E3A46" stroke="#74B4FF" stroke-width="1.5"/>
+  <!-- Neck & sharp cheekbones -->
+  <rect x="58" y="66" width="12" height="14" fill="#EDF2F5" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,25 80,36 77,58 64,70 51,58 48,36" fill="#EDF2F5" stroke="#0B0F14" stroke-width="2"/>
+  <!-- Severe swept geometric hair -->
+  <polygon points="46,46 47,26 64,19 81,26 82,46 76,34 64,30 52,34" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <!-- Analytic optical scanner lens -->
+  <circle cx="57" cy="47" r="4.5" fill="#0B0F14" stroke="#74B4FF" stroke-width="1.75"/>
+  <circle cx="57" cy="47" r="1.5" fill="#FF6FA8"/>
+  <line x1="68" y1="47" x2="75" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="59" y1="59" x2="69" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+  <!-- Brass ISD seal -->
+  <polygon points="64,98 69,105 64,112 59,105" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.25"/>
+</svg>

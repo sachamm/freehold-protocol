@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Concealed Stack Status Icon">
+  <title>Status: Concealed Stack</title>
+  <defs>
+    <pattern id="concealed-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#B8C2CC" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <!-- Uniform stacked counter silhouette with diagonal hatch -->
+  <rect x="7" y="4" width="20" height="20" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <rect x="4" y="8" width="20" height="20" fill="#0B0F14" stroke="#EDF2F5" stroke-width="1.75"/>
+  <rect x="6" y="10" width="16" height="16" fill="url(#concealed-hatch)" fill-opacity="0.35"/>
+  <!-- Question glyph (geometric path, no font dependency) -->
+  <path d="M11.5,14.5 C11.5,12.5 16.5,12.5 16.5,15 C16.5,16.8 14,17.2 14,19" fill="none" stroke="#EDF2F5" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="14" cy="22" r="1.25" fill="#EDF2F5"/>
+</svg>
