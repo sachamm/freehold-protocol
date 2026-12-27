@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Guildmaster Tarik">
+  <title>Guildmaster Tarik — Regional Sovereign of Bellows Arc</title>
+  <!-- Royal double-bevel crest frame (Authority Brass & Survey White) -->
+  <polygon points="32,4 96,4 124,32 124,96 96,124 32,124 4,96 4,32" fill="#0B0F14" stroke="#C29B57" stroke-width="3"/>
+  <polygon points="35,10 93,10 118,35 118,93 93,118 35,118 10,93 10,35" fill="#18212A" stroke="#EDF2F5" stroke-width="1.5"/>
+  <polygon points="56,10 64,4 72,10 64,16" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.25"/>
+  <circle cx="64" cy="56" r="35" fill="none" stroke="#C29B57" stroke-width="1.25" stroke-opacity="0.45"/>
+  <path d="M16,114 L26,83 L48,75 L80,75 L102,83 L112,114 Z" fill="#2E3A46" stroke="#C29B57" stroke-width="2"/>
+  <polygon points="36,80 64,96 92,80 86,102 64,110 42,102" fill="#D9822B" stroke="#EDF2F5" stroke-width="1.5"/>
+  <rect x="56" y="66" width="16" height="12" fill="#EDF2F5" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,30 82,39 80,60 64,70 48,60 46,39" fill="#EDF2F5" stroke="#0B0F14" stroke-width="2"/>
+  <polygon points="46,38 48,25 56,25 58,30 70,30 72,25 80,25 82,38" fill="#C29B57" stroke="#0B0F14" stroke-width="1.5"/>
+  <line x1="52" y1="48" x2="60" y2="48" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="68" y1="48" x2="76" y2="48" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="58" y1="59" x2="70" y2="59" stroke="#0B0F14" stroke-width="2.25" stroke-linecap="round"/>
+  <polygon points="56,96 72,96 68,104 60,104" fill="#EDF2F5" stroke="#0B0F14" stroke-width="1.25"/>
+</svg>

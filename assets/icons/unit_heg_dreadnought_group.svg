@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Dreadnought Group Unit Icon">
+  <title>Dreadnought Group</title>
+  <rect x="3" y="3" width="42" height="42" fill="#0B0F14" stroke="#74B4FF" stroke-width="2"/>
+  <rect x="7" y="7" width="34" height="34" fill="#18212A" stroke="#C29B57" stroke-width="1.5"/>
+  <!-- Heavy terraced capital dreadnought hull -->
+  <polygon points="24,9 37,26 35,38 28,35 24,39 20,35 13,38 11,26" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.75" stroke-linejoin="miter"/>
+  <!-- Armored dorsal spine & crimson citadel bridge -->
+  <polygon points="24,13 30,27 24,33 18,27" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5" stroke-linejoin="miter"/>
+  <rect x="21" y="24" width="6" height="5" fill="#C29B57" stroke="#0B0F14" stroke-width="1"/>
+  <!-- Broadside heavy battery ticks -->
+  <line x1="12" y1="28" x2="17" y2="28" stroke="#74B4FF" stroke-width="1.75"/>
+  <line x1="31" y1="28" x2="36" y2="28" stroke="#74B4FF" stroke-width="1.75"/>
+  <line x1="13" y1="33" x2="18" y2="33" stroke="#C29B57" stroke-width="1.5"/>
+  <line x1="30" y1="33" x2="35" y2="33" stroke="#C29B57" stroke-width="1.5"/>
+</svg>

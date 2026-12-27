@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Ines Valen">
+  <title>Ines Valen — Freehold Compact Court Diplomat</title>
+  <!-- Notched bevel octagon dossier frame -->
+  <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
+  <circle cx="64" cy="54" r="36" fill="none" stroke="#D9822B" stroke-width="1.25" stroke-opacity="0.4"/>
+  <path d="M20,116 L30,84 L48,74 L64,84 L80,74 L98,84 L108,116 Z" fill="#2E3A46" stroke="#C29B57" stroke-width="2"/>
+  <polygon points="44,76 64,96 84,76 76,108 52,108" fill="#18212A" stroke="#F2B94B" stroke-width="1.5"/>
+  <rect x="57" y="66" width="14" height="13" fill="#E8E4DA" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,26 80,36 78,58 64,69 50,58 48,36" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
+  <polygon points="44,48 47,22 64,16 81,22 84,48 77,35 64,29 51,35" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <polygon points="52,25 64,19 76,25 64,28" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.25"/>
+  <line x1="53" y1="46" x2="60" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="68" y1="46" x2="75" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="59" y1="59" x2="69" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+</svg>

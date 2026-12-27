@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Garrett Voss">
+  <title>Garrett Voss — Freehold Compact Strike Operative</title>
+  <!-- Notched bevel octagon dossier frame -->
+  <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
+  <circle cx="64" cy="54" r="36" fill="none" stroke="#D9822B" stroke-width="1.25" stroke-opacity="0.4"/>
+  <path d="M18,116 L28,83 L48,74 L80,74 L100,83 L110,116 Z" fill="#18212A" stroke="#F0A43A" stroke-width="2"/>
+  <polygon points="48,74 64,88 80,74 84,96 64,104 44,96" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.5"/>
+  <polygon points="64,26 81,36 80,58 64,69 48,58 47,36" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
+  <polygon points="49,53 64,50 79,53 76,65 64,71 52,65" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.75"/>
+  <line x1="57" y1="59" x2="71" y2="59" stroke="#F0A43A" stroke-width="2"/>
+  <polygon points="46,38 50,21 78,21 82,38 72,30 56,30" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
+  <line x1="52" y1="44" x2="60" y2="45" stroke="#0B0F14" stroke-width="2.75" stroke-linecap="round"/>
+  <line x1="68" y1="45" x2="76" y2="44" stroke="#0B0F14" stroke-width="2.75" stroke-linecap="round"/>
+</svg>

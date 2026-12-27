@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Major Falk">
+  <title>Major Falk — Sovereign Directorate Frontier Enforcer</title>
+  <!-- Double-rule square dossier frame -->
+  <rect x="4" y="4" width="120" height="120" fill="#0B0F14" stroke="#74B4FF" stroke-width="3"/>
+  <rect x="10" y="10" width="108" height="108" fill="#18212A" stroke="#EDF2F5" stroke-width="1.5"/>
+  <rect x="14" y="14" width="100" height="10" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
+  <path d="M16,114 L26,84 L50,76 L78,76 L102,84 L112,114 Z" fill="#2E3A46" stroke="#EDF2F5" stroke-width="2"/>
+  <polygon points="36,80 46,77 78,114 68,114" fill="#18212A" stroke="#74B4FF" stroke-width="1.5"/>
+  <rect x="56" y="66" width="16" height="13" fill="#EDF2F5" stroke="#0B0F14" stroke-width="1.5"/>
+  <polygon points="64,32 81,39 80,60 69,70 59,70 48,60 47,39" fill="#EDF2F5" stroke="#0B0F14" stroke-width="2"/>
+  <polygon points="44,37 46,26 82,28 86,39" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
+  <circle cx="54" cy="32" r="2.2" fill="#C29B57"/>
+  <line x1="52" y1="48" x2="60" y2="48" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="68" y1="48" x2="76" y2="48" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="57" y1="60" x2="71" y2="60" stroke="#0B0F14" stroke-width="2.25" stroke-linecap="round"/>
+</svg>
