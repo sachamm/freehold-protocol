@@ -3,6 +3,14 @@
     {
       "id": "scn_freehold_protocol_classic",
       "name": "Freehold Protocol (Classic Fixed HQ)",
+      "description": "Coming in Tier 3 Expansion — The classic fixed-base galactic preset where the Hidden HQ never relocates and 9 intelligence gains force mandatory disclosure.",
+      "difficultyLabel": "Tier 3 · Classic Fixed HQ Preset",
+      "estimatedMinutes": "4–8 hours",
+      "briefing": {
+        "summary": "Experience the full 32-system galactic campaign under traditional fixed-headquarters rules. Every Hegemony intelligence breakthrough eliminates two candidate planets until disclosure forces a climactic showdown.",
+        "insurgentObjective": "Protect your fixed Command Cell while racing to 26+ territorial VP before Game Turn 20 ends.",
+        "hegemonyObjective": "Stack 9 intelligence gains to pinpoint the Hidden HQ, isolate Compact-held worlds, and suppress the rebellion."
+      },
       "setupMode": "early_uprising",
       "ruleset": {
         "schemaVersion": 1,

@@ -3,6 +3,16 @@
     {
       "id": "scn_first_spark",
       "name": "First Spark",
+      "description": "The ideal introductory operation inside Kestrel Reach. Three worlds, lean rosters, and every core covert, search, combat, and rebellion rule in 6 crisp turns.",
+      "difficultyLabel": "Introductory · Tutorial Recommended",
+      "recommendedTutorial": true,
+      "estimatedMinutes": "20–35 min",
+      "briefing": {
+        "summary": "Dockyard unrest is simmering across Kestrel Reach, a quiet three-world junction on the inner rim of the Kestrel Marches. Before the Directorate dispatches heavy sector fleets, a handful of Compact operatives slip past orbital customs to spark open resistance on Kestrel Prime, Verdigris, or Thalassa IV.",
+        "insurgentObjective": "Push loyalty to Unrest (-2) via Diplomacy or Coup, spark Rebellions, and reach 8+ VP by the end of Turn 6 — or seize control of all 3 worlds.",
+        "hegemonyObjective": "Contain dissent, hunt detected operatives, suppress active Rebellions, and hold Kestrel Reach below 8 VP when Turn 6 ends — or neutralize every Compact operative.",
+        "historicalNote": "Charter Signal 01 — The Kestrel Reach Incident marked the opening flash of the Rim Corridor insurgency."
+      },
       "setupMode": "early_uprising",
       "ruleset": {
         "schemaVersion": 1,
@@ -112,7 +122,8 @@
         }
       },
       "assetRefs": {
-        "scenarioMap": "assets/maps/map_sys_kestrel_reach.svg"
+        "scenarioMap": "assets/maps/map_sys_kestrel_reach.svg",
+        "briefingArt": "assets/ui/briefing_first_spark.svg"
       }
     }
   ]

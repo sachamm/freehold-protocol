@@ -1,9 +1,10 @@
 {
   "repository": "sachamm/starcell-engine",
   "ref": "main",
-  "commit": "ba43517f7fb57d591d258746f5d30077cd0e90d5",
+  "commit": "97dedc903da9daa6e99430bb7c65e30c0aad4fe1",
   "schemaVersion": "0.2.0",
   "upgradeNotes": [
+    "Star System Product Edition: Pinned at starcell-engine main commit 97dedc903da9daa6e99430bb7c65e30c0aad4fe1 (PR #15) adding optional schema 0.2.0 prose, scenario briefings, tactical hints, Steam capsule assetRefs, guided tutorial, tooltips, Field Manual/Codex, multi-slot desktop/Steam cloud saves, and standalone release packaging.",
     "Phase 2D: Pinned at starcell-engine main commit ba43517f7fb57d591d258746f5d30077cd0e90d5 (schemaVersion 0.2.0) with 84 DecisionKinds, 34 pure queries, multi-tier rules/variants, declarative Mission DSL primitives, and generic Tier 2/3 smoke CLI.",
     "Phase 3-4: Re-pin as starcell-engine Province/Galactic rules engine, dual-side AI Arena, and Phase 4 UI consume the remaining UI chrome and encounter SVGs.",
     "Phase 5 (v1.0.0): Re-pin to starcell-engine@v1.0.0, bump campaign.json to schemaVersion 1.0.0 and engineVersion ^1.0.0, and enable pack-level RemoteGameHost CI verification."

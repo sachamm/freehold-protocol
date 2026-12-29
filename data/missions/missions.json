@@ -21,12 +21,21 @@
         {
           "kind": "any_of",
           "conditions": [
-            { "kind": "base_state", "owner": "opponent", "status": "up" },
-            { "kind": "enemy_present_in_environ", "unitKind": "military" }
+            {
+              "kind": "base_state",
+              "owner": "opponent",
+              "status": "up"
+            },
+            {
+              "kind": "enemy_present_in_environ",
+              "unitKind": "military"
+            }
           ]
         }
       ],
-      "bonusDrawFormula": { "terms": [] },
+      "bonusDrawFormula": {
+        "terms": []
+      },
       "outcomesByLetterCount": {
         "1": [
           {
@@ -36,7 +45,10 @@
             "options": [
               {
                 "id": "disable_garrison_militia",
-                "feasibleWhen": { "kind": "enemy_present_in_environ", "unitKind": "military" },
+                "feasibleWhen": {
+                  "kind": "enemy_present_in_environ",
+                  "unitKind": "military"
+                },
                 "effects": [
                   {
                     "kind": "eliminate_enemy_units",
@@ -49,9 +61,17 @@
               },
               {
                 "id": "disable_pdb_grid",
-                "feasibleWhen": { "kind": "base_state", "owner": "opponent", "status": "up" },
+                "feasibleWhen": {
+                  "kind": "base_state",
+                  "owner": "opponent",
+                  "status": "up"
+                },
                 "effects": [
-                  { "kind": "set_pdb_status", "owner": "opponent", "status": "down" }
+                  {
+                    "kind": "set_pdb_status",
+                    "owner": "opponent",
+                    "status": "down"
+                  }
                 ]
               }
             ]
@@ -65,7 +85,10 @@
             "options": [
               {
                 "id": "eliminate_military_unit",
-                "feasibleWhen": { "kind": "enemy_present_in_environ", "unitKind": "military" },
+                "feasibleWhen": {
+                  "kind": "enemy_present_in_environ",
+                  "unitKind": "military"
+                },
                 "effects": [
                   {
                     "kind": "eliminate_enemy_units",
@@ -77,17 +100,35 @@
               },
               {
                 "id": "damage_pdb_array",
-                "feasibleWhen": { "kind": "base_state", "owner": "opponent", "status": "up" },
+                "feasibleWhen": {
+                  "kind": "base_state",
+                  "owner": "opponent",
+                  "status": "up"
+                },
                 "effects": [
-                  { "kind": "set_pdb_status", "owner": "opponent", "status": "down" },
-                  { "kind": "modify_pdb_level", "owner": "opponent", "delta": -1 }
+                  {
+                    "kind": "set_pdb_status",
+                    "owner": "opponent",
+                    "status": "down"
+                  },
+                  {
+                    "kind": "modify_pdb_level",
+                    "owner": "opponent",
+                    "delta": -1
+                  }
                 ]
               }
             ]
           }
         ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Disrupt enemy infrastructure: disable an operational Defense Base or eliminate garrison/mobile military units.",
+      "tacticalHint": "1 S removes static militia or flips PDB down. 2 S eliminates any military unit or drops PDB level by 1!"
     },
     {
       "id": "mis_fp_sabotage_hegemony",
@@ -110,12 +151,21 @@
         {
           "kind": "any_of",
           "conditions": [
-            { "kind": "base_state", "owner": "opponent", "status": "up" },
-            { "kind": "enemy_present_in_environ", "unitKind": "military" }
+            {
+              "kind": "base_state",
+              "owner": "opponent",
+              "status": "up"
+            },
+            {
+              "kind": "enemy_present_in_environ",
+              "unitKind": "military"
+            }
           ]
         }
       ],
-      "bonusDrawFormula": { "terms": [] },
+      "bonusDrawFormula": {
+        "terms": []
+      },
       "outcomesByLetterCount": {
         "1": [
           {
@@ -125,7 +175,10 @@
             "options": [
               {
                 "id": "disable_garrison_militia",
-                "feasibleWhen": { "kind": "enemy_present_in_environ", "unitKind": "military" },
+                "feasibleWhen": {
+                  "kind": "enemy_present_in_environ",
+                  "unitKind": "military"
+                },
                 "effects": [
                   {
                     "kind": "eliminate_enemy_units",
@@ -138,9 +191,17 @@
               },
               {
                 "id": "disable_pdb_grid",
-                "feasibleWhen": { "kind": "base_state", "owner": "opponent", "status": "up" },
+                "feasibleWhen": {
+                  "kind": "base_state",
+                  "owner": "opponent",
+                  "status": "up"
+                },
                 "effects": [
-                  { "kind": "set_pdb_status", "owner": "opponent", "status": "down" }
+                  {
+                    "kind": "set_pdb_status",
+                    "owner": "opponent",
+                    "status": "down"
+                  }
                 ]
               }
             ]
@@ -154,7 +215,10 @@
             "options": [
               {
                 "id": "eliminate_military_unit",
-                "feasibleWhen": { "kind": "enemy_present_in_environ", "unitKind": "military" },
+                "feasibleWhen": {
+                  "kind": "enemy_present_in_environ",
+                  "unitKind": "military"
+                },
                 "effects": [
                   {
                     "kind": "eliminate_enemy_units",
@@ -166,17 +230,35 @@
               },
               {
                 "id": "damage_pdb_array",
-                "feasibleWhen": { "kind": "base_state", "owner": "opponent", "status": "up" },
+                "feasibleWhen": {
+                  "kind": "base_state",
+                  "owner": "opponent",
+                  "status": "up"
+                },
                 "effects": [
-                  { "kind": "set_pdb_status", "owner": "opponent", "status": "down" },
-                  { "kind": "modify_pdb_level", "owner": "opponent", "delta": -1 }
+                  {
+                    "kind": "set_pdb_status",
+                    "owner": "opponent",
+                    "status": "down"
+                  },
+                  {
+                    "kind": "modify_pdb_level",
+                    "owner": "opponent",
+                    "delta": -1
+                  }
                 ]
               }
             ]
           }
         ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Disrupt enemy infrastructure: disable an operational Defense Base or eliminate garrison/mobile military units.",
+      "tacticalHint": "1 S removes static militia or flips PDB down. 2 S eliminates any military unit or drops PDB level by 1!"
     },
     {
       "id": "mis_fp_diplomacy_insurgent",
@@ -196,20 +278,56 @@
         "icon": "assets/icons/mission_D.svg"
       },
       "assignPrerequisites": [
-        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] }
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "hegemony_controlled",
+            "rebellion_stopped"
+          ]
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "diplomacy", "coefficient": 1 },
-          { "kind": "extra_operatives", "coefficient": 1 },
-          { "kind": "actor_relative_loyalty", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "diplomacy",
+            "coefficient": 1
+          },
+          {
+            "kind": "extra_operatives",
+            "coefficient": 1
+          },
+          {
+            "kind": "actor_relative_loyalty",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false }],
-        "2": [{ "kind": "shift_loyalty", "delta": 2, "direction": "toward_actor", "allowTriggerRebellion": false }]
+        "1": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 1,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false
+          }
+        ],
+        "2": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 2,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false
+          }
+        ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Shift planetary loyalty toward your faction through diplomatic leverage and clandestine treaties.",
+      "tacticalHint": "Multi-letter mission: Bank early once reaching Patriotic (+2) to lock in stability, or pull worlds off Unrest (-2) to prevent rebellion."
     },
     {
       "id": "mis_fp_diplomacy_hegemony",
@@ -229,20 +347,56 @@
         "icon": "assets/icons/mission_D.svg"
       },
       "assignPrerequisites": [
-        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] }
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "hegemony_controlled",
+            "rebellion_stopped"
+          ]
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "diplomacy", "coefficient": 1 },
-          { "kind": "extra_operatives", "coefficient": 1 },
-          { "kind": "actor_relative_loyalty", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "diplomacy",
+            "coefficient": 1
+          },
+          {
+            "kind": "extra_operatives",
+            "coefficient": 1
+          },
+          {
+            "kind": "actor_relative_loyalty",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false }],
-        "2": [{ "kind": "shift_loyalty", "delta": 2, "direction": "toward_actor", "allowTriggerRebellion": false }]
+        "1": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 1,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false
+          }
+        ],
+        "2": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 2,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false
+          }
+        ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Shift planetary loyalty toward your faction through diplomatic leverage and clandestine treaties.",
+      "tacticalHint": "Multi-letter mission: Bank early once reaching Patriotic (+2) to lock in stability, or pull worlds off Unrest (-2) to prevent rebellion."
     },
     {
       "id": "mis_fp_ignite_uprising",
@@ -265,26 +419,67 @@
         {
           "kind": "all_of",
           "conditions": [
-            { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] },
+            {
+              "kind": "planet_control_state",
+              "states": [
+                "hegemony_controlled",
+                "rebellion_stopped"
+              ]
+            },
             {
               "kind": "any_of",
               "conditions": [
-                { "kind": "planet_loyalty_in", "levels": [-2] },
-                { "kind": "co_assigned_mission_can_reach_loyalty", "codes": ["D", "C"], "level": -2 }
+                {
+                  "kind": "planet_loyalty_in",
+                  "levels": [
+                    -2
+                  ]
+                },
+                {
+                  "kind": "co_assigned_mission_can_reach_loyalty",
+                  "codes": [
+                    "D",
+                    "C"
+                  ],
+                  "level": -2
+                }
               ]
             }
           ]
         }
       ],
       "completionPrerequisites": [
-        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] },
-        { "kind": "planet_loyalty_in", "levels": [-2] }
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "hegemony_controlled",
+            "rebellion_stopped"
+          ]
+        },
+        {
+          "kind": "planet_loyalty_in",
+          "levels": [
+            -2
+          ]
+        }
       ],
-      "bonusDrawFormula": { "terms": [] },
-      "outcomesByLetterCount": {
-        "1": [{ "kind": "start_rebellion" }]
+      "bonusDrawFormula": {
+        "terms": []
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "start_rebellion"
+          }
+        ]
+      },
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Ignite open planetary Rebellion (Insurgent, requires Unrest -2 at completion) or execute Stop Rebellion (Hegemony, 2 R).",
+      "tacticalHint": "Can be co-assigned with Diplomacy/Coup to unlock in the same phase — order unlockers BEFORE R!"
     },
     {
       "id": "mis_fp_pacify_uprising",
@@ -304,13 +499,31 @@
         "icon": "assets/icons/mission_R_stop.svg"
       },
       "assignPrerequisites": [
-        { "kind": "planet_control_state", "states": ["rebellion", "insurgent_controlled"] }
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "rebellion",
+            "insurgent_controlled"
+          ]
+        }
       ],
-      "bonusDrawFormula": { "terms": [] },
-      "outcomesByLetterCount": {
-        "2": [{ "kind": "stop_rebellion" }]
+      "bonusDrawFormula": {
+        "terms": []
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "outcomesByLetterCount": {
+        "2": [
+          {
+            "kind": "stop_rebellion"
+          }
+        ]
+      },
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Ignite open planetary Rebellion (Insurgent, requires Unrest -2 at completion) or execute Stop Rebellion (Hegemony, 2 R).",
+      "tacticalHint": "Can be co-assigned with Diplomacy/Coup to unlock in the same phase — order unlockers BEFORE R!"
     },
     {
       "id": "mis_fp_coup_insurgent",
@@ -330,30 +543,95 @@
         "icon": "assets/icons/mission_C.svg"
       },
       "assignPrerequisites": [
-        { "kind": "has_coup_rating", "expected": true },
-        { "kind": "has_coup_marker", "expected": false },
-        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] },
+        {
+          "kind": "has_coup_rating",
+          "expected": true
+        },
+        {
+          "kind": "has_coup_marker",
+          "expected": false
+        },
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "hegemony_controlled",
+            "rebellion_stopped"
+          ]
+        },
         {
           "kind": "any_of",
           "conditions": [
-            { "kind": "actor_kind", "is": "camp" },
-            { "kind": "group_any_min_stat", "stat": "intelligence", "min": 2, "useEffective": false }
+            {
+              "kind": "actor_kind",
+              "is": "camp"
+            },
+            {
+              "kind": "group_any_min_stat",
+              "stat": "intelligence",
+              "min": 2,
+              "useEffective": false
+            }
           ]
         }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "leadership", "coefficient": 1 },
-          { "kind": "environ_coup_rating", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "leadership",
+            "coefficient": 1
+          },
+          {
+            "kind": "environ_coup_rating",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false, "placeCoupMarker": true }],
-        "2": [{ "kind": "shift_loyalty", "delta": 2, "direction": "toward_actor", "allowTriggerRebellion": false, "placeCoupMarker": true }],
-        "3": [{ "kind": "shift_loyalty", "delta": 3, "direction": "toward_actor", "allowTriggerRebellion": false, "placeCoupMarker": true }],
-        "4": [{ "kind": "shift_loyalty", "delta": 4, "direction": "toward_actor", "allowTriggerRebellion": false, "placeCoupMarker": true }]
+        "1": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 1,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false,
+            "placeCoupMarker": true
+          }
+        ],
+        "2": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 2,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false,
+            "placeCoupMarker": true
+          }
+        ],
+        "3": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 3,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false,
+            "placeCoupMarker": true
+          }
+        ],
+        "4": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 4,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false,
+            "placeCoupMarker": true
+          }
+        ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Orchestrate an abrupt regime purge or civic coup in urban/special environs with a Coup Rating.",
+      "tacticalHint": "High-risk loyalty shift. Aborting Coup never triggers rebellion by itself."
     },
     {
       "id": "mis_fp_coup_hegemony",
@@ -373,24 +651,86 @@
         "icon": "assets/icons/mission_C.svg"
       },
       "assignPrerequisites": [
-        { "kind": "has_coup_rating", "expected": true },
-        { "kind": "has_coup_marker", "expected": false },
-        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] },
-        { "kind": "group_any_min_stat", "stat": "intelligence", "min": 2, "useEffective": false }
+        {
+          "kind": "has_coup_rating",
+          "expected": true
+        },
+        {
+          "kind": "has_coup_marker",
+          "expected": false
+        },
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "hegemony_controlled",
+            "rebellion_stopped"
+          ]
+        },
+        {
+          "kind": "group_any_min_stat",
+          "stat": "intelligence",
+          "min": 2,
+          "useEffective": false
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "leadership", "coefficient": 1 },
-          { "kind": "environ_coup_rating", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "leadership",
+            "coefficient": 1
+          },
+          {
+            "kind": "environ_coup_rating",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false, "placeCoupMarker": true }],
-        "2": [{ "kind": "shift_loyalty", "delta": 2, "direction": "toward_actor", "allowTriggerRebellion": false, "placeCoupMarker": true }],
-        "3": [{ "kind": "shift_loyalty", "delta": 3, "direction": "toward_actor", "allowTriggerRebellion": false, "placeCoupMarker": true }],
-        "4": [{ "kind": "shift_loyalty", "delta": 4, "direction": "toward_actor", "allowTriggerRebellion": false, "placeCoupMarker": true }]
+        "1": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 1,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false,
+            "placeCoupMarker": true
+          }
+        ],
+        "2": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 2,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false,
+            "placeCoupMarker": true
+          }
+        ],
+        "3": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 3,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false,
+            "placeCoupMarker": true
+          }
+        ],
+        "4": [
+          {
+            "kind": "shift_loyalty",
+            "delta": 4,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false,
+            "placeCoupMarker": true
+          }
+        ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Orchestrate an abrupt regime purge or civic coup in urban/special environs with a Coup Rating.",
+      "tacticalHint": "High-risk loyalty shift. Aborting Coup never triggers rebellion by itself."
     },
     {
       "id": "mis_fp_recon_insurgent",
@@ -413,28 +753,63 @@
         {
           "kind": "any_of",
           "conditions": [
-            { "kind": "not", "condition": { "kind": "planet_controlled_by", "controller": "actor" } },
-            { "kind": "enemy_present_in_environ", "unitKind": "any" }
+            {
+              "kind": "not",
+              "condition": {
+                "kind": "planet_controlled_by",
+                "controller": "actor"
+              }
+            },
+            {
+              "kind": "enemy_present_in_environ",
+              "unitKind": "any"
+            }
           ]
         }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "intelligence",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
         "1": [
-          { "kind": "reveal_enemy_military", "scope": "planet", "duration": "turn" },
-          { "kind": "detect_operatives", "scope": "enemy_on_planet" }
+          {
+            "kind": "reveal_enemy_military",
+            "scope": "planet",
+            "duration": "turn"
+          },
+          {
+            "kind": "detect_operatives",
+            "scope": "enemy_on_planet"
+          }
         ],
         "2": [
-          { "kind": "reveal_enemy_military", "scope": "planet", "duration": "turn" },
-          { "kind": "detect_operatives", "scope": "enemy_on_planet" },
-          { "kind": "set_intel_objective" }
+          {
+            "kind": "reveal_enemy_military",
+            "scope": "planet",
+            "duration": "turn"
+          },
+          {
+            "kind": "detect_operatives",
+            "scope": "enemy_on_planet"
+          },
+          {
+            "kind": "set_intel_objective"
+          }
         ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Gather covert intelligence, reveal concealed enemy military stacks, and claim the ±1 VP intel objective.",
+      "tacticalHint": "1 I reveals enemy military and detects operatives across the whole planet; 2 I additionally claims the ±1 VP intel objective."
     },
     {
       "id": "mis_fp_recon_hegemony",
@@ -457,28 +832,63 @@
         {
           "kind": "any_of",
           "conditions": [
-            { "kind": "not", "condition": { "kind": "planet_controlled_by", "controller": "actor" } },
-            { "kind": "enemy_present_in_environ", "unitKind": "any" }
+            {
+              "kind": "not",
+              "condition": {
+                "kind": "planet_controlled_by",
+                "controller": "actor"
+              }
+            },
+            {
+              "kind": "enemy_present_in_environ",
+              "unitKind": "any"
+            }
           ]
         }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "intelligence",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
         "1": [
-          { "kind": "reveal_enemy_military", "scope": "planet", "duration": "turn" },
-          { "kind": "detect_operatives", "scope": "enemy_on_planet" }
+          {
+            "kind": "reveal_enemy_military",
+            "scope": "planet",
+            "duration": "turn"
+          },
+          {
+            "kind": "detect_operatives",
+            "scope": "enemy_on_planet"
+          }
         ],
         "2": [
-          { "kind": "reveal_enemy_military", "scope": "planet", "duration": "turn" },
-          { "kind": "detect_operatives", "scope": "enemy_on_planet" },
-          { "kind": "set_intel_objective" }
+          {
+            "kind": "reveal_enemy_military",
+            "scope": "planet",
+            "duration": "turn"
+          },
+          {
+            "kind": "detect_operatives",
+            "scope": "enemy_on_planet"
+          },
+          {
+            "kind": "set_intel_objective"
+          }
         ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Gather covert intelligence, reveal concealed enemy military stacks, and claim the ±1 VP intel objective.",
+      "tacticalHint": "1 I reveals enemy military and detects operatives across the whole planet; 2 I additionally claims the ±1 VP intel objective."
     },
     {
       "id": "mis_fp_extract_insurgent",
@@ -498,16 +908,51 @@
         "icon": "assets/icons/mission_F.svg"
       },
       "assignPrerequisites": [
-        { "kind": "friendly_prisoner_present", "scope": "environ" }
+        {
+          "kind": "friendly_prisoner_present",
+          "scope": "environ"
+        }
       ],
-      "bonusDrawFormula": { "terms": [] },
-      "outcomesByLetterCount": {
-        "1": [{ "kind": "free_prisoners", "maxCount": 1, "scope": "environ" }],
-        "2": [{ "kind": "free_prisoners", "maxCount": 2, "scope": "environ" }],
-        "3": [{ "kind": "free_prisoners", "maxCount": 3, "scope": "environ" }],
-        "4": [{ "kind": "free_prisoners", "maxCount": 4, "scope": "environ" }]
+      "bonusDrawFormula": {
+        "terms": []
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "free_prisoners",
+            "maxCount": 1,
+            "scope": "environ"
+          }
+        ],
+        "2": [
+          {
+            "kind": "free_prisoners",
+            "maxCount": 2,
+            "scope": "environ"
+          }
+        ],
+        "3": [
+          {
+            "kind": "free_prisoners",
+            "maxCount": 3,
+            "scope": "environ"
+          }
+        ],
+        "4": [
+          {
+            "kind": "free_prisoners",
+            "maxCount": 4,
+            "scope": "environ"
+          }
+        ]
+      },
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Extract friendly prisoners held inside the environ before interrogation or relocation.",
+      "tacticalHint": "Target environs holding captured friendly operatives."
     },
     {
       "id": "mis_fp_extract_hegemony",
@@ -527,16 +972,51 @@
         "icon": "assets/icons/mission_F.svg"
       },
       "assignPrerequisites": [
-        { "kind": "friendly_prisoner_present", "scope": "environ" }
+        {
+          "kind": "friendly_prisoner_present",
+          "scope": "environ"
+        }
       ],
-      "bonusDrawFormula": { "terms": [] },
-      "outcomesByLetterCount": {
-        "1": [{ "kind": "free_prisoners", "maxCount": 1, "scope": "environ" }],
-        "2": [{ "kind": "free_prisoners", "maxCount": 2, "scope": "environ" }],
-        "3": [{ "kind": "free_prisoners", "maxCount": 3, "scope": "environ" }],
-        "4": [{ "kind": "free_prisoners", "maxCount": 4, "scope": "environ" }]
+      "bonusDrawFormula": {
+        "terms": []
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "free_prisoners",
+            "maxCount": 1,
+            "scope": "environ"
+          }
+        ],
+        "2": [
+          {
+            "kind": "free_prisoners",
+            "maxCount": 2,
+            "scope": "environ"
+          }
+        ],
+        "3": [
+          {
+            "kind": "free_prisoners",
+            "maxCount": 3,
+            "scope": "environ"
+          }
+        ],
+        "4": [
+          {
+            "kind": "free_prisoners",
+            "maxCount": 4,
+            "scope": "environ"
+          }
+        ]
+      },
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Extract friendly prisoners held inside the environ before interrogation or relocation.",
+      "tacticalHint": "Target environs holding captured friendly operatives."
     },
     {
       "id": "mis_fp_elimination_insurgent",
@@ -556,16 +1036,28 @@
         "icon": "assets/icons/mission_A.svg"
       },
       "assignPrerequisites": [
-        { "kind": "detected_enemy_operative_present", "scope": "environ" }
+        {
+          "kind": "detected_enemy_operative_present",
+          "scope": "environ"
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "intelligence",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
         "1": [
-          { "kind": "kill_operatives", "scope": "designated_target", "count": 1, "chooser": "phasing" }
+          {
+            "kind": "kill_operatives",
+            "scope": "designated_target",
+            "count": 1,
+            "chooser": "phasing"
+          }
         ]
       },
       "onFailureEffects": [
@@ -573,13 +1065,43 @@
           "kind": "roll_table",
           "die": "d6",
           "rows": [
-            { "from": 1, "to": 3, "effects": [] },
-            { "from": 4, "to": 5, "effects": [{ "kind": "capture_mission_group", "requireEnemyPresenceInEnviron": true }] },
-            { "from": 6, "to": 6, "effects": [{ "kind": "kill_operatives", "scope": "mission_group", "count": "all", "chooser": "non_phasing" }] }
+            {
+              "from": 1,
+              "to": 3,
+              "effects": []
+            },
+            {
+              "from": 4,
+              "to": 5,
+              "effects": [
+                {
+                  "kind": "capture_mission_group",
+                  "requireEnemyPresenceInEnviron": true
+                }
+              ]
+            },
+            {
+              "from": 6,
+              "to": 6,
+              "effects": [
+                {
+                  "kind": "kill_operatives",
+                  "scope": "mission_group",
+                  "count": "all",
+                  "chooser": "non_phasing"
+                }
+              ]
+            }
           ]
         }
       ],
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Sanction a detected enemy operative or commander with a high-risk targeted strike.",
+      "tacticalHint": "Requires detected enemy target. Failing exposes the strike team to retaliation."
     },
     {
       "id": "mis_fp_elimination_hegemony",
@@ -599,16 +1121,28 @@
         "icon": "assets/icons/mission_A.svg"
       },
       "assignPrerequisites": [
-        { "kind": "detected_enemy_operative_present", "scope": "environ" }
+        {
+          "kind": "detected_enemy_operative_present",
+          "scope": "environ"
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "intelligence",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
         "1": [
-          { "kind": "kill_operatives", "scope": "designated_target", "count": 1, "chooser": "phasing" }
+          {
+            "kind": "kill_operatives",
+            "scope": "designated_target",
+            "count": 1,
+            "chooser": "phasing"
+          }
         ]
       },
       "onFailureEffects": [
@@ -616,13 +1150,43 @@
           "kind": "roll_table",
           "die": "d6",
           "rows": [
-            { "from": 1, "to": 3, "effects": [] },
-            { "from": 4, "to": 5, "effects": [{ "kind": "capture_mission_group", "requireEnemyPresenceInEnviron": true }] },
-            { "from": 6, "to": 6, "effects": [{ "kind": "kill_operatives", "scope": "mission_group", "count": "all", "chooser": "non_phasing" }] }
+            {
+              "from": 1,
+              "to": 3,
+              "effects": []
+            },
+            {
+              "from": 4,
+              "to": 5,
+              "effects": [
+                {
+                  "kind": "capture_mission_group",
+                  "requireEnemyPresenceInEnviron": true
+                }
+              ]
+            },
+            {
+              "from": 6,
+              "to": 6,
+              "effects": [
+                {
+                  "kind": "kill_operatives",
+                  "scope": "mission_group",
+                  "count": "all",
+                  "chooser": "non_phasing"
+                }
+              ]
+            }
           ]
         }
       ],
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Sanction a detected enemy operative or commander with a high-risk targeted strike.",
+      "tacticalHint": "Requires detected enemy target. Failing exposes the strike team to retaliation."
     },
     {
       "id": "mis_fp_establish_safehouse",
@@ -642,19 +1206,48 @@
         "icon": "assets/icons/mission_B.svg"
       },
       "assignPrerequisites": [
-        { "kind": "friendly_camp_in_environ", "expected": false },
-        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion_stopped"] },
-        { "kind": "planet_loyalty_in", "levels": [2, 1] }
+        {
+          "kind": "friendly_camp_in_environ",
+          "expected": false
+        },
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "hegemony_controlled",
+            "rebellion_stopped"
+          ]
+        },
+        {
+          "kind": "planet_loyalty_in",
+          "levels": [
+            2,
+            1
+          ]
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "leadership", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "leadership",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "establish_camp" }]
+        "1": [
+          {
+            "kind": "establish_camp"
+          }
+        ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Establish a concealed Safehouse Camp supporting ongoing operations in the environ.",
+      "tacticalHint": "Camp can run restricted missions autonomously until swept by superior enemy strength."
     },
     {
       "id": "mis_fp_turn_garrison",
@@ -674,11 +1267,18 @@
         "icon": "assets/icons/mission_T.svg"
       },
       "assignPrerequisites": [
-        { "kind": "enemy_present_in_environ", "unitKind": "military" }
+        {
+          "kind": "enemy_present_in_environ",
+          "unitKind": "military"
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "leadership", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "leadership",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
@@ -687,7 +1287,10 @@
             "kind": "subvert_enemy_units",
             "chooser": "non_phasing",
             "removeOptions": [
-              { "unitCategory": "militia", "count": 1 }
+              {
+                "unitCategory": "militia",
+                "count": 1
+              }
             ],
             "spawnUnitCategory": "insurgent_garrison",
             "matchEnvironType": true,
@@ -699,9 +1302,18 @@
             "kind": "subvert_enemy_units",
             "chooser": "non_phasing",
             "removeOptions": [
-              { "unitCategory": "militia", "count": 2 },
-              { "unitCategory": "patrol", "count": 1 },
-              { "unitCategory": "line", "count": 1 }
+              {
+                "unitCategory": "militia",
+                "count": 2
+              },
+              {
+                "unitCategory": "patrol",
+                "count": 1
+              },
+              {
+                "unitCategory": "line",
+                "count": 1
+              }
             ],
             "spawnUnitCategory": "insurgent_mobile",
             "matchEnvironType": true,
@@ -709,7 +1321,13 @@
           }
         ]
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Subvert local Directorate garrison troops into Compact uprising militia.",
+      "tacticalHint": "Enemy player chooses which qualifying unit is removed during owner-selected subversion."
     },
     {
       "id": "mis_fp_recruit_insurgent",
@@ -732,22 +1350,43 @@
         {
           "kind": "all_of",
           "conditions": [
-            { "kind": "pool_nonempty", "role": "actor" },
+            {
+              "kind": "pool_nonempty",
+              "role": "actor"
+            },
             {
               "kind": "any_of",
               "conditions": [
-                { "kind": "actor_role", "role": "insurgent" },
-                { "kind": "active_operatives_lte_starting_count" }
+                {
+                  "kind": "actor_role",
+                  "role": "insurgent"
+                },
+                {
+                  "kind": "active_operatives_lte_starting_count"
+                }
               ]
             }
           ]
         }
       ],
-      "bonusDrawFormula": { "terms": [] },
-      "outcomesByLetterCount": {
-        "1": [{ "kind": "recruit_operative", "count": 1 }]
+      "bonusDrawFormula": {
+        "terms": []
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "recruit_operative",
+            "count": 1
+          }
+        ]
+      },
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Recruit a reserve operative onto active duty in this environ.",
+      "tacticalHint": "Strengthens action economy by expanding your mission teams for later turns."
     },
     {
       "id": "mis_fp_recruit_hegemony",
@@ -770,22 +1409,43 @@
         {
           "kind": "all_of",
           "conditions": [
-            { "kind": "pool_nonempty", "role": "actor" },
+            {
+              "kind": "pool_nonempty",
+              "role": "actor"
+            },
             {
               "kind": "any_of",
               "conditions": [
-                { "kind": "actor_role", "role": "insurgent" },
-                { "kind": "active_operatives_lte_starting_count" }
+                {
+                  "kind": "actor_role",
+                  "role": "insurgent"
+                },
+                {
+                  "kind": "active_operatives_lte_starting_count"
+                }
               ]
             }
           ]
         }
       ],
-      "bonusDrawFormula": { "terms": [] },
-      "outcomesByLetterCount": {
-        "1": [{ "kind": "recruit_operative", "count": 1 }]
+      "bonusDrawFormula": {
+        "terms": []
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "recruit_operative",
+            "count": 1
+          }
+        ]
+      },
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Recruit a reserve operative onto active duty in this environ.",
+      "tacticalHint": "Strengthens action economy by expanding your mission teams for later turns."
     },
     {
       "id": "mis_fp_acquire_contraband",
@@ -805,13 +1465,28 @@
         "icon": "assets/icons/mission_P.svg"
       },
       "assignPrerequisites": [
-        { "kind": "possession_deck_nonempty" }
+        {
+          "kind": "possession_deck_nonempty"
+        }
       ],
-      "bonusDrawFormula": { "terms": [] },
-      "outcomesByLetterCount": {
-        "1": [{ "kind": "acquire_possession", "count": 1 }]
+      "bonusDrawFormula": {
+        "terms": []
       },
-      "availableTiers": ["star_system", "province", "galactic"]
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "acquire_possession",
+            "count": 1
+          }
+        ]
+      },
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "description": "Acquire a concealed possession (weapon, object, or companion) from the campaign pool.",
+      "tacticalHint": "Possessions stay hidden from your opponent until you declare or trigger them."
     },
     {
       "id": "mis_fp_summon_sovereign_insurgent",
@@ -832,22 +1507,49 @@
         "icon": "assets/icons/mission_E.svg"
       },
       "assignPrerequisites": [
-        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion", "insurgent_controlled", "rebellion_stopped"] }
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "hegemony_controlled",
+            "rebellion",
+            "insurgent_controlled",
+            "rebellion_stopped"
+          ]
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "diplomacy", "coefficient": 1 },
-          { "kind": "extra_operatives", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "diplomacy",
+            "coefficient": 1
+          },
+          {
+            "kind": "extra_operatives",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "summon_sovereign" }],
+        "1": [
+          {
+            "kind": "summon_sovereign"
+          }
+        ],
         "2": [
-          { "kind": "summon_sovereign" },
-          { "kind": "record_popular_surge" }
+          {
+            "kind": "summon_sovereign"
+          },
+          {
+            "kind": "record_popular_surge"
+          }
         ]
       },
-      "availableTiers": ["province", "galactic"]
+      "availableTiers": [
+        "province",
+        "galactic"
+      ],
+      "description": "Extended Tier 2–3 campaign mission."
     },
     {
       "id": "mis_fp_summon_sovereign_hegemony",
@@ -868,22 +1570,51 @@
         "icon": "assets/icons/mission_E.svg"
       },
       "assignPrerequisites": [
-        { "kind": "planet_control_state", "states": ["hegemony_controlled", "rebellion", "rebellion_stopped"] }
+        {
+          "kind": "planet_control_state",
+          "states": [
+            "hegemony_controlled",
+            "rebellion",
+            "rebellion_stopped"
+          ]
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "diplomacy", "coefficient": 1 },
-          { "kind": "extra_operatives", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "diplomacy",
+            "coefficient": 1
+          },
+          {
+            "kind": "extra_operatives",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "summon_sovereign" }],
+        "1": [
+          {
+            "kind": "summon_sovereign"
+          }
+        ],
         "2": [
-          { "kind": "summon_sovereign" },
-          { "kind": "shift_loyalty", "delta": 1, "direction": "toward_actor", "allowTriggerRebellion": false }
+          {
+            "kind": "summon_sovereign"
+          },
+          {
+            "kind": "shift_loyalty",
+            "delta": 1,
+            "direction": "toward_actor",
+            "allowTriggerRebellion": false
+          }
         ]
       },
-      "availableTiers": ["province", "galactic"]
+      "availableTiers": [
+        "province",
+        "galactic"
+      ],
+      "description": "Extended Tier 2–3 campaign mission."
     },
     {
       "id": "mis_fp_resource_heist_insurgent",
@@ -904,25 +1635,58 @@
         "icon": "assets/icons/mission_H.svg"
       },
       "assignPrerequisites": [
-        { "kind": "planet_controlled_by", "controller": "opponent" }
+        {
+          "kind": "planet_controlled_by",
+          "controller": "opponent"
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 },
-          { "kind": "extra_operatives", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "intelligence",
+            "coefficient": 1
+          },
+          {
+            "kind": "extra_operatives",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
         "1": [
-          { "kind": "adjust_resource", "target": "opponent", "currency": "resources", "delta": -2 },
-          { "kind": "adjust_resource", "target": "actor", "currency": "resources", "delta": 2 }
+          {
+            "kind": "adjust_resource",
+            "target": "opponent",
+            "currency": "resources",
+            "delta": -2
+          },
+          {
+            "kind": "adjust_resource",
+            "target": "actor",
+            "currency": "resources",
+            "delta": 2
+          }
         ],
         "2": [
-          { "kind": "adjust_resource", "target": "opponent", "currency": "resources", "delta": -4 },
-          { "kind": "adjust_resource", "target": "actor", "currency": "resources", "delta": 4 }
+          {
+            "kind": "adjust_resource",
+            "target": "opponent",
+            "currency": "resources",
+            "delta": -4
+          },
+          {
+            "kind": "adjust_resource",
+            "target": "actor",
+            "currency": "resources",
+            "delta": 4
+          }
         ]
       },
-      "availableTiers": ["galactic"]
+      "availableTiers": [
+        "galactic"
+      ],
+      "description": "Extended Tier 2–3 campaign mission."
     },
     {
       "id": "mis_fp_orbital_strike_insurgent",
@@ -943,11 +1707,18 @@
         "icon": "assets/icons/mission_J.svg"
       },
       "assignPrerequisites": [
-        { "kind": "enemy_present_in_environ", "unitKind": "military" }
+        {
+          "kind": "enemy_present_in_environ",
+          "unitKind": "military"
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "leadership", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "leadership",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
@@ -968,7 +1739,10 @@
           }
         ]
       },
-      "availableTiers": ["galactic"]
+      "availableTiers": [
+        "galactic"
+      ],
+      "description": "Extended Tier 2–3 campaign mission."
     },
     {
       "id": "mis_fp_orbital_strike_hegemony",
@@ -989,11 +1763,18 @@
         "icon": "assets/icons/mission_J.svg"
       },
       "assignPrerequisites": [
-        { "kind": "enemy_present_in_environ", "unitKind": "military" }
+        {
+          "kind": "enemy_present_in_environ",
+          "unitKind": "military"
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "leadership", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "leadership",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
@@ -1014,7 +1795,10 @@
           }
         ]
       },
-      "availableTiers": ["galactic"]
+      "availableTiers": [
+        "galactic"
+      ],
+      "description": "Extended Tier 2–3 campaign mission."
     },
     {
       "id": "mis_fp_special_quest_insurgent",
@@ -1035,21 +1819,40 @@
         "icon": "assets/icons/mission_Q.svg"
       },
       "assignPrerequisites": [
-        { "kind": "actor_role", "role": "insurgent" }
+        {
+          "kind": "actor_role",
+          "role": "insurgent"
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "intelligence",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "set_intel_objective" }],
+        "1": [
+          {
+            "kind": "set_intel_objective"
+          }
+        ],
         "2": [
-          { "kind": "set_intel_objective" },
-          { "kind": "acquire_possession", "count": 1 }
+          {
+            "kind": "set_intel_objective"
+          },
+          {
+            "kind": "acquire_possession",
+            "count": 1
+          }
         ]
       },
-      "availableTiers": ["galactic"]
+      "availableTiers": [
+        "galactic"
+      ],
+      "description": "Extended Tier 2–3 campaign mission."
     },
     {
       "id": "mis_fp_question_prisoner_hegemony",
@@ -1070,22 +1873,44 @@
         "icon": "assets/icons/mission_Q.svg"
       },
       "assignPrerequisites": [
-        { "kind": "actor_role", "role": "hegemony" },
-        { "kind": "enemy_prisoner_present", "scope": "environ" }
+        {
+          "kind": "actor_role",
+          "role": "hegemony"
+        },
+        {
+          "kind": "enemy_prisoner_present",
+          "scope": "environ"
+        }
       ],
       "bonusDrawFormula": {
         "terms": [
-          { "kind": "max_group_stat", "stat": "intelligence", "coefficient": 1 }
+          {
+            "kind": "max_group_stat",
+            "stat": "intelligence",
+            "coefficient": 1
+          }
         ]
       },
       "outcomesByLetterCount": {
-        "1": [{ "kind": "set_intel_objective" }],
+        "1": [
+          {
+            "kind": "set_intel_objective"
+          }
+        ],
         "2": [
-          { "kind": "set_intel_objective" },
-          { "kind": "detect_operatives", "scope": "enemy_on_planet" }
+          {
+            "kind": "set_intel_objective"
+          },
+          {
+            "kind": "detect_operatives",
+            "scope": "enemy_on_planet"
+          }
         ]
       },
-      "availableTiers": ["galactic"]
+      "availableTiers": [
+        "galactic"
+      ],
+      "description": "Extended Tier 2–3 campaign mission."
     }
   ]
 }

@@ -3,6 +3,16 @@
     {
       "id": "scn_kestrel_flashpoint",
       "name": "Kestrel Flashpoint",
+      "description": "An escalated late-uprising rematch: Verdigris is already in Compact hands while Kestrel Prime bristles behind a Level 2 Defense Base with scheduled Directorate reinforcements.",
+      "difficultyLabel": "Tactical Challenge",
+      "recommendedTutorial": false,
+      "estimatedMinutes": "30–50 min",
+      "briefing": {
+        "summary": "Verdigris has risen and seized Timberline Pad under the Freehold banner. In response, the Sovereign Directorate fortifies Kestrel Prime's orbital grid to Level 2 and schedules bi-turn Line Regiment drops. Both sides clash directly for decisive control of Kestrel Reach over 7 intense turns.",
+        "insurgentObjective": "Expand beyond Verdigris to capture Kestrel Prime plus one other world, or score 12+ VP by the end of Turn 7.",
+        "hegemonyObjective": "Crush the Verdigris holdout, prevent Kestrel Prime from falling, and hold the Compact under 12 VP after Turn 7 — or retake all 3 worlds while neutralizing 3 operatives.",
+        "historicalNote": "Six weeks after the Dockyard Nine signal, Verdigris declared open alignment with the Freehold Protocol."
+      },
       "setupMode": "late_uprising",
       "ruleset": {
         "schemaVersion": 1,
@@ -129,7 +139,8 @@
         }
       },
       "assetRefs": {
-        "scenarioMap": "assets/maps/map_sys_kestrel_reach.svg"
+        "scenarioMap": "assets/maps/map_sys_kestrel_reach.svg",
+        "briefingArt": "assets/ui/briefing_kestrel_flashpoint.svg"
       }
     }
   ]

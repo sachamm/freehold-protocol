@@ -3,6 +3,8 @@
     {
       "role": "insurgent",
       "name": "The Freehold Compact",
+      "description": "A decentralized coalition of frontier charter worlds, free-port syndicates, and defected naval officers fighting to ignite self-rule across the Kestrel Marches.",
+      "playstyleSummary": "Stay concealed, run diplomacy and sabotage missions, push planets to Unrest, and ignite rebellions before Directorate garrisons lock the system down.",
       "pdbRepairParity": "odd",
       "resourceCap": 199,
       "unitPoolLimits": {
@@ -43,7 +45,8 @@
       },
       "assetRefs": {
         "crest": "assets/icons/crest_freehold_compact.svg",
-        "themeTokens": "assets/ui/theme-tokens.json"
+        "themeTokens": "assets/ui/theme-tokens.json",
+        "titleKeyArt": "assets/ui/title_key_art.svg"
       },
       "aiPersonalityPresets": [
         "shadow_cell",
@@ -54,6 +57,8 @@
     {
       "role": "hegemony",
       "name": "The Sovereign Directorate",
+      "description": "An entrenched core-world administrative autocracy projecting orbital control through Planetary Defense Bases, Garrison Marshals, and ISD hunter squads.",
+      "playstyleSummary": "Hold orbital detection networks, sweep detected operatives, neutralize uprisings with Stop Rebellion missions, and outlast the insurgency to the turn limit.",
       "pdbRepairParity": "even",
       "resourceCap": 99,
       "unitPoolLimits": {
@@ -80,7 +85,8 @@
       },
       "assetRefs": {
         "crest": "assets/icons/crest_sovereign_directorate.svg",
-        "themeTokens": "assets/ui/theme-tokens.json"
+        "themeTokens": "assets/ui/theme-tokens.json",
+        "titleKeyArt": "assets/ui/title_key_art.svg"
       },
       "aiPersonalityPresets": [
         "iron_garrison",

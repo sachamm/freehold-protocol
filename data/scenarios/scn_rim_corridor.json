@@ -3,6 +3,14 @@
     {
       "id": "scn_rim_corridor",
       "name": "Rim Corridor",
+      "description": "Coming in Tier 2 Expansion — 12 star systems across the full Rim Corridor province with inter-system hyperjumps, orbital fleet interception, regional sovereigns, and relocatable Hidden HQ.",
+      "difficultyLabel": "Tier 2 · Province Expansion",
+      "estimatedMinutes": "90–150 min",
+      "briefing": {
+        "summary": "The Kestrel uprising spills into eleven neighboring star systems, pulling Velari Navigators, Korran Guilds, and two Regional Sovereigns into open conflict along the Rim Corridor trunk lanes.",
+        "insurgentObjective": "Relocate your Hidden Command Cell ahead of Directorate sweeps, rally neutral sovereigns, and push provincial control beyond the victory threshold.",
+        "hegemonyObjective": "Secure Vanguard Gate, interdict hyperjump corridors, execute HQ Sweeps, and break the Compact cell network before time expires."
+      },
       "setupMode": "early_uprising",
       "ruleset": {
         "schemaVersion": 1,

@@ -3,6 +3,8 @@
     {
       "id": "sys_kestrel_reach",
       "name": "Kestrel Reach",
+      "description": "A three-world junction on the inner rim of the Kestrel Marches connecting ore-barge spurs, pelagic listening arrays, and Directorate customs vaults.",
+      "tacticalHint": "Balance presence across all three worlds: loyalty shifts on Kestrel Prime unlock urban uprisings, while Verdigris and Thalassa IV offer wild and special cover.",
       "provinceId": "prov_rim_corridor",
       "coordinates": { "x": 12, "y": 24 },
       "hqForbidden": false,
@@ -19,6 +21,8 @@
         {
           "id": "pln_kestrel_prime",
           "name": "Kestrel Prime",
+          "description": "Civic heart of the sector, dominated by stacked arcology towers, busy freight gantries, and a fortified Directorate customs citadel.",
+          "tacticalHint": "Starts with a Level 1 Defense Base UP. Sabotage its grid or use high-evasion pilots to avoid detection before landing operatives.",
           "earlyStart": 0,
           "lateStart": -1,
           "defaultPdbLevel": 1,
@@ -27,10 +31,15 @@
           "forcePointValue": 2,
           "starFaringPopulations": ["pol_velari", "pol_korran"],
           "secretEligible": true,
+          "assetRefs": {
+            "backdrop": "assets/maps/backdrop_pln_kestrel_prime.svg"
+          },
           "environs": [
             {
               "id": "env_kestrel_spire",
               "name": "Kestrel Spire",
+              "description": "Dense civic arcology towers housing the sector governor's concourse and crowded transit plazas.",
+              "tacticalHint": "Large urban environ (Size 3) — highest ordinary Action Deck draw count on Kestrel Prime and strong Coup potential.",
               "environType": "urban",
               "actionSection": "urban",
               "size": 3,
@@ -46,6 +55,8 @@
             {
               "id": "env_kestrel_yard",
               "name": "Dockyard Nine",
+              "description": "Orbital-fed cargo drydocks and smugglers' berths busy with ore shuttles.",
+              "tacticalHint": "Good urban staging pad with solid Resource Rating for uprising militia spawns.",
               "environType": "urban",
               "actionSection": "urban",
               "size": 2,
@@ -61,6 +72,8 @@
             {
               "id": "env_kestrel_vault",
               "name": "High Meridian Vault",
+              "description": "Subterranean Directorate customs citadel anchored deep inside the meridian plateau.",
+              "tacticalHint": "Uses the Special Action Deck section and grants +1 Search modifier on Tier 2–3 HQ Sweeps.",
               "environType": "subterranean",
               "actionSection": "special",
               "size": 2,
@@ -78,6 +91,8 @@
         {
           "id": "pln_verdigris",
           "name": "Verdigris",
+          "description": "A humid frontier timber and ore world split between industrial pads, bioluminescent canopy wetlands, and scarred strip-mine canyons.",
+          "tacticalHint": "Starts closest to Unrest (-1). A prime early spark target for Insurgent Diplomacy and Start Rebellion — watch out for the Thornmaw Matriarch in Thornmaw Fen!",
           "earlyStart": -1,
           "lateStart": -2,
           "lateStartInsurgentControlled": true,
@@ -87,10 +102,15 @@
           "forcePointValue": 2,
           "starFaringPopulations": ["pol_korran"],
           "secretEligible": true,
+          "assetRefs": {
+            "backdrop": "assets/maps/backdrop_pln_verdigris.svg"
+          },
           "environs": [
             {
               "id": "env_verdigris_dock",
               "name": "Timberline Pad",
+              "description": "Heavy ore-barge staging apron carved into the edge of the emerald canopy.",
+              "tacticalHint": "Safer urban landing zone on Verdigris with Coup Rating 1 and no apex predator.",
               "environType": "urban",
               "actionSection": "urban",
               "size": 2,
@@ -106,6 +126,8 @@
             {
               "id": "env_verdigris_fen",
               "name": "Thornmaw Fen",
+              "description": "Tangled bioluminescent jungle hollows stalked by the apex Thornmaw Matriarch.",
+              "tacticalHint": "High hiding cover (Size 3 Wild), but Creature events can unleash Combat 6 / Endurance 4 ambush attacks!",
               "environType": "wild",
               "actionSection": "wild",
               "size": 3,
@@ -121,6 +143,8 @@
             {
               "id": "env_verdigris_basin",
               "name": "Rustwater Basin",
+              "description": "Dust-scoured strip-mine canyons and hot basalt flats with sparse shelter.",
+              "tacticalHint": "Wild/Fire terrain with strong hiding value (-1 enemy search modifier on Tier 2–3 HQ Sweeps).",
               "environType": "fire",
               "actionSection": "wild",
               "size": 2,
@@ -138,6 +162,8 @@
         {
           "id": "pln_thalassa_iv",
           "name": "Thalassa IV",
+          "description": "An oceanic listening post world of benthic hydro-refineries, drifting glasskelp atolls, and storm-lashed sea-stack citadels.",
+          "tacticalHint": "Starts Loyal (+1) with its Level 0 Defense Base UP (downgrading Dd/E to D with no return fire), though harder to flip to Unrest.",
           "earlyStart": 1,
           "lateStart": 0,
           "defaultPdbLevel": 0,
@@ -146,10 +172,15 @@
           "forcePointValue": 1,
           "starFaringPopulations": ["pol_tethyan"],
           "secretEligible": true,
+          "assetRefs": {
+            "backdrop": "assets/maps/backdrop_pln_thalassa_iv.svg"
+          },
           "environs": [
             {
               "id": "env_thalassa_rig",
               "name": "Rig Pelagos",
+              "description": "Pressure-sealed benthic hydro-refinery and deep-sea signals listening array.",
+              "tacticalHint": "Largest Special environ on Thalassa IV (Size 3, Resource 3) — prime Sabotage and Intel hub.",
               "environType": "liquid",
               "actionSection": "special",
               "size": 3,
@@ -165,6 +196,8 @@
             {
               "id": "env_thalassa_reef",
               "name": "Glasskelp Atoll",
+              "description": "Floating kelp-barrens and tidal caverns favored by pelagic scouts and smugglers.",
+              "tacticalHint": "Wild cover offering strong concealment (-1 enemy search modifier on Tier 2–3 HQ Sweeps) for staging secret operations.",
               "environType": "wild",
               "actionSection": "wild",
               "size": 2,
@@ -180,6 +213,8 @@
             {
               "id": "env_thalassa_citadel",
               "name": "Watchtower Crag",
+              "description": "High-altitude sea-stack garrison beacon overlooking the northern currents.",
+              "tacticalHint": "Special/Air environ with +1 enemy search bonus on Tier 2–3 HQ Sweeps; avoid exposing lone operatives here.",
               "environType": "air",
               "actionSection": "special",
               "size": 2,
@@ -201,6 +236,8 @@
     {
       "id": "pop_free_stevedores",
       "name": "Free Stevedores",
+      "description": "Dockworkers and cargo haulers sympathetic to guild autonomy and quick to join urban strikes.",
+      "tacticalHint": "Low-combat populace profile encountered in Kestrel Prime urban/subterranean environs.",
       "combat": 2,
       "endurance": 2,
       "combatMode": "firefight",
@@ -209,6 +246,8 @@
     {
       "id": "pop_canopy_foragers",
       "name": "Canopy Foragers",
+      "description": "Territorial wetland scouts who know every sinkhole and vine-bridge across Verdigris.",
+      "tacticalHint": "Aggressive hand-to-hand locals encountered in Verdigris wild/fire environs.",
       "combat": 3,
       "endurance": 2,
       "combatMode": "hand_to_hand",
@@ -217,6 +256,8 @@
     {
       "id": "pop_pelagic_divers",
       "name": "Pelagic Divers",
+      "description": "Hardy pressure-suit riggers fiercely defensive of their benthic platforms.",
+      "tacticalHint": "Durable Endurance 3 populace encountered across Thalassa IV.",
       "combat": 2,
       "endurance": 3,
       "combatMode": "hand_to_hand",
@@ -227,6 +268,8 @@
     {
       "id": "cr_thornmaw_matriarch",
       "name": "Thornmaw Matriarch",
+      "description": "Apex ambush predator of Thornmaw Fen with armored mandibles and territorial ferocity.",
+      "tacticalHint": "Unique creature (Combat 6, Endurance 4, +2 surprise). Once defeated it never returns for the rest of the game!",
       "attackStat": "combat",
       "combat": 6,
       "endurance": 4,
@@ -239,6 +282,8 @@
     {
       "id": "pop_sentry_single",
       "name": "Single Auto-Sentry",
+      "description": "Autonomous Directorate patrol drone deployed after a unique creature is eliminated or absent.",
+      "tacticalHint": "Light fallback firefight encounter (Combat 2, Endurance 1).",
       "attackStat": "combat",
       "combat": 2,
       "endurance": 1,
@@ -248,6 +293,8 @@
     {
       "id": "pop_sentry_pair",
       "name": "Paired Patrol Drones",
+      "description": "Linked dual security drone pair guarding high-alert installations.",
+      "tacticalHint": "Escalated fallback firefight encounter (Combat 4, Endurance 2).",
       "attackStat": "combat",
       "combat": 4,
       "endurance": 2,
