@@ -1,9 +1,10 @@
 {
   "repository": "sachamm/starcell-engine",
   "ref": "main",
-  "commit": "38e2220f5f30ba05181e0e25010fd9f20610be75",
+  "commit": "7130acfabe753e5ae37c2061b1907d876eaa091f",
   "schemaVersion": "0.2.0",
   "upgradeNotes": [
+    "Star System orbital atlas (PR #18) connects the planetary map, inspection, starting deployment and order review. Includes keyboard navigation, responsive layouts and clearer scenario briefings.",
     "Interactive Starting Deployment UX: Pinned at starcell-engine main commit 38e2220f5f30ba05181e0e25010fd9f20610be75 (PR #17, closes #16) adding map-linked starting deployment, staging roster cards, split operative placement, military-only stacking meters, reserve-overflow handling, orbital staging mode, List View parity, and starting possession assignment board.",
     "Star System Product Edition: Pinned at starcell-engine main commit 97dedc903da9daa6e99430bb7c65e30c0aad4fe1 (PR #15) adding optional schema 0.2.0 prose, scenario briefings, tactical hints, Steam capsule assetRefs, guided tutorial, tooltips, Field Manual/Codex, multi-slot desktop/Steam cloud saves, and standalone release packaging.",
     "Phase 2D: Pinned at starcell-engine main commit ba43517f7fb57d591d258746f5d30077cd0e90d5 (schemaVersion 0.2.0) with 84 DecisionKinds, 34 pure queries, multi-tier rules/variants, declarative Mission DSL primitives, and generic Tier 2/3 smoke CLI.",
