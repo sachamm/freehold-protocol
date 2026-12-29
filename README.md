@@ -17,6 +17,16 @@ Per **Approach #3** ([CLEAN_ROOM_AND_LEGAL.md](docs/CLEAN_ROOM_AND_LEGAL.md)), t
 3. **Rim Corridor (`scn_rim_corridor`, Tier 2 — Preview):** 12-system regional province with hyperjumps, orbital fleets, sovereigns, and relocatable Hidden HQ.
 4. **Freehold Protocol (`scn_freehold_protocol` & `scn_freehold_protocol_classic`, Tier 3 — Preview):** Full 4-province, 32-system galactic grand campaign with taxation, Strategic Assignments, Planetary Secrets, Galactic Events, Atrocity Protocols, and both relocatable & classic fixed HQ presets.
 
+## Playing a Star System operation
+
+Choose **Guided Tutorial** for First Spark or **New Operation** to pick a scenario and faction. The first operation starts with the Compact in space. In Kestrel Flashpoint it already holds Verdigris.
+
+The numbered sectors around each planet match the location rows below it. In **Deploy**, select a force and choose a highlighted location to stage it. Military capacity applies separately to each side. Operatives and transports do not use those slots. **Review deployment** returns to your placements before you confirm.
+
+Switch to **Inspect** to explore without moving a force. Use **Roster** to find operatives and **Log** to review events. The reaction badge tells you whether a force can react. **List View** keeps your selection.
+
+The score tracks Compact VP for both seats. Check your briefing for the turn limit and the instant victory conditions. Those objectives differ between operations.
+
 ## Building & Packaging via Starcell Engine
 
 From the sibling `starcell-engine` repository:

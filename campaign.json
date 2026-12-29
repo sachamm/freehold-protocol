@@ -6,7 +6,7 @@
   "version": "0.2.0",
   "engineVersion": ">=0.2.0-alpha.1 <1.0.0",
   "license": "MIT",
-  "description": "An original Insurgent-focused asymmetric galactic campaign for the Freehold Compact in Starcell Engine.",
+  "description": "Three worlds hang in the balance. Lead the Freehold Compact into the dockyards of Kestrel Reach, or command the Directorate forces hunting them.",
   "defaultPlayerRole": "insurgent",
   "playableRoles": ["insurgent", "hegemony"],
   "paths": {

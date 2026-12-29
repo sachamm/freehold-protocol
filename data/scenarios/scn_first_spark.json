@@ -3,14 +3,14 @@
     {
       "id": "scn_first_spark",
       "name": "First Spark",
-      "description": "The ideal introductory operation inside Kestrel Reach. Three worlds, lean rosters, and every core covert, search, combat, and rebellion rule in 6 crisp turns.",
+      "description": "The Directorate holds all three worlds. The Compact must slip in from space, build support and spark its first uprising.",
       "difficultyLabel": "Introductory · Tutorial Recommended",
       "recommendedTutorial": true,
       "estimatedMinutes": "20–35 min",
       "briefing": {
-        "summary": "Dockyard unrest is simmering across Kestrel Reach, a quiet three-world junction on the inner rim of the Kestrel Marches. Before the Directorate dispatches heavy sector fleets, a handful of Compact operatives slip past orbital customs to spark open resistance on Kestrel Prime, Verdigris, or Thalassa IV.",
-        "insurgentObjective": "Push loyalty to Unrest (-2) via Diplomacy or Coup, spark Rebellions, and reach 8+ VP by the end of Turn 6 — or seize control of all 3 worlds.",
-        "hegemonyObjective": "Contain dissent, hunt detected operatives, suppress active Rebellions, and hold Kestrel Reach below 8 VP when Turn 6 ends — or neutralize every Compact operative.",
+        "summary": "At Dockyard Nine, the night shift has stopped loading Directorate freighters. A list of demands is circulating on Verdigris. Five Compact operatives wait above the customs cordon for a signal to come down.",
+        "insurgentObjective": "Win with at least 8 VP at the end of turn 6, or control all three worlds for an instant victory. A rebellion on a world at Unrest (−2) is one route to VP.",
+        "hegemonyObjective": "Keep the Compact below 8 VP at the end of turn 6. Capture or eliminate every Compact operative outside the reserves for an instant victory.",
         "historicalNote": "Charter Signal 01 — The Kestrel Reach Incident marked the opening flash of the Rim Corridor insurgency."
       },
       "setupMode": "early_uprising",
