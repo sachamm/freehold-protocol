@@ -574,7 +574,7 @@
         "counterIcon": "assets/icons/unit_ins_civic_cell.svg"
       },
       "description": "Mobile urban guerrilla squad equipped for hit-and-run street engagements.",
-      "tacticalHint": "Concealed mobile Insurgent detachment ideal for contesting Kestrel Prime."
+      "tacticalHint": "Mobile Insurgent detachment ideal for contesting Kestrel Prime."
     },
     {
       "id": "unit_ins_frontier_rangers",
@@ -610,7 +610,7 @@
         "counterIcon": "assets/icons/unit_ins_frontier_rangers.svg"
       },
       "description": "Mobile wilderness scouts slipping effortlessly between frontier landing pads.",
-      "tacticalHint": "Concealed mobile Insurgent detachment; shields Mission-Ready operatives if re-stacked."
+      "tacticalHint": "Mobile Insurgent detachment; shields Mission-Ready operatives if re-stacked."
     },
     {
       "id": "unit_ins_raider_corvette",
