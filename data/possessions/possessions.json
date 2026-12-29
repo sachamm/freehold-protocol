@@ -6,17 +6,31 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_arc_carbine.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_arc_carbine.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_arc_carbine_fire",
           "label": "Arc Volley (+1 Combat)",
           "trigger": "on_character_combat",
-          "durability": { "kind": "permanent" },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -27,7 +41,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Standard frontier pulse carbine providing reliable close-to-mid-range firepower.",
+      "tacticalHint": "Permanent +1 Combat in operative encounters."
     },
     {
       "id": "pos_pulse_sabre",
@@ -35,17 +51,31 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_pulse_sabre.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_pulse_sabre.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_pulse_sabre_assault",
           "label": "Close Assault (+2 Hand-to-Hand Combat)",
           "trigger": "on_character_combat",
-          "durability": { "kind": "permanent" },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -57,7 +87,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "High-frequency blade excelling inside tight arcology corridors and boarding actions.",
+      "tacticalHint": "Permanent +2 Combat in Hand-to-Hand mode."
     },
     {
       "id": "pos_monowire_garrote",
@@ -65,24 +97,45 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_monowire_garrote.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_monowire_garrote.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_garrote_assassination",
           "label": "Silent Elimination (+2 Assassination Draws)",
           "trigger": "on_declare_mission",
-          "when": { "kind": "mission_code_in", "codes": ["A"] },
-          "durability": { "kind": "permanent" },
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "A"
+            ]
+          },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
               "stat": "mission_bonus_draws",
               "delta": 2,
-              "missionCodeFilter": ["A"],
+              "missionCodeFilter": [
+                "A"
+              ],
               "appliesTo": "owner",
               "duration": "phase"
             }
@@ -92,7 +145,9 @@
           "id": "mode_garrote_ambush",
           "label": "Ambush Strike (+1 Attacking Hand-to-Hand Combat)",
           "trigger": "on_character_combat",
-          "durability": { "kind": "permanent" },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -105,7 +160,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Easily concealed silent takedown wire favored by urban cell infiltrators.",
+      "tacticalHint": "+2 Assassination draws and +1 attacking Hand-to-Hand."
     },
     {
       "id": "pos_breach_charges",
@@ -113,24 +170,46 @@
       "lifecycleMode": "expended_to_pool",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_breach_charges.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_breach_charges.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_breach_sabotage",
           "label": "Demolition Charge (+2 Sabotage Draws)",
           "trigger": "on_declare_mission",
-          "when": { "kind": "mission_code_in", "codes": ["S"] },
-          "durability": { "kind": "single_use", "returnToDeck": true },
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "S"
+            ]
+          },
+          "durability": {
+            "kind": "single_use",
+            "returnToDeck": true
+          },
           "effects": [
             {
               "kind": "modify_stat",
               "stat": "mission_bonus_draws",
               "delta": 2,
-              "missionCodeFilter": ["S"],
+              "missionCodeFilter": [
+                "S"
+              ],
               "appliesTo": "owner",
               "duration": "phase"
             }
@@ -141,14 +220,20 @@
           "label": "Sabotage Defense Base (Flip Opponent PDB Down)",
           "trigger": "on_activated_use",
           "activationWindows": [
-            { "turn": "actor", "phase": "mission" }
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
           ],
           "when": {
             "kind": "base_state",
             "owner": "opponent",
             "status": "up"
           },
-          "durability": { "kind": "single_use", "returnToDeck": true },
+          "durability": {
+            "kind": "single_use",
+            "returnToDeck": true
+          },
           "effects": [
             {
               "kind": "set_pdb_status",
@@ -157,7 +242,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Single-use shaped charges ideal for snapping orbital defense relays.",
+      "tacticalHint": "Single-use (+2 Sabotage OR flip opponent PDB down); returns to pool."
     },
     {
       "id": "pos_needle_pistol",
@@ -165,17 +252,31 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_needle_pistol.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_needle_pistol.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_needle_combat",
           "label": "Concealed Sidearm (+1 Combat)",
           "trigger": "on_character_combat",
-          "durability": { "kind": "permanent" },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -190,7 +291,9 @@
           "id": "mode_needle_stealth",
           "label": "Low Profile (+1 Hiding)",
           "trigger": "on_search_attempt",
-          "durability": { "kind": "permanent" },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -201,7 +304,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Suppressor-fitted pocket sidearm adding lethality without bulk.",
+      "tacticalHint": "Permanent +1 Combat and +1 Hiding vs searches."
     },
     {
       "id": "pos_stasis_bolas",
@@ -209,10 +314,22 @@
       "lifecycleMode": "expended_to_pool",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_stasis_bolas.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_stasis_bolas.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
@@ -220,21 +337,39 @@
           "label": "Stasis Snare (Disable Detected Enemy Operative)",
           "trigger": "on_activated_use",
           "activationWindows": [
-            { "turn": "any", "phase": "movement" },
-            { "turn": "any", "phase": "search" },
-            { "turn": "any", "phase": "mission" }
+            {
+              "turn": "any",
+              "phase": "movement"
+            },
+            {
+              "turn": "any",
+              "phase": "search"
+            },
+            {
+              "turn": "any",
+              "phase": "mission"
+            }
           ],
-          "durability": { "kind": "single_use", "returnToDeck": true, "usesPerPhase": 1 },
+          "durability": {
+            "kind": "single_use",
+            "returnToDeck": true,
+            "usesPerPhase": 1
+          },
           "effects": [
             {
               "kind": "disable_enemy_operative",
-              "targetFilter": { "detected": true, "samePlanet": true },
+              "targetFilter": {
+                "detected": true,
+                "samePlanet": true
+              },
               "duration": "phase",
               "soleCombatantRule": "victor_choice_capture_or_kill"
             }
           ]
         }
-      ]
+      ],
+      "description": "Single-use energy snare neutralizing a detected foe on the same planet.",
+      "tacticalHint": "If it disables the sole enemy combatant, you choose Capture or Eliminate!"
     },
     {
       "id": "pos_thermal_lance",
@@ -243,10 +378,22 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_thermal_lance.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_thermal_lance.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
@@ -255,7 +402,9 @@
           "trigger": "on_character_combat",
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_combat",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -270,7 +419,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Heavy anti-armor beam effective against predators and armored enforcers.",
+      "tacticalHint": "+3 Combat with a 1-in-6 breakdown check after combat."
     },
     {
       "id": "pos_disruptor_rifle",
@@ -279,10 +430,22 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_disruptor_rifle.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_disruptor_rifle.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "weapon", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "weapon",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
@@ -291,7 +454,9 @@
           "trigger": "on_character_combat",
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_combat",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -311,10 +476,17 @@
           "id": "mode_disruptor_extract",
           "label": "Covering Fire (+1 Rescue Mission Draw)",
           "trigger": "on_declare_mission",
-          "when": { "kind": "mission_code_in", "codes": ["F"] },
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "F"
+            ]
+          },
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -324,13 +496,17 @@
               "kind": "modify_stat",
               "stat": "mission_bonus_draws",
               "delta": 1,
-              "missionCodeFilter": ["F"],
+              "missionCodeFilter": [
+                "F"
+              ],
               "appliesTo": "owner",
               "duration": "phase"
             }
           ]
         }
-      ]
+      ],
+      "description": "Overcharged carbine throwing heavy suppressive arcs.",
+      "tacticalHint": "+2 Firefight Combat and +1 Rescue draw (breakdown on 6)."
     },
     {
       "id": "pos_orbital_relay_slate",
@@ -340,10 +516,22 @@
       "nonRepairable": false,
       "repairCost": 1,
       "orbitalSecretDetection": true,
-      "assetRefs": { "icon": "assets/icons/pos_orbital_relay_slate.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_orbital_relay_slate.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
@@ -352,7 +540,9 @@
           "trigger": "on_search_attempt",
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -370,11 +560,16 @@
           "label": "Signal Intercept (Detect Enemy Operatives on Planet)",
           "trigger": "on_activated_use",
           "activationWindows": [
-            { "turn": "opponent", "phase": "search" }
+            {
+              "turn": "opponent",
+              "phase": "search"
+            }
           ],
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -386,7 +581,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Tactical comms slate classified as an Object (not Companion).",
+      "tacticalHint": "Reveals enemy military or detects operatives across the entire planet."
     },
     {
       "id": "pos_signal_scrambler",
@@ -395,10 +592,22 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_signal_scrambler.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_signal_scrambler.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
@@ -407,7 +616,10 @@
           "trigger": "on_search_attempt",
           "durability": {
             "kind": "breakdown",
-            "failOn": [5, 6],
+            "failOn": [
+              5,
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -423,7 +635,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Broad-spectrum jammer blanketing operative signatures against every searcher.",
+      "tacticalHint": "Flat +4 Hiding bonus even when multiple searchers sweep you (breaks on 5–6)."
     },
     {
       "id": "pos_pdb_spoof_beacon",
@@ -432,10 +646,22 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_pdb_spoof_beacon.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_pdb_spoof_beacon.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
@@ -444,7 +670,9 @@
           "trigger": "on_detection_check",
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -458,7 +686,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Transponder emitter spoofing Directorate defense-base friend-or-foe locks.",
+      "tacticalHint": "Shifts opponent's effective PDB level down by 1 (Level 0 UP becomes DOWN)."
     },
     {
       "id": "pos_forged_transit_charter",
@@ -466,17 +696,32 @@
       "lifecycleMode": "expended_to_pool",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_forged_transit_charter.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_forged_transit_charter.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_forged_charter_evade",
           "label": "Cleared Manifest (+2 Evasion on Orbital Arrival)",
           "trigger": "on_detection_check",
-          "durability": { "kind": "single_use", "returnToDeck": true },
+          "durability": {
+            "kind": "single_use",
+            "returnToDeck": true
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -487,7 +732,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Single-use falsified cargo manifest easing orbital customs checks.",
+      "tacticalHint": "+2 Evasion on one detection check; returns to pool."
     },
     {
       "id": "pos_cipher_key_matrix",
@@ -495,17 +742,31 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_cipher_key_matrix.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_cipher_key_matrix.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_cipher_matrix_intel",
           "label": "Decryption Suite (+1 Intelligence)",
           "trigger": "passive",
-          "durability": { "kind": "permanent" },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -516,7 +777,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Hardware decryption suite accelerating intelligence synthesis.",
+      "tacticalHint": "Permanent +1 Intelligence."
     },
     {
       "id": "pos_med_nanokit",
@@ -524,10 +787,22 @@
       "lifecycleMode": "expended_to_pool",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_med_nanokit.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_med_nanokit.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
@@ -535,11 +810,23 @@
           "label": "Emergency Stabilization (Heal Same Stack)",
           "trigger": "on_activated_use",
           "activationWindows": [
-            { "turn": "any", "phase": "movement" },
-            { "turn": "any", "phase": "search" },
-            { "turn": "any", "phase": "mission" }
+            {
+              "turn": "any",
+              "phase": "movement"
+            },
+            {
+              "turn": "any",
+              "phase": "search"
+            },
+            {
+              "turn": "any",
+              "phase": "mission"
+            }
           ],
-          "durability": { "kind": "single_use", "returnToDeck": true },
+          "durability": {
+            "kind": "single_use",
+            "returnToDeck": true
+          },
           "effects": [
             {
               "kind": "heal_operatives",
@@ -548,7 +835,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Emergency trauma injector restoring an entire operative stack immediately.",
+      "tacticalHint": "Single-use instant full heal; returns to pool."
     },
     {
       "id": "pos_field_rig_toolkit",
@@ -556,30 +845,55 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_field_rig_toolkit.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_field_rig_toolkit.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_field_rig_tech",
           "label": "Precision Patch (+1 Sabotage & Tech Mission Draw)",
           "trigger": "on_declare_mission",
-          "when": { "kind": "mission_code_in", "codes": ["S", "H"] },
-          "durability": { "kind": "permanent" },
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "S",
+              "H"
+            ]
+          },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
               "stat": "mission_bonus_draws",
               "delta": 1,
-              "missionCodeFilter": ["S", "H"],
+              "missionCodeFilter": [
+                "S",
+                "H"
+              ],
               "appliesTo": "owner",
               "duration": "phase"
             }
           ]
         }
-      ]
+      ],
+      "description": "Compact diagnostic patch kit for industrial and relay sabotage.",
+      "tacticalHint": "Permanent +1 Sabotage / Tech mission bonus draw."
     },
     {
       "id": "pos_chameleon_cloak",
@@ -587,18 +901,38 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_chameleon_cloak.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_chameleon_cloak.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_chameleon_wild_hide",
           "label": "Adaptive Camouflage (+2 Hiding in Wild Environs)",
           "trigger": "on_search_attempt",
-          "when": { "kind": "environ_type_in", "types": ["wild", "fire"] },
-          "durability": { "kind": "permanent" },
+          "when": {
+            "kind": "environ_type_in",
+            "types": [
+              "wild",
+              "fire"
+            ]
+          },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -609,7 +943,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Thermal-adaptive weave blending seamlessly into jungle and cinder terrain.",
+      "tacticalHint": "Permanent +2 Hiding in Wild and Fire environs."
     },
     {
       "id": "pos_holo_signet",
@@ -617,17 +953,31 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_holo_signet.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_holo_signet.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_holo_signet_diplomacy",
           "label": "Charter Credentials (+1 Diplomacy)",
           "trigger": "passive",
-          "durability": { "kind": "permanent" },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -638,7 +988,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Forged charter signet carrying diplomatic authority in rimward assemblies.",
+      "tacticalHint": "Permanent +1 Diplomacy — ideal on Talia Voss."
     },
     {
       "id": "pos_flash_charge",
@@ -646,17 +998,32 @@
       "lifecycleMode": "expended_to_pool",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_flash_charge.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_flash_charge.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
           "id": "mode_flash_charge_screen",
           "label": "Blinding Detonation (-2 Wounds for 1 Combat Round)",
           "trigger": "on_character_combat",
-          "durability": { "kind": "single_use", "returnToDeck": true },
+          "durability": {
+            "kind": "single_use",
+            "returnToDeck": true
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -669,7 +1036,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Blinding concussive charge dampening enemy fire before multipliers.",
+      "tacticalHint": "Single-use -2 wounds BEFORE Firefight 2× doubling!"
     },
     {
       "id": "pos_archive_decryptor",
@@ -678,10 +1047,22 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_archive_decryptor.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_archive_decryptor.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null },
-        "as_printed": { "kind": "object", "countsAsPassenger": false, "countsForHidingPenalty": false, "maxPerOperative": null }
+        "faq": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        },
+        "as_printed": {
+          "kind": "object",
+          "countsAsPassenger": false,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": null
+        }
       },
       "modes": [
         {
@@ -690,7 +1071,9 @@
           "trigger": "on_action_card_drawn",
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -698,12 +1081,16 @@
           "effects": [
             {
               "kind": "ignore_event",
-              "eventTags": ["security_drones"],
+              "eventTags": [
+                "security_drones"
+              ],
               "uses": "first"
             }
           ]
         }
-      ]
+      ],
+      "description": "Countermeasure decoder negating automated security drone traps.",
+      "tacticalHint": "Ignores the first Security Drones action card event."
     },
     {
       "id": "pos_kestrel_hound",
@@ -711,18 +1098,38 @@
       "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
-      "assetRefs": { "icon": "assets/icons/pos_kestrel_hound.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_kestrel_hound.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
-        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+        "faq": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        },
+        "as_printed": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        }
       },
       "modes": [
         {
           "id": "mode_hound_track",
           "label": "Scent Tracker (+1 Search in Wild Environs)",
           "trigger": "on_search_attempt",
-          "when": { "kind": "environ_type_in", "types": ["wild", "fire"] },
-          "durability": { "kind": "permanent" },
+          "when": {
+            "kind": "environ_type_in",
+            "types": [
+              "wild",
+              "fire"
+            ]
+          },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -737,7 +1144,9 @@
           "id": "mode_hound_guard",
           "label": "Pack Instinct (+1 Combat)",
           "trigger": "on_character_combat",
-          "durability": { "kind": "permanent" },
+          "durability": {
+            "kind": "permanent"
+          },
           "effects": [
             {
               "kind": "modify_stat",
@@ -748,7 +1157,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Domesticated frontier tracker hound (Companion: passenger only, NOT hiding penalty).",
+      "tacticalHint": "+1 Search in Wild/Fire environs and +1 Combat."
     },
     {
       "id": "pos_clockwork_courier",
@@ -757,20 +1168,40 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_clockwork_courier.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_clockwork_courier.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
-        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+        "faq": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        },
+        "as_printed": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        }
       },
       "modes": [
         {
           "id": "mode_courier_relay",
           "label": "Dead-Drop Relay (+1 Intel & Diplomacy Draw)",
           "trigger": "on_declare_mission",
-          "when": { "kind": "mission_code_in", "codes": ["I", "D"] },
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "I",
+              "D"
+            ]
+          },
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -780,13 +1211,18 @@
               "kind": "modify_stat",
               "stat": "mission_bonus_draws",
               "delta": 1,
-              "missionCodeFilter": ["I", "D"],
+              "missionCodeFilter": [
+                "I",
+                "D"
+              ],
               "appliesTo": "owner",
               "duration": "phase"
             }
           ]
         }
-      ]
+      ],
+      "description": "Autonomous mechanical dead-drop runner (Companion).",
+      "tacticalHint": "+1 Intel and Diplomacy bonus draw (breakdown on 6)."
     },
     {
       "id": "pos_velari_wayfinder_drone",
@@ -795,10 +1231,22 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_velari_wayfinder_drone.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_velari_wayfinder_drone.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
-        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+        "faq": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        },
+        "as_printed": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        }
       },
       "modes": [
         {
@@ -807,7 +1255,9 @@
           "trigger": "passive",
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -822,7 +1272,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Miniature astrogation companion aiding hyperjump and piloting precision.",
+      "tacticalHint": "Counts as ship passenger, zero hiding penalty."
     },
     {
       "id": "pos_syrani_scribe_automaton",
@@ -831,10 +1283,22 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_syrani_scribe_automaton.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_syrani_scribe_automaton.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
-        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+        "faq": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        },
+        "as_printed": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        }
       },
       "modes": [
         {
@@ -843,7 +1307,9 @@
           "trigger": "passive",
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -858,7 +1324,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Archive verification automaton boosting diplomatic credibility.",
+      "tacticalHint": "Counts as ship passenger, zero hiding penalty."
     },
     {
       "id": "pos_pelagic_scout_probe",
@@ -867,20 +1335,39 @@
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
-      "assetRefs": { "icon": "assets/icons/pos_pelagic_scout_probe.svg" },
+      "assetRefs": {
+        "icon": "assets/icons/pos_pelagic_scout_probe.svg"
+      },
       "classificationByProfile": {
-        "faq": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 },
-        "as_printed": { "kind": "companion", "countsAsPassenger": true, "countsForHidingPenalty": false, "maxPerOperative": 1 }
+        "faq": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        },
+        "as_printed": {
+          "kind": "companion",
+          "countsAsPassenger": true,
+          "countsForHidingPenalty": false,
+          "maxPerOperative": 1
+        }
       },
       "modes": [
         {
           "id": "mode_pelagic_probe_hide",
           "label": "Sonar Masking (+2 Hiding in Liquid Environs)",
           "trigger": "on_search_attempt",
-          "when": { "kind": "environ_type_in", "types": ["liquid"] },
+          "when": {
+            "kind": "environ_type_in",
+            "types": [
+              "liquid"
+            ]
+          },
           "durability": {
             "kind": "breakdown",
-            "failOn": [6],
+            "failOn": [
+              6
+            ],
             "rollCadence": "per_use",
             "effectStillApplies": true,
             "returnToDeck": true
@@ -895,7 +1382,9 @@
             }
           ]
         }
-      ]
+      ],
+      "description": "Hydro-stealth aquatic probe tuned for submerged trenches.",
+      "tacticalHint": "+2 Hiding in Liquid environs (breakdown on 6)."
     }
   ],
   "transports": [
@@ -911,7 +1400,11 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "ownerOperativeId": "op_talia_voss",
-      "assetRefs": { "icon": "assets/icons/trp_glass_wren.svg" }
+      "assetRefs": {
+        "icon": "assets/icons/trp_glass_wren.svg"
+      },
+      "description": "Fast diplomatic courier yacht owned by Talia Voss.",
+      "tacticalHint": "Maneuver 4, 6 passengers — dependable insertion craft."
     },
     {
       "id": "trp_cinder_dart",
@@ -925,7 +1418,11 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "ownerOperativeId": "op_bren_kalloway",
-      "assetRefs": { "icon": "assets/icons/trp_cinder_dart.svg" }
+      "assetRefs": {
+        "icon": "assets/icons/trp_cinder_dart.svg"
+      },
+      "description": "Twin-burn recon interceptor built for crisp evasion runs.",
+      "tacticalHint": "Highest standard Maneuver (5), 4 passengers."
     },
     {
       "id": "trp_salt_needle",
@@ -939,8 +1436,14 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "ownerOperativeId": "op_mira_solen",
-      "tags": ["amphibious"],
-      "assetRefs": { "icon": "assets/icons/trp_salt_needle.svg" }
+      "tags": [
+        "amphibious"
+      ],
+      "assetRefs": {
+        "icon": "assets/icons/trp_salt_needle.svg"
+      },
+      "description": "Rugged hydro-capable smuggling skiff favored across Thalassa IV.",
+      "tacticalHint": "Shields 2 helps survive detection damage hits."
     },
     {
       "id": "trp_velar_kite",
@@ -954,8 +1457,14 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "ownerOperativeId": "op_corin_hale",
-      "tags": ["navigator_yacht"],
-      "assetRefs": { "icon": "assets/icons/trp_velar_kite.svg" }
+      "tags": [
+        "navigator_yacht"
+      ],
+      "assetRefs": {
+        "icon": "assets/icons/trp_velar_kite.svg"
+      },
+      "description": "Long-range navigator yacht with balanced speed and capacity.",
+      "tacticalHint": "Maneuver 4, 5 passengers, Shields 2."
     },
     {
       "id": "trp_amber_lark",
@@ -969,8 +1478,14 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "ownerOperativeId": "op_joren_vel",
-      "tags": ["blockade_runner"],
-      "assetRefs": { "icon": "assets/icons/trp_amber_lark.svg" }
+      "tags": [
+        "blockade_runner"
+      ],
+      "assetRefs": {
+        "icon": "assets/icons/trp_amber_lark.svg"
+      },
+      "description": "Armed blockade-runner carrying full operative strike teams.",
+      "tacticalHint": "High 10-passenger capacity for Tier 2–3 transfers."
     },
     {
       "id": "trp_ghost_skiff",
@@ -985,8 +1500,15 @@
       "nonRepairable": true,
       "genericHegemonyPool": false,
       "ownerOperativeId": "op_orla_venn",
-      "tags": ["prototype", "non_repairable"],
-      "assetRefs": { "icon": "assets/icons/trp_ghost_skiff.svg" }
+      "tags": [
+        "prototype",
+        "non_repairable"
+      ],
+      "assetRefs": {
+        "icon": "assets/icons/trp_ghost_skiff.svg"
+      },
+      "description": "Experimental stealth prototype ignoring pilot navigation caps.",
+      "tacticalHint": "Maneuver 6, non-repairable if damaged!"
     },
     {
       "id": "trp_iron_sparrow",
@@ -1000,8 +1522,14 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "ownerOperativeId": "op_nyla_korr",
-      "tags": ["freighter"],
-      "assetRefs": { "icon": "assets/icons/trp_iron_sparrow.svg" }
+      "tags": [
+        "freighter"
+      ],
+      "assetRefs": {
+        "icon": "assets/icons/trp_iron_sparrow.svg"
+      },
+      "description": "Heavily shielded Korran utility freighter.",
+      "tacticalHint": "Shields 3, 8 passengers — slow but durable."
     },
     {
       "id": "trp_drifter_crow",
@@ -1015,8 +1543,14 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "ownerOperativeId": "op_soren_krell",
-      "tags": ["sloop"],
-      "assetRefs": { "icon": "assets/icons/trp_drifter_crow.svg" }
+      "tags": [
+        "sloop"
+      ],
+      "assetRefs": {
+        "icon": "assets/icons/trp_drifter_crow.svg"
+      },
+      "description": "Defected Directorate picket sloop with balanced military avionics.",
+      "tacticalHint": "Maneuver 4, Shields 2, Offense 2."
     },
     {
       "id": "trp_dir_courier_alpha",
@@ -1030,7 +1564,11 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "exclusivePilotId": "cmd_marcus_halden",
-      "assetRefs": { "icon": "assets/icons/trp_dir_courier_alpha.svg" }
+      "assetRefs": {
+        "icon": "assets/icons/trp_dir_courier_alpha.svg"
+      },
+      "description": "Exclusive officer courier assigned to Sector Marshal Halden.",
+      "tacticalHint": "Cannot be reassigned to standard officers."
     },
     {
       "id": "trp_dir_inquisitor_yacht",
@@ -1044,7 +1582,11 @@
       "nonRepairable": false,
       "genericHegemonyPool": false,
       "exclusivePilotId": "cmd_veronica_kess",
-      "assetRefs": { "icon": "assets/icons/trp_dir_inquisitor_yacht.svg" }
+      "assetRefs": {
+        "icon": "assets/icons/trp_dir_inquisitor_yacht.svg"
+      },
+      "description": "Armored ISD command yacht assigned to Inquisitor Kess.",
+      "tacticalHint": "Shields 3, exclusive pilot lock."
     },
     {
       "id": "trp_dir_pool_cutter",
@@ -1058,7 +1600,11 @@
       "nonRepairable": false,
       "genericHegemonyPool": true,
       "reusableReplacementPool": true,
-      "assetRefs": { "icon": "assets/icons/trp_dir_pool_cutter.svg" }
+      "assetRefs": {
+        "icon": "assets/icons/trp_dir_pool_cutter.svg"
+      },
+      "description": "Reusable Directorate fleet pool cutter for rapid officer transport.",
+      "tacticalHint": "Can be replaced via end-of-turn officer transport replacement."
     },
     {
       "id": "trp_dir_pool_shuttle",
@@ -1072,7 +1618,11 @@
       "nonRepairable": false,
       "genericHegemonyPool": true,
       "reusableReplacementPool": true,
-      "assetRefs": { "icon": "assets/icons/trp_dir_pool_shuttle.svg" }
+      "assetRefs": {
+        "icon": "assets/icons/trp_dir_pool_shuttle.svg"
+      },
+      "description": "Standard Directorate orbital shuttle carrying full squads.",
+      "tacticalHint": "6 passengers, reusable replacement pool."
     }
   ]
 }

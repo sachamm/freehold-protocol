@@ -3,6 +3,14 @@
     {
       "id": "scn_freehold_protocol",
       "name": "Freehold Protocol",
+      "description": "Coming in Tier 3 Expansion — All 4 provinces and 32 star systems with taxation, Strategic Assignments, Planetary Secrets, Galactic Events, Atrocity Protocols, and relocatable Hidden HQ.",
+      "difficultyLabel": "Tier 3 · Galactic Grand Campaign",
+      "estimatedMinutes": "4–8 hours",
+      "briefing": {
+        "summary": "War engulfs the Core Meridian, Rim Corridor, Iron Veil, and Drift Expanse. Coordinate twenty operatives across thirty-two star systems while evading Imperial Strategic Assignments and hunting ancient planetary secrets.",
+        "insurgentObjective": "Reach 26+ reversible territorial VP at any Hegemony Player Turn checkpoint before Game Turn 20 concludes.",
+        "hegemonyObjective": "Hold the Compact below 26 VP through Turn 20, neutralize all Compact operatives, or confirm the Hidden HQ while controlling every world."
+      },
       "setupMode": "early_uprising",
       "ruleset": {
         "schemaVersion": 1,

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Thalassa IV Pelagic Horizon">
+  <title>Thalassa IV Backdrop</title>
+  <defs>
+    <linearGradient id="th-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08121E"/>
+      <stop offset="56%" stop-color="#12304D"/>
+      <stop offset="58%" stop-color="#0A1B2E"/>
+      <stop offset="100%" stop-color="#060D16"/>
+    </linearGradient>
+    <radialGradient id="th-glow" cx="50%" cy="56%" r="44%">
+      <stop offset="0%" stop-color="#3FA7D6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#08121E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="240" fill="url(#th-bg)"/>
+  <rect width="800" height="240" fill="url(#th-glow)"/>
+  <line x1="0" y1="138" x2="800" y2="138" stroke="#74B4FF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Watchtower Crag sea-stack -->
+  <polygon points="622,138 648,66 688,62 716,138" fill="#101C29" stroke="#B78FE0" stroke-width="1.2"/>
+  <circle cx="670" cy="64" r="5" fill="#F2B94B"/>
+  <!-- Rig Pelagos offshore hydro-spires -->
+  <g fill="#16283A" stroke="#74B4FF" stroke-width="1.4">
+    <rect x="242" y="96" width="12" height="106"/>
+    <rect x="294" y="80" width="14" height="122"/>
+    <rect x="228" y="108" width="96" height="16"/>
+    <line x1="301" y1="48" x2="301" y2="80" stroke="#74B4FF" stroke-width="2"/>
+  </g>
+  <circle cx="301" cy="48" r="4" fill="#3FA7D6"/>
+  <!-- Wave & kelp-atoll ripples -->
+  <g fill="none" stroke="#3FA7D6" stroke-opacity="0.36" stroke-width="1.2">
+    <path d="M40,164 Q140,154 240,166 T440,164 T640,166 T800,160"/>
+    <path d="M0,194 Q120,184 260,198 T520,192 T780,198"/>
+    <path d="M80,220 Q200,212 360,222 T680,218"/>
+  </g>
+</svg>

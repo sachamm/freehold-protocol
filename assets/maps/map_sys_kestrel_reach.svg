@@ -1,50 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Kestrel Reach Star System Survey Chart">
   <title>Kestrel Reach Star System Map (sys_kestrel_reach)</title>
   <defs>
+    <radialGradient id="nebula-kestrel" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0.16"/>
+      <stop offset="38%" stop-color="#1E3145" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="star-corona" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7E2"/>
+      <stop offset="28%" stop-color="#F2B94B"/>
+      <stop offset="68%" stop-color="#D9822B" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D9822B" stop-opacity="0"/>
+    </radialGradient>
     <!-- Grayscale-distinguishable environ category patterns -->
     <pattern id="pat-urban" width="8" height="8" patternUnits="userSpaceOnUse">
       <rect width="8" height="8" fill="#18212A"/>
-      <path d="M0,4 H8 M4,0 V8" stroke="#74B4FF" stroke-width="0.75" stroke-opacity="0.35"/>
+      <path d="M0,4 H8 M4,0 V8" stroke="#74B4FF" stroke-width="0.75" stroke-opacity="0.38"/>
     </pattern>
     <pattern id="pat-wild" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <rect width="8" height="8" fill="#18212A"/>
-      <line x1="0" y1="0" x2="0" y2="8" stroke="#4CC38A" stroke-width="1.2" stroke-opacity="0.38"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#4CC38A" stroke-width="1.2" stroke-opacity="0.42"/>
     </pattern>
     <pattern id="pat-special" width="10" height="10" patternUnits="userSpaceOnUse">
       <rect width="10" height="10" fill="#18212A"/>
-      <circle cx="5" cy="5" r="1.4" fill="#B78FE0" fill-opacity="0.45"/>
+      <circle cx="5" cy="5" r="1.4" fill="#B78FE0" fill-opacity="0.48"/>
     </pattern>
   </defs>
 
-  <!-- Star Chart Obsidian backdrop -->
+  <!-- Star Chart Obsidian backdrop with radiant nebula wash -->
   <rect x="0" y="0" width="1200" height="800" fill="#0B0F14"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#nebula-kestrel)"/>
 
   <!-- Survey-Plate astrometric border & crosshair axes -->
-  <rect x="16" y="16" width="1168" height="768" fill="none" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.35"/>
-  <line x1="600" y1="24" x2="600" y2="776" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.14" stroke-dasharray="4 6"/>
-  <line x1="24" y1="400" x2="1176" y2="400" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.14" stroke-dasharray="4 6"/>
+  <rect x="16" y="16" width="1168" height="768" fill="none" stroke="#B8C2CC" stroke-width="1.2" stroke-opacity="0.4"/>
+  <rect x="22" y="22" width="1156" height="756" fill="none" stroke="#3FA7D6" stroke-width="0.75" stroke-opacity="0.22"/>
+  <line x1="600" y1="24" x2="600" y2="776" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.16" stroke-dasharray="4 6"/>
+  <line x1="24" y1="400" x2="1176" y2="400" stroke="#B8C2CC" stroke-width="1" stroke-opacity="0.16" stroke-dasharray="4 6"/>
 
   <!-- Subtle background starfield -->
-  <g fill="#EDF2F5" fill-opacity="0.45">
-    <circle cx="88" cy="96" r="1.3"/>
-    <circle cx="174" cy="212" r="1"/>
-    <circle cx="264" cy="120" r="1.5"/>
-    <circle cx="412" cy="78" r="1.1"/>
-    <circle cx="764" cy="92" r="1.4"/>
-    <circle cx="942" cy="144" r="1.2"/>
-    <circle cx="1086" cy="218" r="1.5"/>
-    <circle cx="1044" cy="364" r="1"/>
-    <circle cx="1112" cy="592" r="1.3"/>
-    <circle cx="984" cy="712" r="1.2"/>
-    <circle cx="718" cy="728" r="1.1"/>
-    <circle cx="484" cy="744" r="1.4"/>
-    <circle cx="136" cy="684" r="1.2"/>
-    <circle cx="92" cy="442" r="1.5"/>
-    <circle cx="196" cy="348" r="1"/>
+  <g fill="#EDF2F5" fill-opacity="0.5">
+    <circle cx="88" cy="96" r="1.4"/><circle cx="174" cy="212" r="1"/><circle cx="264" cy="120" r="1.6"/>
+    <circle cx="412" cy="78" r="1.1"/><circle cx="764" cy="92" r="1.5"/><circle cx="942" cy="144" r="1.2"/>
+    <circle cx="1086" cy="218" r="1.6"/><circle cx="1044" cy="364" r="1"/><circle cx="1112" cy="592" r="1.4"/>
+    <circle cx="984" cy="712" r="1.2"/><circle cx="718" cy="728" r="1.1"/><circle cx="484" cy="744" r="1.5"/>
+    <circle cx="136" cy="684" r="1.2"/><circle cx="92" cy="442" r="1.6"/><circle cx="196" cy="348" r="1"/>
   </g>
 
+  <!-- Astrometric degree bearing ring -->
+  <circle cx="600" cy="400" r="365" fill="none" stroke="#B8C2CC" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="2 18"/>
+
   <!-- Concentric orbital rings centered at (600, 400) -->
-  <g fill="none" stroke="#3FA7D6" stroke-opacity="0.42">
+  <g fill="none" stroke="#3FA7D6" stroke-opacity="0.48">
     <circle cx="600" cy="400" r="150" stroke-width="1.5" stroke-dasharray="6 4"/>
     <circle cx="600" cy="400" r="245" stroke-width="1.5" stroke-dasharray="6 4"/>
     <circle cx="600" cy="400" r="340" stroke-width="1.5" stroke-dasharray="6 4"/>
@@ -53,18 +59,17 @@
   <!-- Central Star (Kestrel) at (600, 400), r=34 -->
   <g id="star_kestrel">
     <title>Kestrel — Central Star</title>
-    <circle cx="600" cy="400" r="46" fill="#F2B94B" fill-opacity="0.12" stroke="#F0A43A" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="600" cy="400" r="96" fill="url(#star-corona)"/>
+    <circle cx="600" cy="400" r="46" fill="#F2B94B" fill-opacity="0.14" stroke="#F0A43A" stroke-width="1" stroke-dasharray="3 3"/>
     <circle cx="600" cy="400" r="34" fill="#D9822B" stroke="#F2B94B" stroke-width="2.5"/>
     <circle cx="600" cy="400" r="20" fill="#F2B94B"/>
-    <circle cx="600" cy="400" r="9" fill="#EDF2F5"/>
+    <circle cx="600" cy="400" r="9" fill="#FFF7E2"/>
   </g>
 
   <!-- Planet 1: pln_kestrel_prime at -90 deg on r=150 => (600, 250), planetRadius=48 -->
   <g id="pln_kestrel_prime" data-planet-id="pln_kestrel_prime">
     <title>Kestrel Prime (pln_kestrel_prime)</title>
-    <!-- Orbit box clearance ring (+48px => r=96) -->
-    <circle cx="600" cy="250" r="64" fill="none" stroke="#74B4FF" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.55"/>
-    <!-- 3 equal 120-degree clickable environ wedges -->
+    <circle cx="600" cy="250" r="64" fill="none" stroke="#74B4FF" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.58"/>
     <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_spire" role="button" tabindex="0" aria-label="Kestrel Spire (Arcology, Urban)">
       <title>Kestrel Spire — Arcology Sprawl (env_kestrel_spire)</title>
       <path d="M600,250 L600,202 A48,48 0 0,1 641.57,274 Z" fill="url(#pat-urban)" stroke="#EDF2F5" stroke-width="1.75"/>
@@ -88,7 +93,7 @@
   <!-- Planet 2: pln_verdigris at 30 deg on r=245 => (812.18, 522.5), planetRadius=48 -->
   <g id="pln_verdigris" data-planet-id="pln_verdigris">
     <title>Verdigris (pln_verdigris)</title>
-    <circle cx="812.18" cy="522.5" r="64" fill="none" stroke="#4CC38A" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.55"/>
+    <circle cx="812.18" cy="522.5" r="64" fill="none" stroke="#4CC38A" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.58"/>
     <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_dock" role="button" tabindex="0" aria-label="Timberline Pad (Foundry, Urban)">
       <title>Timberline Pad — Industrial Foundry (env_verdigris_dock)</title>
       <path d="M812.18,522.5 L812.18,474.5 A48,48 0 0,1 853.75,546.5 Z" fill="url(#pat-urban)" stroke="#EDF2F5" stroke-width="1.75"/>
@@ -112,7 +117,7 @@
   <!-- Planet 3: pln_thalassa_iv at 150 deg on r=340 => (305.55, 570), planetRadius=48 -->
   <g id="pln_thalassa_iv" data-planet-id="pln_thalassa_iv">
     <title>Thalassa IV (pln_thalassa_iv)</title>
-    <circle cx="305.55" cy="570" r="64" fill="none" stroke="#3FA7D6" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.55"/>
+    <circle cx="305.55" cy="570" r="64" fill="none" stroke="#3FA7D6" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.58"/>
     <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_rig" role="button" tabindex="0" aria-label="Rig Pelagos (Submerged, Special)">
       <title>Rig Pelagos — Abyssal Trench (env_thalassa_rig)</title>
       <path d="M305.55,570 L305.55,522 A48,48 0 0,1 347.12,594 Z" fill="url(#pat-special)" stroke="#EDF2F5" stroke-width="1.75"/>
@@ -135,8 +140,9 @@
 
   <!-- Survey-Plate Title Cartouche -->
   <g>
-    <rect x="36" y="34" width="336" height="58" fill="#18212A" stroke="#B8C2CC" stroke-width="1.5"/>
-    <text x="52" y="59" fill="#EDF2F5" font-family="sans-serif" font-size="15" font-weight="bold">SECTOR: KESTREL REACH</text>
-    <text x="52" y="79" fill="#B8C2CC" font-family="monospace" font-size="11">SYS_KESTREL_REACH // 3 PLANETS // 9 ENVIRONS</text>
+    <rect x="36" y="34" width="356" height="60" fill="#18212A" stroke="#F0A43A" stroke-width="1.5"/>
+    <rect x="44" y="42" width="4" height="44" fill="#F2B94B"/>
+    <text x="60" y="60" fill="#EDF2F5" font-family="sans-serif" font-size="15" font-weight="bold">SECTOR: KESTREL REACH</text>
+    <text x="60" y="80" fill="#B8C2CC" font-family="monospace" font-size="11">SYS_KESTREL_REACH // 3 PLANETS // 9 ENVIRONS</text>
   </g>
 </svg>

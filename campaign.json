@@ -19,5 +19,14 @@
     "possessions": "data/possessions",
     "scenarios": "data/scenarios",
     "assets": "assets"
+  },
+  "assetRefs": {
+    "titleKeyArt": "assets/ui/title_key_art.svg",
+    "steamCapsules": {
+      "main": "assets/ui/steam_capsule_main.svg",
+      "header": "assets/ui/steam_capsule_header.svg",
+      "vertical": "assets/ui/steam_capsule_vertical.svg",
+      "hero": "assets/ui/steam_library_hero.svg"
+    }
   }
 }

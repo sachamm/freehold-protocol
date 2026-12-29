@@ -21,11 +21,21 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points", "off_map_reinforcement"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_militia.svg"
-      }
+      },
+      "description": "Static local Directorate garrison policing civic towers and customs yards.",
+      "tacticalHint": "Non-mobile (1 SP). Always revealed and cheapest target for Insurgent Sabotage (1 S)."
     },
     {
       "id": "unit_heg_patrol_corvette",
@@ -48,11 +58,21 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points", "off_map_reinforcement"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_patrol_corvette.svg"
-      }
+      },
+      "description": "Fast orbital interceptor doubling as a light landing security detachment.",
+      "tacticalHint": "Mobile and concealed from enemy intel until revealed. Key reinforcement unit."
     },
     {
       "id": "unit_heg_line_regiment",
@@ -75,11 +95,21 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points", "off_map_reinforcement"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_line_regiment.svg"
-      }
+      },
+      "description": "Armored Directorate regular infantry forming the backbone of sector counter-insurgency.",
+      "tacticalHint": "Strong 3 SP mobile unit. Remember whole-unit loss rule: 2 SP loss leaves a 3-SP unit intact!"
     },
     {
       "id": "unit_heg_isd_hunters",
@@ -103,11 +133,21 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": true,
-      "recruitmentSources": ["resource_track", "force_points", "off_map_reinforcement"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_isd_hunters.svg"
-      }
+      },
+      "description": "Internal Security counter-insurgency detachment trained to ambush operative searchers.",
+      "tacticalHint": "Triggers specialist ambush during enemy character searches."
     },
     {
       "id": "unit_heg_iron_vanguard",
@@ -131,11 +171,20 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points", "off_map_reinforcement"],
-      "availableTiers": ["province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_iron_vanguard.svg"
-      }
+      },
+      "description": "Elite Directorate shock troops deployed in major provincial and galactic campaigns.",
+      "tacticalHint": "4 SP heavy assault unit (Tier 2–3)."
     },
     {
       "id": "unit_heg_carrier_wing",
@@ -158,11 +207,19 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points", "off_map_reinforcement"],
-      "availableTiers": ["province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_carrier_wing.svg"
-      }
+      },
+      "description": "Heavy Directorate fleet asset deployed in Tier 2–3 provincial and galactic campaigns."
     },
     {
       "id": "unit_heg_dreadnought_group",
@@ -186,11 +243,19 @@
       "canRakeFire": true,
       "canOrbitalAssault": true,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points", "off_map_reinforcement"],
-      "availableTiers": ["province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_dreadnought_group.svg"
-      }
+      },
+      "description": "Heavy Directorate fleet asset deployed in Tier 2–3 provincial and galactic campaigns."
     },
     {
       "id": "unit_heg_siege_barrage",
@@ -213,12 +278,20 @@
       "canRakeFire": true,
       "canOrbitalAssault": true,
       "ambushOnCharacterSearch": false,
-      "atrocityCapabilities": ["devastate_environ"],
-      "recruitmentSources": ["resource_track", "off_map_reinforcement"],
-      "availableTiers": ["galactic"],
+      "atrocityCapabilities": [
+        "devastate_environ"
+      ],
+      "recruitmentSources": [
+        "resource_track",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_siege_barrage.svg"
-      }
+      },
+      "description": "Heavy Directorate fleet asset deployed in Tier 2–3 provincial and galactic campaigns."
     },
     {
       "id": "unit_heg_worldbreaker_array",
@@ -241,12 +314,21 @@
       "canRakeFire": true,
       "canOrbitalAssault": true,
       "ambushOnCharacterSearch": false,
-      "atrocityCapabilities": ["devastate_environ", "destroy_planet"],
-      "recruitmentSources": ["resource_track", "off_map_reinforcement"],
-      "availableTiers": ["galactic"],
+      "atrocityCapabilities": [
+        "devastate_environ",
+        "destroy_planet"
+      ],
+      "recruitmentSources": [
+        "resource_track",
+        "off_map_reinforcement"
+      ],
+      "availableTiers": [
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_worldbreaker_array.svg"
-      }
+      },
+      "description": "Heavy Directorate fleet asset deployed in Tier 2–3 provincial and galactic campaigns."
     },
     {
       "id": "unit_ins_uprising_militia",
@@ -269,11 +351,19 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["uprising"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "uprising"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_uprising_militia.svg"
-      }
+      },
+      "description": "Local urban partisans rising from civic arcologies and foundries when a planet rebels.",
+      "tacticalHint": "Non-mobile uprising defender tuned for urban environs."
     },
     {
       "id": "unit_ins_canopy_militia",
@@ -296,11 +386,19 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["uprising"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "uprising"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_canopy_militia.svg"
-      }
+      },
+      "description": "Forest and wetland fighters familiar with Verdigris canopy hollows.",
+      "tacticalHint": "Non-mobile uprising defender with Wild environ affinity."
     },
     {
       "id": "unit_ins_pelagic_militia",
@@ -323,11 +421,19 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["uprising"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "uprising"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_pelagic_militia.svg"
-      }
+      },
+      "description": "Pressure-suit dockers and deep-sea divers defending submerged rigs.",
+      "tacticalHint": "Non-mobile uprising defender with Liquid environ affinity."
     },
     {
       "id": "unit_ins_vault_militia",
@@ -350,11 +456,19 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["uprising"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "uprising"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_vault_militia.svg"
-      }
+      },
+      "description": "Fortified subterranean defenders guarding vaulted mountain citadels.",
+      "tacticalHint": "Non-mobile uprising defender with Subterranean affinity."
     },
     {
       "id": "unit_ins_badlands_militia",
@@ -377,11 +491,19 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["uprising"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "uprising"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_badlands_militia.svg"
-      }
+      },
+      "description": "Rugged canyon skirmishers operating across cinder badlands.",
+      "tacticalHint": "Non-mobile uprising defender with Fire/Badlands affinity."
     },
     {
       "id": "unit_ins_crag_militia",
@@ -404,11 +526,19 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["uprising"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "uprising"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_crag_militia.svg"
-      }
+      },
+      "description": "High-altitude garrison militia holding exposed wind-swept crags.",
+      "tacticalHint": "Non-mobile uprising defender with Air affinity."
     },
     {
       "id": "unit_ins_civic_cell",
@@ -431,11 +561,20 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_civic_cell.svg"
-      }
+      },
+      "description": "Mobile urban guerrilla squad equipped for hit-and-run street engagements.",
+      "tacticalHint": "Concealed mobile Insurgent detachment ideal for contesting Kestrel Prime."
     },
     {
       "id": "unit_ins_frontier_rangers",
@@ -458,11 +597,20 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_frontier_rangers.svg"
-      }
+      },
+      "description": "Mobile wilderness scouts slipping effortlessly between frontier landing pads.",
+      "tacticalHint": "Concealed mobile Insurgent detachment; shields Mission-Ready operatives if re-stacked."
     },
     {
       "id": "unit_ins_raider_corvette",
@@ -486,11 +634,20 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_raider_corvette.svg"
-      }
+      },
+      "description": "High-evasion Compact skirmish craft harassing Directorate orbital pickets.",
+      "tacticalHint": "Space-capable raider (Air/Orbital affinity)."
     },
     {
       "id": "unit_ins_blockade_runner",
@@ -514,11 +671,20 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_blockade_runner.svg"
-      }
+      },
+      "description": "Light stealth carrier built to slip personnel past orbital cordons.",
+      "tacticalHint": "Space-capable transport runner."
     },
     {
       "id": "unit_ins_compact_commandos",
@@ -541,11 +707,19 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["hq_only"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "hq_only"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_compact_commandos.svg"
-      }
+      },
+      "description": "Elite covert battalion recruited exclusively through the hidden Command Cell.",
+      "tacticalHint": "Tier 2–3 HQ-only elite strike force."
     },
     {
       "id": "unit_ins_badlands_raiders",
@@ -568,11 +742,20 @@
       "canRakeFire": false,
       "canOrbitalAssault": false,
       "ambushOnCharacterSearch": false,
-      "recruitmentSources": ["resource_track", "force_points"],
-      "availableTiers": ["star_system", "province", "galactic"],
+      "recruitmentSources": [
+        "resource_track",
+        "force_points"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_badlands_raiders.svg"
-      }
+      },
+      "description": "Fast desert-equipped strike column built for arid basin raids.",
+      "tacticalHint": "Mobile Wild/Fire detachment."
     }
   ]
 }

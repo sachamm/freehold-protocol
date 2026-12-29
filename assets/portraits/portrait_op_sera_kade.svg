@@ -1,22 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Sera Kade">
   <title>Sera Kade — Freehold Compact Field Medic</title>
+  <defs>
+    <linearGradient id="bg-sk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#172A2B"/><stop offset="100%" stop-color="#0C141A"/></linearGradient>
+    <radialGradient id="rim-sk" cx="72%" cy="28%" r="58%"><stop offset="0%" stop-color="#4CC38A" stop-opacity="0.34"/><stop offset="100%" stop-color="#0C141A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skin-sk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F2DDD0"/><stop offset="70%" stop-color="#D4B29D"/><stop offset="100%" stop-color="#9E7C68"/></linearGradient>
+  </defs>
   <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
-  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
-  <!-- Medical coat & clean collar -->
-  <path d="M22,116 L32,86 L52,78 L64,86 L76,78 L96,86 L106,116 Z" fill="#2E3A46" stroke="#EDF2F5" stroke-width="2"/>
-  <polygon points="52,78 64,98 76,78" fill="#0B0F14" stroke="#4CC38A" stroke-width="1.75"/>
-  <!-- Field triage emerald cross badge -->
-  <path d="M84,94 H88 V98 H92 V102 H88 V106 H84 V102 H80 V98 H84 Z" fill="#4CC38A"/>
-  <!-- Neck & head -->
-  <rect x="57" y="66" width="14" height="14" fill="#E8E4DA" stroke="#0B0F14" stroke-width="1.5"/>
-  <polygon points="64,26 80,36 79,58 64,70 49,58 48,36" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
-  <!-- Neat tied hair crown -->
-  <circle cx="64" cy="21" r="8" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
-  <polygon points="46,44 48,27 64,21 80,27 82,44 75,34 53,34" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
-  <!-- Diagnostic earpiece -->
-  <circle cx="81" cy="50" r="3" fill="#4CC38A" stroke="#0B0F14" stroke-width="1.25"/>
-  <!-- Calm eyes & expression -->
-  <line x1="54" y1="46" x2="60" y2="46" stroke="#0B0F14" stroke-width="2.25" stroke-linecap="round"/>
-  <line x1="68" y1="46" x2="74" y2="46" stroke="#0B0F14" stroke-width="2.25" stroke-linecap="round"/>
-  <line x1="59" y1="59" x2="69" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#bg-sk)" stroke="#F2B94B" stroke-width="1.2" stroke-dasharray="7 4"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#rim-sk)"/>
+  <path d="M22,116 L30,84 L50,76 L64,84 L78,76 L98,84 L106,116 Z" fill="#DDE4E8" stroke="#0B0F14" stroke-width="1.6"/>
+  <path d="M46,78 L64,98 L82,78" fill="none" stroke="#4CC38A" stroke-width="3.2"/>
+  <rect x="56" y="64" width="16" height="15" fill="#B5927C" stroke="#0B0F14" stroke-width="1.2"/>
+  <path d="M47,42 Q47,25 64,24 Q81,25 81,42 Q80,62 64,70 Q48,62 47,42 Z" fill="url(#skin-sk)" stroke="#0B0F14" stroke-width="1.7"/>
+  <path d="M44,48 Q42,19 64,18 Q86,19 84,48 Q79,31 64,29 Q49,31 44,48 Z" fill="#462820" stroke="#B8C2CC" stroke-width="1.1"/>
+  <circle cx="88" cy="34" r="7" fill="#462820" stroke="#4CC38A" stroke-width="1.2"/>
+  <line x1="52" y1="45" x2="60" y2="44" stroke="#10161B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="68" y1="44" x2="76" y2="45" stroke="#10161B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="56" cy="49" r="1.8" fill="#10161B"/><circle cx="72" cy="49" r="1.8" fill="#10161B"/>
+  <path d="M58,59 Q64,63 70,59" fill="none" stroke="#5A392C" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Medic cross badge -->
+  <rect x="38" y="92" width="12" height="12" rx="2" fill="#0B0F14" stroke="#4CC38A" stroke-width="1.2"/>
+  <path d="M44,94 V102 M40,98 H48" stroke="#4CC38A" stroke-width="2"/>
 </svg>

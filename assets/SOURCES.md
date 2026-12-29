@@ -176,3 +176,13 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/icons/pop_foundry_unions.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original local populace encounter glyph for Foundry Unions (`pop_foundry_unions`) |
 | `assets/icons/pop_nomad_clans.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original local populace encounter glyph for Cinder Nomads (`pop_nomad_clans`) |
 | `assets/icons/pop_archive_wardens.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original local populace encounter glyph for Archive Wardens (`pop_archive_wardens`) |
+| `assets/ui/title_key_art.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original widescreen key art diorama for Freehold Protocol title screen |
+| `assets/ui/briefing_first_spark.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original scenario briefing panorama for First Spark (`scn_first_spark`) |
+| `assets/ui/briefing_kestrel_flashpoint.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original scenario briefing panorama for Kestrel Flashpoint (`scn_kestrel_flashpoint`) |
+| `assets/maps/backdrop_pln_kestrel_prime.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original arcology skyline backdrop for Kestrel Prime (`pln_kestrel_prime`) |
+| `assets/maps/backdrop_pln_verdigris.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original canopy and cinder badlands backdrop for Verdigris (`pln_verdigris`) |
+| `assets/maps/backdrop_pln_thalassa_iv.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original pelagic rig horizon backdrop for Thalassa IV (`pln_thalassa_iv`) |
+| `assets/ui/steam_capsule_main.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Main Capsule vector master (1232×706) |
+| `assets/ui/steam_capsule_header.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Header Capsule vector master (920×430) |
+| `assets/ui/steam_capsule_vertical.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Library Vertical Capsule vector master (600×900) |
+| `assets/ui/steam_library_hero.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Library Hero Banner vector master (1920×620) |
