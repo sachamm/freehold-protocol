@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Talia Voss">
   <title>Talia Voss — Freehold Compact Diplomat</title>
+  <desc>Octagonal dossier portrait of Talia Voss, Freehold Compact charter envoy in amber-trimmed diplomatic attire.</desc>
   <defs>
     <linearGradient id="bg-tv" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E2A38"/><stop offset="100%" stop-color="#0E141C"/></linearGradient>
     <radialGradient id="rim-tv" cx="72%" cy="28%" r="58%"><stop offset="0%" stop-color="#F2B94B" stop-opacity="0.34"/><stop offset="100%" stop-color="#0E141C" stop-opacity="0"/></radialGradient>

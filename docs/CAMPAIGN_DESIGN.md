@@ -7,8 +7,8 @@
 You start outgunned and covert:
 - Slip past orbital **Planetary Defense Bases (PDBs)** aboard small courier transports.
 - Dispatch small teams of **named operatives** on high-stakes missions—diplomacy, intelligence gathering, sabotage, recruitment, and prison breaks.
-- Shift **planetary loyalties** from loyal or neutral toward Unrest and spark open rebellions across three distinct worlds and nine environs.
-- Survive opposing searches, local populace encounters, fauna/sentry hazards, and Directorate reinforcements until the Compact reaches its VP threshold or secures an instant-control victory.
+- Shift **planetary loyalties** from loyal, neutral, or dissenting toward Unrest and spark open rebellions across three distinct worlds and nine environs.
+- Survive opposing searches, local populace encounters, fauna/sentry hazards, and Directorate reinforcements until the Compact secures an instant-control victory or meets its VP threshold at the turn limit.
 
 *(Note: Because Starcell Engine treats both roles symmetrically, `playableRoles` declares both `insurgent` and `hegemony` for dual-side AI self-play, Arena balance testing, and PvP. Multi-tier Province / Galactic expansion prototypes are archived separately on local branch `archive/full-3-tier-campaign`.)*
 
@@ -24,5 +24,5 @@ All three playable scenarios share **1 active star system (`sys_kestrel_reach`)*
 
 Per Approach #3 ([CLEAN_ROOM_AND_LEGAL.md](CLEAN_ROOM_AND_LEGAL.md)), this repository holds strictly declarative JSON (`campaign.json`, `data/**`, `tests/balance/*.json`), original prose (`docs/**`), and sanitized media (`assets/**` + `assets/SOURCES.md`) with zero executable JS/TS code. CI pins `starcell-engine` via `starcell-engine.lock.json` and runs:
 - Repository boundary check (zero `.js/.ts/.mjs/.cjs/.mts/.cts` files)
-- `validate-campaign.js`, `check-clean-room.js --mode campaign`, `sanitize-svg.js`, `check-provenance.js` (1:1 bijection; `--check-orphans` deferred for the 28 convention-loaded UI/terrain/status/encounter/fallback SVGs), and `check-deck-balance.js`
+- `validate-campaign.js`, `check-clean-room.js --mode campaign`, `sanitize-svg.js`, `check-provenance.js` (1:1 bijection; `--check-orphans` deferred for the 28 convention-named or reserved Star System UI chrome, terrain, status, generic fallback, and encounter SVGs), and `check-deck-balance.js`
 - `smoke-tiers.js --seeds 5` across all 3 Star System scenarios

@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Bren Kalloway">
   <title>Bren Kalloway — Freehold Compact Signals Operative</title>
+  <desc>Octagonal dossier portrait of Bren Kalloway wearing a dark signals jacket and cyan tactical optic.</desc>
   <defs>
     <linearGradient id="bg-bk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#192836"/><stop offset="100%" stop-color="#0C131B"/></linearGradient>
     <radialGradient id="rim-bk" cx="28%" cy="32%" r="60%"><stop offset="0%" stop-color="#3FA7D6" stop-opacity="0.34"/><stop offset="100%" stop-color="#0C131B" stop-opacity="0"/></radialGradient>
@@ -12,7 +13,7 @@
   <g clip-path="url(#clip-oct-bk)">
     <path d="M18.59,124 L28,84 L52,74 L64,82 L76,74 L100,84 L109.41,124 Z" fill="#23303E" stroke="#B8C2CC" stroke-width="1.6"/>
     <polygon points="44,76 64,96 84,76 76,70 64,80 52,70" fill="#18212A" stroke="#F0A43A" stroke-width="1.4"/>
-    <rect x="56" y="64" width="16" height="15" fill="#8C6548" stroke="#0B0F14" stroke-width="1.2"/>
+    <rect x="56" y="64" width="16" height="17" fill="#8C6548" stroke="#0B0F14" stroke-width="1.2"/>
     <path d="M47,42 Q48,25 64,24 Q80,25 81,42 Q80,62 64,70 Q48,62 47,42 Z" fill="url(#skin-bk)" stroke="#0B0F14" stroke-width="1.7"/>
     <path d="M46,38 Q48,18 66,18 Q84,19 82,40 Q76,29 63,28 Q52,29 46,38 Z" fill="#15191F" stroke="#7A8B9C" stroke-width="1.1"/>
     <rect x="65" y="42" width="16" height="9" rx="2" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.6"/>

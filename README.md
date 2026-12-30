@@ -2,7 +2,7 @@
 
 The first original Star System campaign pack for **[Starcell Engine](https://github.com/sachamm/starcell-engine)**, focused on the **Insurgent / Freehold Compact** side of an asymmetric three-world uprising in **Kestrel Reach**.
 
-> **Status:** **Star System Edition** — 3 playable Tier 1 scenarios (*First Spark*, *Kestrel Flashpoint*, and the Hard Classic-Format Challenge *First Spark (Classic)*), 10-chapter Guided Tutorial, full tooltips & Field Manual Codex, AI difficulty/personality profiles, procedural soundscape, multi-slot saves, role-filtered post-match replay, sanitized SVGs, Steam Store capsule masters, and Electron desktop packaging via `starcell-engine`. Formal 1,300-pair Arena certification targets live in `tests/balance/*.json`; CI executes 5-seed headless smoke checks across all 3 scenarios. Multi-tier (Province / Galactic) expansion prototypes are archived separately on local branch `archive/full-3-tier-campaign`.
+> **Status:** **Star System Edition** — 3 playable Star System scenarios (*First Spark*, *Kestrel Flashpoint*, and the Hard Classic-Format Challenge *First Spark (Classic)*), 10-chapter Guided Tutorial, full tooltips & Field Manual Codex, AI difficulty/personality profiles, procedural soundscape, multi-slot saves, role-filtered post-match replay, sanitized SVGs, Steam Store capsule masters, and Electron desktop packaging via `starcell-engine`. Formal 1,300-pair Arena certification targets live in `tests/balance/*.json`; CI executes 5-seed headless smoke checks across all 3 scenarios. Multi-tier (Province / Galactic) expansion prototypes are archived separately on local branch `archive/full-3-tier-campaign`.
 
 ## Overview
 

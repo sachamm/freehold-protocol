@@ -421,7 +421,7 @@
         }
       ],
       "description": "Heavy anti-armor beam effective against predators and armored enforcers.",
-      "tacticalHint": "+3 Combat with a 1-in-6 breakdown check after combat."
+      "tacticalHint": "+3 Combat with a 1-in-6 breakdown check after combat (returns to the pool on breakdown)."
     },
     {
       "id": "pos_disruptor_rifle",
@@ -506,7 +506,7 @@
         }
       ],
       "description": "Overcharged carbine throwing heavy suppressive arcs.",
-      "tacticalHint": "+2 Firefight Combat and +1 Extract Detainees (F) bonus draw (breaks on 6)."
+      "tacticalHint": "+2 Firefight Combat and +1 Extract Detainees (F) bonus draw (breaks on 6 and returns to the pool)."
     },
     {
       "id": "pos_orbital_relay_slate",
@@ -557,7 +557,7 @@
         }
       ],
       "description": "Handheld uplink that borrows a passing survey satellite for one sweep of the ground below.",
-      "tacticalHint": "When searched, reveals enemy military units on the planet for the turn (breaks on 6)."
+      "tacticalHint": "When searched, reveals enemy military units on the planet for the turn (breaks on 6 and returns to the pool)."
     },
     {
       "id": "pos_hushfield_emitter",
@@ -851,8 +851,7 @@
           "when": {
             "kind": "mission_code_in",
             "codes": [
-              "S",
-              "H"
+              "S"
             ]
           },
           "durability": {
@@ -864,8 +863,7 @@
               "stat": "mission_bonus_draws",
               "delta": 1,
               "missionCodeFilter": [
-                "S",
-                "H"
+                "S"
               ],
               "appliesTo": "owner",
               "duration": "phase"
@@ -947,13 +945,12 @@
       "modes": [
         {
           "id": "mode_holo_signet_diplomacy",
-          "label": "Charter Credentials (+1 Diplomacy on D/E Missions)",
+          "label": "Charter Credentials (+1 Diplomacy on D Missions)",
           "trigger": "on_declare_mission",
           "when": {
             "kind": "mission_code_in",
             "codes": [
-              "D",
-              "E"
+              "D"
             ]
           },
           "durability": {
@@ -965,8 +962,7 @@
               "stat": "diplomacy",
               "delta": 1,
               "missionCodeFilter": [
-                "D",
-                "E"
+                "D"
               ],
               "appliesTo": "owner",
               "duration": "phase"
@@ -1074,7 +1070,7 @@
         }
       ],
       "description": "Countermeasure decoder that scrambles automated sentries and deters predatory ambushes.",
-      "tacticalHint": "Ignores the first creature or sentry drone event against the team (breaks on 6)."
+      "tacticalHint": "Ignores the first creature or sentry drone event against the team (breaks on 6 and returns to the pool)."
     },
     {
       "id": "pos_kestrel_hound",
@@ -1182,7 +1178,7 @@
         }
       ],
       "description": "Wind-up dead-drop runner that carries a message past any signal tap.",
-      "tacticalHint": "+1 bonus draw on Field Reconnaissance (I) and Charter Diplomacy (D) (breaks on 6). Uses a transport passenger seat; adds no hiding penalty."
+      "tacticalHint": "+1 bonus draw on Field Reconnaissance (I) and Charter Diplomacy (D) (breaks on 6 and returns to the pool). Uses a transport passenger seat; adds no hiding penalty."
     },
     {
       "id": "pos_velari_wayfinder_drone",
@@ -1208,23 +1204,6 @@
         }
       },
       "modes": [
-        {
-          "id": "mode_wayfinder_nav",
-          "label": "Chart Assist (+1 Navigation)",
-          "trigger": "passive",
-          "durability": {
-            "kind": "permanent"
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "navigation",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "passive"
-            }
-          ]
-        },
         {
           "id": "mode_wayfinder_recon",
           "label": "Telemetry Sweep (+1 Field Reconnaissance Draw)",
@@ -1252,7 +1231,7 @@
           ]
         }
       ],
-      "description": "Miniature astrogation and telemetry companion aiding reconnaissance sweeps and inter-system navigation.",
+      "description": "Miniature telemetry companion aiding planetary reconnaissance sweeps.",
       "tacticalHint": "Permanent +1 bonus draw on Field Reconnaissance (I). Uses a transport passenger seat; does not increase hiding group size."
     },
     {
@@ -1282,13 +1261,12 @@
       "modes": [
         {
           "id": "mode_scribe_protocol",
-          "label": "Archive Verification (+1 Diplomacy on D/E Missions)",
+          "label": "Archive Verification (+1 Diplomacy on D Missions)",
           "trigger": "on_declare_mission",
           "when": {
             "kind": "mission_code_in",
             "codes": [
-              "D",
-              "E"
+              "D"
             ]
           },
           "durability": {
@@ -1306,8 +1284,7 @@
               "stat": "diplomacy",
               "delta": 1,
               "missionCodeFilter": [
-                "D",
-                "E"
+                "D"
               ],
               "appliesTo": "owner",
               "duration": "phase"
@@ -1316,7 +1293,7 @@
         }
       ],
       "description": "Archive verification automaton boosting diplomatic credibility.",
-      "tacticalHint": "+1 Diplomacy on Charter Diplomacy (D) missions (breaks on 6). Uses a passenger seat; no hiding penalty."
+      "tacticalHint": "+1 Diplomacy on Charter Diplomacy (D) missions (breaks on 6 and returns to the pool). Uses a passenger seat; no hiding penalty."
     },
     {
       "id": "pos_pelagic_scout_probe",

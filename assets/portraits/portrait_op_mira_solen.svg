@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Mira Solen">
   <title>Mira Solen — Freehold Compact Vanguard Leader</title>
+  <desc>Octagonal dossier portrait of Mira Solen, Freehold Compact vanguard leader wearing dark tactical armor.</desc>
   <defs>
     <linearGradient id="bg-ms" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#281F1D"/><stop offset="100%" stop-color="#0D1218"/></linearGradient>
     <radialGradient id="rim-ms" cx="76%" cy="24%" r="58%"><stop offset="0%" stop-color="#F16A6F" stop-opacity="0.3"/><stop offset="100%" stop-color="#0D1218" stop-opacity="0"/></radialGradient>

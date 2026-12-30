@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Kestrel Reach Star System Survey Chart">
   <title>Kestrel Reach Star System Map</title>
-  <desc>Three-world Tier 1 star system chart centered on Kestrel Reach showing Kestrel Prime, Verdigris, and Thalassa IV, each divided into three environ wedges colored and hatched by action category (Urban, Wild, Special).</desc>
+  <desc>Three-world Star System chart centered on Kestrel Reach showing Kestrel Prime, Verdigris, and Thalassa IV, each divided into three environ wedges colored and hatched by action category (Urban, Wild, Special).</desc>
   <defs>
     <radialGradient id="nebula-kestrel" cx="50%" cy="50%" r="58%">
       <stop offset="0%" stop-color="#F2B94B" stop-opacity="0.16"/>
@@ -71,15 +71,15 @@
   <g id="pln_kestrel_prime" data-planet-id="pln_kestrel_prime">
     <title>Kestrel Prime</title>
     <circle cx="600" cy="250" r="64" fill="none" stroke="#74B4FF" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.58"/>
-    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_spire" aria-label="Kestrel Spire (Arcology, Urban)">
+    <g role="group" data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_spire" aria-label="Kestrel Spire (Arcology, Urban)">
       <title>Kestrel Spire — Arcology Sprawl</title>
       <path d="M600,250 L600,202 A48,48 0 0,1 641.57,274 Z" fill="url(#pat-urban)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_yard" aria-label="Dockyard Nine (Foundry, Urban)">
+    <g role="group" data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_yard" aria-label="Dockyard Nine (Foundry, Urban)">
       <title>Dockyard Nine — Industrial Foundry</title>
       <path d="M600,250 L641.57,274 A48,48 0 0,1 558.43,274 Z" fill="url(#pat-urban)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_vault" aria-label="High Meridian Vault (Subterranean, Special)">
+    <g role="group" data-planet-id="pln_kestrel_prime" data-environ-id="env_kestrel_vault" aria-label="High Meridian Vault (Subterranean, Special)">
       <title>High Meridian Vault — Subterranean Customs Vault</title>
       <path d="M600,250 L558.43,274 A48,48 0 0,1 600,202 Z" fill="url(#pat-special)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
@@ -89,7 +89,7 @@
     <text x="600" y="176" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="14" font-weight="bold">KESTREL PRIME</text>
     <rect x="668" y="218" width="84" height="19" rx="3" fill="#0B0F14" fill-opacity="0.92" stroke="#74B4FF" stroke-opacity="0.4" stroke-width="1"/>
     <text x="710" y="232" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="11">Kestrel Spire</text>
-    <rect x="550" y="317" width="100" height="19" rx="3" fill="#0B0F14" fill-opacity="0.92" stroke="#3FA7D6" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="550" y="317" width="100" height="19" rx="3" fill="#0B0F14" fill-opacity="0.92" stroke="#74B4FF" stroke-opacity="0.45" stroke-width="1"/>
     <text x="600" y="331" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="11">Dockyard Nine</text>
     <rect x="412" y="218" width="120" height="19" rx="3" fill="#0B0F14" fill-opacity="0.92" stroke="#B78FE0" stroke-opacity="0.45" stroke-width="1"/>
     <text x="472" y="232" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="11">High Meridian Vault</text>
@@ -99,17 +99,17 @@
   <g id="pln_verdigris" data-planet-id="pln_verdigris">
     <title>Verdigris</title>
     <circle cx="812.18" cy="522.5" r="64" fill="none" stroke="#4CC38A" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.58"/>
-    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_dock" aria-label="Timberline Pad (Foundry, Urban)">
+    <g role="group" data-planet-id="pln_verdigris" data-environ-id="env_verdigris_dock" aria-label="Timberline Pad (Foundry, Urban)">
       <title>Timberline Pad — Industrial Foundry</title>
       <path d="M812.18,522.5 L812.18,474.5 A48,48 0 0,1 853.75,546.5 Z" fill="url(#pat-urban)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_fen" aria-label="Thornmaw Fen (Canopy, Wild, Unique Creature)">
+    <g role="group" data-planet-id="pln_verdigris" data-environ-id="env_verdigris_fen" aria-label="Thornmaw Fen (Canopy, Wild, Unique Creature)">
       <title>Thornmaw Fen — Deep Canopy (Thornmaw Matriarch)</title>
       <path d="M812.18,522.5 L853.75,546.5 A48,48 0 0,1 770.61,546.5 Z" fill="url(#pat-wild)" stroke="#EDF2F5" stroke-width="1.75"/>
       <!-- Subtle apex predator warning pip -->
       <polygon points="812.18,554 817.18,560 812.18,566 807.18,560" fill="#E09F3E" stroke="#0B0F14" stroke-width="1.2"/>
     </g>
-    <g data-planet-id="pln_verdigris" data-environ-id="env_verdigris_basin" aria-label="Rustwater Basin (Cinder Badlands, Fire, Special)">
+    <g role="group" data-planet-id="pln_verdigris" data-environ-id="env_verdigris_basin" aria-label="Rustwater Basin (Cinder Badlands, Fire, Special)">
       <title>Rustwater Basin — Cinder Badlands (Fire, Special)</title>
       <path d="M812.18,522.5 L770.61,546.5 A48,48 0 0,1 812.18,474.5 Z" fill="url(#pat-special)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
@@ -129,15 +129,15 @@
   <g id="pln_thalassa_iv" data-planet-id="pln_thalassa_iv">
     <title>Thalassa IV</title>
     <circle cx="305.55" cy="570" r="64" fill="none" stroke="#3FA7D6" stroke-width="1.25" stroke-dasharray="4 3" stroke-opacity="0.58"/>
-    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_rig" aria-label="Rig Pelagos (Liquid, Special)">
+    <g role="group" data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_rig" aria-label="Rig Pelagos (Liquid, Special)">
       <title>Rig Pelagos — Abyssal Trench</title>
       <path d="M305.55,570 L305.55,522 A48,48 0 0,1 347.12,594 Z" fill="url(#pat-special)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_reef" aria-label="Glasskelp Atoll (Wild)">
+    <g role="group" data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_reef" aria-label="Glasskelp Atoll (Wild)">
       <title>Glasskelp Atoll — Pelagic Atoll</title>
       <path d="M305.55,570 L347.12,594 A48,48 0 0,1 263.98,594 Z" fill="url(#pat-wild)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
-    <g data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_citadel" aria-label="Watchtower Crag (Air, Special)">
+    <g role="group" data-planet-id="pln_thalassa_iv" data-environ-id="env_thalassa_citadel" aria-label="Watchtower Crag (Air, Special)">
       <title>Watchtower Crag — Sea-Stack Beacon</title>
       <path d="M305.55,570 L263.98,594 A48,48 0 0,1 305.55,522 Z" fill="url(#pat-special)" stroke="#EDF2F5" stroke-width="1.75"/>
     </g>
@@ -147,7 +147,7 @@
     <text x="305.55" y="496" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="14" font-weight="bold">THALASSA IV</text>
     <rect x="374" y="538" width="80" height="19" rx="3" fill="#0B0F14" fill-opacity="0.92" stroke="#B78FE0" stroke-opacity="0.45" stroke-width="1"/>
     <text x="414" y="552" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="11">Rig Pelagos</text>
-    <rect x="252" y="640" width="107" height="19" rx="3" fill="#0B0F14" fill-opacity="0.92" stroke="#3FA7D6" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="252" y="640" width="107" height="19" rx="3" fill="#0B0F14" fill-opacity="0.92" stroke="#4CC38A" stroke-opacity="0.45" stroke-width="1"/>
     <text x="305.55" y="654" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="11">Glasskelp Atoll</text>
     <rect x="134" y="538" width="104" height="19" rx="3" fill="#0B0F14" fill-opacity="0.92" stroke="#B78FE0" stroke-opacity="0.45" stroke-width="1"/>
     <text x="186" y="552" text-anchor="middle" fill="#EDF2F5" font-family="sans-serif" font-size="11">Watchtower Crag</text>
@@ -190,7 +190,7 @@
       <text x="814" y="192">High Meridian Vault</text><text x="1017" y="192">2</text><text x="1051" y="192">2</text><text x="1085" y="192">2</text><text x="1116" y="192" fill="#B78FE0">SPC</text>
       <text x="814" y="206">Timberline Pad</text><text x="1017" y="206">2</text><text x="1051" y="206">2</text><text x="1085" y="206">1</text><text x="1116" y="206" fill="#74B4FF">URB</text>
       <text x="814" y="220">Thornmaw Fen</text><text x="1017" y="220">3</text><text x="1051" y="220">2</text><text x="1085" y="220">—</text><text x="1116" y="220" fill="#4CC38A">WLD</text>
-      <text x="814" y="234">Rustwater Basin</text><text x="1017" y="234">2</text><text x="1051" y="234">1</text><text x="1085" y="234">—</text><text x="1116" y="234" fill="#B78FE0">SPC</text>
+      <text x="814" y="234">Rustwater Basin (Fire)</text><text x="1017" y="234">2</text><text x="1051" y="234">1</text><text x="1085" y="234">—</text><text x="1116" y="234" fill="#B78FE0">SPC</text>
       <text x="814" y="248">Rig Pelagos</text><text x="1017" y="248">3</text><text x="1051" y="248">3</text><text x="1085" y="248">1</text><text x="1116" y="248" fill="#B78FE0">SPC</text>
       <text x="814" y="262">Glasskelp Atoll</text><text x="1017" y="262">2</text><text x="1051" y="262">1</text><text x="1085" y="262">—</text><text x="1116" y="262" fill="#4CC38A">WLD</text>
       <text x="814" y="276">Watchtower Crag</text><text x="1017" y="276">2</text><text x="1051" y="276">1</text><text x="1085" y="276">1</text><text x="1116" y="276" fill="#B78FE0">SPC</text>

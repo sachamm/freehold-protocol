@@ -418,7 +418,7 @@
         "galactic"
       ],
       "description": "Deploy Directorate envoys and patronage to raise planetary loyalty toward Patriotic (+2).",
-      "tacticalHint": "One D raises loyalty one step; two D raise it two. Pull worlds off Unrest (−2) to block Compact uprisings, or push to Patriotic (+2), which costs the Compact 2 VP per world in Tier 1."
+      "tacticalHint": "One D raises loyalty one step; two D raise it two. Pull worlds off Unrest (−2) to block Compact uprisings, or push to Patriotic (+2), which costs the Compact 2 VP per world."
     },
     {
       "id": "mis_fp_ignite_uprising",

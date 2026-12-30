@@ -51,6 +51,11 @@
     <clipPath id="sm-planet-clip">
       <circle cx="1005" cy="595" r="345"/>
     </clipPath>
+    <radialGradient id="sm-title-scrim" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B0F14" stop-opacity="0.78"/>
+      <stop offset="68%" stop-color="#0B0F14" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="sm-canvas">
       <rect x="0" y="0" width="1232" height="706"/>
     </clipPath>
@@ -109,6 +114,8 @@
     <path d="M24,56 L24,24 L56,24"/><path d="M1176,24 L1208,24 L1208,56"/>
     <path d="M24,650 L24,682 L56,682"/><path d="M1176,682 L1208,682 L1208,650"/>
   </g>
+  <!-- Subtle dark scrim behind wordmark so dashed orbital rings recede cleanly -->
+  <ellipse cx="360" cy="415" rx="340" ry="120" fill="url(#sm-title-scrim)"/>
   <!-- Outlined geometric Survey-Plate wordmark (font-independent) -->
   <rect x="78" y="340" width="110" height="5" fill="#F2B94B"/>
   <g fill="none" stroke="#EDF2F5" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter" aria-label="FREEHOLD">

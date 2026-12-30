@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Verdigris Deep Canopy and Badlands">
   <title>Verdigris Backdrop</title>
+  <desc>Distant basalt ridges and bioluminescent emerald canopy silhouettes bordering amber cinder flats on Verdigris.</desc>
   <defs>
     <linearGradient id="vg-bg" x1="0" y1="0" x2="0.6" y2="1">
       <stop offset="0%" stop-color="#0B1618"/>

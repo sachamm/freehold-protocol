@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" preserveAspectRatio="xMidYMid meet" role="img" aria-label="First Spark Briefing Panorama">
   <title>First Spark — Kestrel Prime Briefing</title>
-  <desc>Scenario briefing panorama depicting Dockyard Nine's gantry skyline and signal tower beacon on Kestrel Prime under orbital patrol lights.</desc>
+  <desc>Scenario briefing panorama depicting Dockyard Nine's gantry skyline and signal tower beacon on Kestrel Prime beneath an orbital Defense Base ring.</desc>
   <defs>
     <linearGradient id="fs-sky" x1="0" y1="0" x2="0.4" y2="1">
       <stop offset="0%" stop-color="#090E16"/>
@@ -17,7 +17,11 @@
       <stop offset="0%" stop-color="#F2B94B" stop-opacity="0"/>
       <stop offset="100%" stop-color="#F2B94B" stop-opacity="0.55"/>
     </linearGradient>
+    <clipPath id="fs-canvas">
+      <rect x="0" y="0" width="960" height="420"/>
+    </clipPath>
   </defs>
+  <g clip-path="url(#fs-canvas)">
   <rect width="960" height="420" fill="url(#fs-sky)"/>
   <rect width="960" height="420" fill="url(#fs-glow)"/>
   <g fill="#EDF2F5" opacity="0.55">
@@ -75,5 +79,6 @@
   <g fill="none" stroke="#F2B94B" stroke-width="2">
     <path d="M14,40 V14 H40"/><path d="M920,14 H946 V40"/>
     <path d="M14,380 V406 H40"/><path d="M920,406 H946 V380"/>
+  </g>
   </g>
 </svg>

@@ -85,7 +85,7 @@ jobs:
 
       - name: Asset provenance bijection check
         working-directory: engine
-        # Note: --check-orphans is deferred because 28 non-catalog Star System UI chrome,
+        # Note: --check-orphans is deferred because 28 convention-named or reserved Star System UI chrome,
         # terrain, status, generic fallback, and encounter SVGs have no schema assetRefs slot.
         run: node dist/scripts/check-provenance.js --target "$GITHUB_WORKSPACE/campaign"
 

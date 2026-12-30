@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Thalassa IV Pelagic Horizon">
   <title>Thalassa IV Backdrop</title>
+  <desc>Deep ocean horizon featuring the offshore hydro-spires of Rig Pelagos anchored into the sea beside the Watchtower Crag beacon on Thalassa IV.</desc>
   <defs>
     <linearGradient id="th-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#08121E"/>
@@ -20,8 +21,8 @@
   <circle cx="670" cy="64" r="5" fill="#F2B94B"/>
   <!-- Rig Pelagos offshore hydro-spires -->
   <g fill="#16283A" stroke="#74B4FF" stroke-width="1.4">
-    <rect x="242" y="96" width="12" height="106"/>
-    <rect x="294" y="80" width="14" height="122"/>
+    <rect x="242" y="96" width="12" height="144"/>
+    <rect x="294" y="80" width="14" height="160"/>
     <rect x="228" y="108" width="96" height="16"/>
     <line x1="301" y1="48" x2="301" y2="80" stroke="#74B4FF" stroke-width="2"/>
   </g>

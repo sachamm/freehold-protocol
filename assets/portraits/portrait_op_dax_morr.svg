@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Dax Morr">
   <title>Dax Morr — Freehold Compact Extraction Specialist</title>
+  <desc>Octagonal dossier portrait of Dax Morr, Freehold Compact extraction specialist in heavy field gear.</desc>
   <defs>
     <linearGradient id="bg-dm" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22272D"/><stop offset="100%" stop-color="#0C1015"/></linearGradient>
     <radialGradient id="rim-dm" cx="26%" cy="32%" r="58%"><stop offset="0%" stop-color="#E09F3E" stop-opacity="0.32"/><stop offset="100%" stop-color="#0C1015" stop-opacity="0"/></radialGradient>

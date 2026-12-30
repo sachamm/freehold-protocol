@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Kestrel Prime Arcology Skyline">
   <title>Kestrel Prime Backdrop</title>
+  <desc>Stacked civic arcology towers rising beneath a glowing horizon and dashed orbital defense ring on Kestrel Prime.</desc>
   <defs>
     <linearGradient id="kp-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0B121C"/>

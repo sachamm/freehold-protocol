@@ -16,16 +16,16 @@
 | Token Group | Role / Context | Hex Token | Visual Motif & Usage |
 |---|---|---|---|
 | **Freehold Amber** | `insurgent` solid crest fill | `#D9822B` | Crest (`crest_freehold_compact`): open-ring compass star bisected by a broken meridian line |
-| **Freehold Amber Stroke** | `insurgent` dark-surface UI | `#F0A43A` | Faction accent (`factions.json`), high-contrast dark-surface borders |
+| **Freehold Amber Stroke** | `insurgent` dark-surface UI | `#F0A43A` | Faction primary (`factions.json`), high-contrast dark-surface borders |
 | **Signal Gold** | `insurgent` highlight | `#F2B94B` | Active cell markers, uprising banners, operative trim |
 | **Directorate Crimson** | `hegemony` solid crest fill | `#9E2A2B` | Crest (`crest_sovereign_directorate`): hexagonal plumb-line seal inside a locked orbital reticle |
-| **Directorate Sky Stroke** | `hegemony` dark-surface UI | `#74B4FF` | Faction accent (`factions.json`), high-contrast dark-surface borders |
+| **Directorate Sky Stroke** | `hegemony` dark-surface UI | `#74B4FF` | Faction primary (`factions.json`), high-contrast dark-surface borders |
 | **Authority Brass** | `hegemony` accent | `#C29B57` | Directorate insignia and officer trim |
 | **Star Chart Obsidian** | Neutral map canvas | `#0B0F14` | Deep-space backdrop |
 | **Rebellion Coral** | Political state alert | `#F16A6F` | Active rebellion badges on dark surfaces |
 
 ### 1.3 Naming & Canonical ID Conventions
-- **Canonical IDs:** Lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across the pack, with domain prefixes (`sys_`, `pln_`, `env_`, `op_`, `cmd_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `mis_`, `scn_`, `fp_act_`, `fp_ev_`).
+- **Canonical IDs:** Lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across the pack, with domain prefixes (`sys_`, `pln_`, `env_`, `op_`, `cmd_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `mis_`, `scn_`, `trait_`, `mode_`, `reinf_`, `orb_`, `fp_act_`, `fp_ev_`).
 - **Strict Originality:** Refer to the factions exclusively as **The Freehold Compact** (`insurgent`) and **The Sovereign Directorate** (`hegemony`).
 
 ---
@@ -34,8 +34,11 @@
 
 - **The Freehold Compact (`insurgent`):** A decentralized coalition of rimward charter worlds, free-port syndicates, and defected officers operating across Kestrel Reach to ignite self-rule.
 - **The Sovereign Directorate (`hegemony`):** An entrenched core-world administrative autocracy projecting orbital control through Planetary Defense Bases (PDBs), garrisons, and Internal Security Directorate (ISD) investigators.
-- **PDB (Planetary Defense Base):** Orbital-surface defense network (`level 0..2`, posture `up` or `down`) governing orbital detection, raking fire, and surface control.
+- **PDB (Planetary Defense Base):** Orbital-surface defense network (`level 0..2`, posture `up` or `down`) governing orbital detection, Defense Base fire, and surface control.
 - **Loyalty Track:** Ranges from Unrest (`−2`), Dissent (`−1`), Neutral (`0`), Loyal (`+1`), to Patriotic (`+2`).
+- **Kestrel Marches:** The rimward border sector surrounding Kestrel Reach.
+- **Velari:** Frontier astrogator guild famed for miniature telemetry companions.
+- **Syrani:** Archive scribes and automaton artisans prized for diplomatic verification devices.
 
 ---
 
@@ -80,6 +83,8 @@ All three Star System scenarios play on **Kestrel Reach** (`sys_kestrel_reach`) 
 | `env_thalassa_reef` | Thalassa IV | Glasskelp Atoll | `wild` | `wild` | 2 | 1 | — | 4 | −1 | Yes | — |
 | `env_thalassa_citadel` | Thalassa IV | Watchtower Crag | `air` | `special` | 2 | 1 | 1 | 2 | +1 | No | — |
 
+*(Note: `Hiding`, `Search Mod`, and `HQ Eligible` are catalog metadata columns unused by Star System rules.)*
+
 ---
 
 ## 5. Star System Roster (12 Characters)
@@ -98,6 +103,8 @@ All three Star System scenarios play on **Kestrel Reach** (`sys_kestrel_reach`) 
 | `cmd_aldrich_vorn` | Commissar Vorn | `hegemony` | 3 | 4 | 3 | 3 (3/1) | 4 | 1 | 2 | — | — |
 | `cmd_helena_drake` | Captain Drake | `hegemony` | 4 | 4 | 3 | 3 (2/4) | 2 | 4 | 3 | — | — |
 | `cmd_cassian_ruth` | Agent Ruth | `hegemony` | 5 | 4 | 4 | 1 (1/1) | 1 | 3 | 3 | — | — |
+
+*(Roster notes: `op_sera_kade` carries the active `Field Triage` trait (`turn_start` stack healing); `cmd_marcus_halden`, `cmd_veronica_kess`, and `cmd_helena_drake` carry `eliteOfficer: true`; `op_vesper_lin` is the legacy canonical ID for Vesper Tarn.)*
 
 ---
 
@@ -135,9 +142,9 @@ All three Star System scenarios play on **Kestrel Reach** (`sys_kestrel_reach`) 
 | `pos_breach_charges` | Breach Charges | `weapon` | `expended_to_pool` | +2 Cell Sabotage draws, or flip an opponent Defense Base Down once a mission-phase fight reaches round 2. Single use; returns to pool. |
 | `pos_needle_pistol` | Needle Pistol | `weapon` | `reusable` | Permanent +1 Combat and +1 Hiding against searches. |
 | `pos_stasis_bolas` | Stasis Bolas | `weapon` | `expended_to_pool` | Declare during an active Movement, Search, or Mission phase item-response window against any detected enemy operative on the same planet; returns to the pool after use. If it disables the sole enemy combatant, you choose Capture or Eliminate. |
-| `pos_thermal_lance` | Thermal Lance | `weapon` | `repairable` | +3 Combat with a 1-in-6 breakdown check after combat. |
-| `pos_disruptor_rifle` | Disruptor Rifle | `weapon` | `repairable` | +2 Firefight Combat and +1 Extract Detainees (F) bonus draw (breaks on 6). |
-| `pos_orbital_relay_slate` | Orbital Relay Slate | `object` / `companion` | `repairable` | When searched, reveals enemy military units on the planet for the turn (breaks on 6). |
+| `pos_thermal_lance` | Thermal Lance | `weapon` | `repairable` | +3 Combat with a 1-in-6 breakdown check after combat (returns to the pool on breakdown). |
+| `pos_disruptor_rifle` | Disruptor Rifle | `weapon` | `repairable` | +2 Firefight Combat and +1 Extract Detainees (F) bonus draw (breaks on 6 and returns to the pool). |
+| `pos_orbital_relay_slate` | Orbital Relay Slate | `object` / `companion` | `repairable` | When searched, reveals enemy military units on the planet for the turn (breaks on 6 and returns to the pool). |
 | `pos_hushfield_emitter` | Hushfield Emitter | `object` | `repairable` | Flat +4 Hiding even when multiple searchers sweep you (breaks on 3–6 and returns to the pool). |
 | `pos_pdb_spoof_beacon` | PDB Spoof Beacon | `object` | `reusable` | Permanent: shifts opponent effective Defense Base level down by 1 during detection (Level 0 Up becomes Down), and grants +2 Hiding against military searches (no effect against operative searches). |
 | `pos_forged_transit_charter` | Forged Transit Charter | `object` | `expended_to_pool` | +2 Hiding against one enemy search; returns to the pool after use. |
@@ -147,11 +154,11 @@ All three Star System scenarios play on **Kestrel Reach** (`sys_kestrel_reach`) 
 | `pos_chameleon_cloak` | Chameleon Cloak | `object` | `reusable` | Permanent +1 Hiding against enemy searches in any environ. |
 | `pos_holo_signet` | Holo-Signet | `object` | `reusable` | Permanent +1 Diplomacy on Charter Diplomacy (D) missions — ideal on Talia Voss. |
 | `pos_flash_charge` | Flash-Screen Emitter | `object` | `reusable` | Permanent −1 wound per combat round for the owner's force, applied before Firefight 2× doubling. |
-| `pos_archive_decryptor` | Archive Decryptor | `object` | `repairable` | Ignores the first creature or sentry drone event against the team (breaks on 6). |
+| `pos_archive_decryptor` | Archive Decryptor | `object` | `repairable` | Ignores the first creature or sentry drone event against the team (breaks on 6 and returns to the pool). |
 | `pos_kestrel_hound` | Kestrel Hound | `companion` | `reusable` | +1 Combat in operative encounters. Uses one transport passenger seat; adds no hiding penalty. |
-| `pos_clockwork_courier` | Clockwork Courier | `companion` | `repairable` | +1 bonus draw on Field Reconnaissance (I) and Charter Diplomacy (D) (breaks on 6). Uses a transport passenger seat; adds no hiding penalty. |
+| `pos_clockwork_courier` | Clockwork Courier | `companion` | `repairable` | +1 bonus draw on Field Reconnaissance (I) and Charter Diplomacy (D) (breaks on 6 and returns to the pool). Uses a transport passenger seat; adds no hiding penalty. |
 | `pos_velari_wayfinder_drone` | Velari Wayfinder Drone | `companion` | `reusable` | Permanent +1 bonus draw on Field Reconnaissance (I). Uses a transport passenger seat; does not increase hiding group size. |
-| `pos_syrani_scribe_automaton` | Syrani Scribe Automaton | `companion` | `repairable` | +1 Diplomacy on Charter Diplomacy (D) missions (breaks on 6). Uses a passenger seat; no hiding penalty. |
+| `pos_syrani_scribe_automaton` | Syrani Scribe Automaton | `companion` | `repairable` | +1 Diplomacy on Charter Diplomacy (D) missions (breaks on 6 and returns to the pool). Uses a passenger seat; no hiding penalty. |
 | `pos_pelagic_scout_probe` | Pelagic Scout Probe | `companion` | `repairable` | +2 Hiding against enemy searches in any environ (breaks on 6 and returns to the pool). Uses a transport passenger seat; adds no hiding penalty. |
 
 ### 7.2 Transports

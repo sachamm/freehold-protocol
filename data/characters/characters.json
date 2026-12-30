@@ -25,32 +25,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_talia_voss.svg"
       },
-      "traits": [
-        {
-          "id": "trait_charter_envoy",
-          "label": "Charter Envoy",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "D"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "D"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Charter Envoy & Cell Coordinator",
       "bio": "Former trade mediator from Kestrel Prime who turned her diplomatic credentials into the backbone of the Kestrel Compact cell.",
       "tacticalHint": "Diplomacy 4 adds four bonus draws to Charter Diplomacy (D); also brings Leadership 3 and flies Glass Wren (Maneuver 4) when deployed together."
@@ -80,34 +54,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_bren_kalloway.svg"
       },
-      "traits": [
-        {
-          "id": "trait_signal_intuition",
-          "label": "Signal Intuition",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "I",
-              "S"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "I",
-                "S"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Signals Analyst & Saboteur",
       "bio": "Dockyard telemetry specialist capable of spoofing customs relays and locating weak nodes in Directorate infrastructure.",
       "tacticalHint": "Intelligence 4 resists enemy searches and adds four bonus draws on Field Reconnaissance (I) and Targeted Elimination (A). Cell Sabotage (S) has no attribute bonus; flies Cinder Dart when deployed together (Maneuver 5, capped at pilot Navigation + 1 for Evasion 5 with Bren, or Evasion 9 with a Navigation 4 pilot)."
@@ -138,24 +84,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_mira_solen.svg"
       },
-      "traits": [
-        {
-          "id": "trait_iron_resolve",
-          "label": "Iron Resolve",
-          "boostable": false,
-          "trigger": "on_character_combat",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "wound_reduction",
-              "delta": 1,
-              "combatSide": "any",
-              "appliesTo": "owner",
-              "duration": "combat"
-            }
-          ]
-        }
-      ],
       "title": "Vanguard Shock Captain",
       "bio": "Veteran deep-sea salvage enforcer from Thalassa IV whose armored resolve anchors the Compact's toughest strike teams.",
       "tacticalHint": "Combat 6 and Endurance 5 make her the Compact's toughest fighter. Pair her with a diplomat or infiltrator to protect them; owns signature vessel Salt Needle (Maneuver 3, 6 passengers)."
@@ -185,23 +113,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_corin_hale.svg"
       },
-      "traits": [
-        {
-          "id": "trait_slipstream_pilot",
-          "label": "Slipstream Pilot",
-          "boostable": true,
-          "trigger": "on_detection_check",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "evasion",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Blockade Pilot & Astrogator",
       "bio": "Free-port courier pilot who threads cargo skiffs beneath orbital defense grids without tripping beacons.",
       "tacticalHint": "Navigation 4 paired with Velar Kite (Maneuver 4) delivers Evasion 8 past orbital Defense Bases, or Evasion 9 aboard Cinder Dart."
@@ -231,23 +142,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_vesper_lin.svg"
       },
-      "traits": [
-        {
-          "id": "trait_ghost_step",
-          "label": "Ghost Step",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "hiding",
-              "delta": 2,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Ghost Infiltrator",
       "bio": "Silent urban courier operating behind a violet phase-scarf, slipping past patrol sweeps with uncanny calm.",
       "tacticalHint": "Intelligence 4 resists enemy searches and adds four bonus draws on Field Reconnaissance (I) or Targeted Elimination (A); Combat 4 backs Vesper up if caught."
@@ -277,32 +171,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_dax_morr.svg"
       },
-      "traits": [
-        {
-          "id": "trait_jailbreak_specialist",
-          "label": "Jailbreak Specialist",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "F"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "F"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Extraction Specialist",
       "bio": "Former Verdigris canyon tracker who broke three union organizers out of customs lockups before joining the Compact.",
       "tacticalHint": "Combat 5 and Endurance 4 provide durable escort strength for Extract Detainees (F) and contested strike teams."
@@ -374,23 +242,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_marcus_halden.svg"
       },
-      "traits": [
-        {
-          "id": "trait_fortified_command",
-          "label": "Fortified Command",
-          "boostable": false,
-          "trigger": "on_military_combat",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "military_combat_shift",
-              "delta": 1,
-              "appliesTo": "owner_force",
-              "duration": "combat"
-            }
-          ]
-        }
-      ],
       "title": "Sector Marshal",
       "bio": "Seasoned Directorate garrison officer tasked with keeping Kestrel Reach orderly, taxed, and free of sedition.",
       "tacticalHint": "Leadership 4, Combat 5, and Endurance 5 anchor Directorate ground combats and Regime Purge (C) missions; flies Directorate Courier Alpha when deployed together."
@@ -418,29 +269,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_veronica_kess.svg"
       },
-      "traits": [
-        {
-          "id": "trait_urban_sweep",
-          "label": "Urban Sweep",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "urban"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "search",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "ISD Inquisitor",
       "bio": "Relentless Internal Security Directorate (ISD) investigator famous for dismantling hidden courier cells across the Kestrel Marches.",
       "tacticalHint": "Intelligence 4 and Combat 4 excel at searching detected Compact operatives and running ISD Surveillance (I); any eligible officer can search and becomes detected. Flies Inquisitor's Yacht when deployed together."
@@ -468,35 +296,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_aldrich_vorn.svg"
       },
-      "traits": [
-        {
-          "id": "trait_loyalty_decree",
-          "label": "Loyalty Decree",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "R"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "R"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Political Commissar",
       "bio": "Orthodox Directorate envoy wielding patronage, propaganda, and harsh reprisals to roll back planetary unrest.",
-      "tacticalHint": "Diplomacy 4 makes him the Directorate's strongest envoy in Tier 1. Pacify Uprising (2 R) has no attribute bonus, so any officer can lead it."
+      "tacticalHint": "Diplomacy 4 makes him the Directorate's strongest envoy in Kestrel Reach. Pacify Uprising (2 R) has no attribute bonus, so any officer can lead it."
     },
     {
       "id": "cmd_helena_drake",
@@ -521,23 +323,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_helena_drake.svg"
       },
-      "traits": [
-        {
-          "id": "trait_orbital_cordon",
-          "label": "Orbital Cordon",
-          "boostable": true,
-          "trigger": "passive",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "navigation",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "passive"
-            }
-          ]
-        }
-      ],
       "title": "Orbital Patrol Captain",
       "bio": "Sharp naval tactician specializing in blockade interdiction and rapid orbital response along the Kestrel lanes.",
       "tacticalHint": "Navigation 4, Combat 4, and Leadership 3 give the Directorate a fast pool-transport pilot and versatile garrison leader."
@@ -565,30 +350,6 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_cassian_ruth.svg"
       },
-      "traits": [
-        {
-          "id": "trait_wild_pursuit",
-          "label": "Wild Pursuit",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "wild",
-              "fire"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "search",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "ISD Field Tracker",
       "bio": "Internal Security Directorate (ISD) wilderness hunter equipped with thermal visors to flush Compact cells out of canopy wetlands and strip-mine basins.",
       "tacticalHint": "Combat 5, Endurance 4, and Intelligence 4 make Ruth a lethal counter-insurgency hunter on searches and Sanction Target (A) missions."

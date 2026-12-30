@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Captain Drake">
   <title>Captain Drake — Sovereign Directorate Orbital Commander</title>
+  <desc>Square dossier portrait of Captain Drake, Sovereign Directorate patrol commander beneath a crimson rank bar.</desc>
   <defs>
     <linearGradient id="bg-hd" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#172A3E"/><stop offset="100%" stop-color="#0B131D"/></linearGradient>
     <radialGradient id="rim-hd" cx="72%" cy="26%" r="58%"><stop offset="0%" stop-color="#74B4FF" stop-opacity="0.34"/><stop offset="100%" stop-color="#0B131D" stop-opacity="0"/></radialGradient>

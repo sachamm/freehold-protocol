@@ -178,7 +178,7 @@
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_canopy_militia.svg"
       },
-      "description": "Forest and wetland fighters familiar with Verdigris canopy hollows.",
+      "description": "Wilderness fighters drawn from Verdigris canopy hollows and Thalassa kelp atolls.",
       "tacticalHint": "Non-mobile uprising defender with Wild environ affinity."
     },
     {
@@ -391,7 +391,7 @@
         "counterIcon": "assets/icons/unit_ins_frontier_rangers.svg"
       },
       "description": "Mobile wilderness scouts slipping effortlessly between frontier landing pads.",
-      "tacticalHint": "Mobile Wild detachment (2 SP ground, 1 SP space; 3 FP). Operatives stacked with Rangers avoid operative searches, cannot run missions, and remain exposed to Sanction Target."
+      "tacticalHint": "Mobile Wild detachment (2 SP ground, 1 SP space; 3 FP). Operatives stacked with any military unit avoid operative searches, cannot run missions, and remain exposed to Sanction Target."
     },
     {
       "id": "unit_ins_underlevel_runners",
@@ -535,7 +535,7 @@
         "counterIcon": "assets/icons/unit_ins_badlands_raiders.svg"
       },
       "description": "Fast desert-equipped strike column built for arid basin raids.",
-      "tacticalHint": "Mobile Fire/Badlands detachment (2 SP ground, 1 SP space; 3 FP)."
+      "tacticalHint": "Mobile Fire/Badlands detachment (2 SP ground, 1 SP space; 3 FP), raised by 2 T Turn Garrison in Fire environs."
     }
   ]
 }

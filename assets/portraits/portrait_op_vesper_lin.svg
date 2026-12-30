@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Vesper Tarn">
   <title>Vesper Tarn — Freehold Compact Infiltrator</title>
+  <desc>Octagonal dossier portrait of Vesper Tarn, Freehold Compact stealth operative wearing a violet phase-scarf.</desc>
   <defs>
     <linearGradient id="bg-vl" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#141E2B"/><stop offset="100%" stop-color="#090D12"/></linearGradient>
     <radialGradient id="rim-vl" cx="68%" cy="30%" r="55%"><stop offset="0%" stop-color="#B78FE0" stop-opacity="0.32"/><stop offset="100%" stop-color="#090D12" stop-opacity="0"/></radialGradient>
