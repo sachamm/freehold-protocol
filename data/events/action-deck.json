@@ -8,7 +8,7 @@
           "P"
         ],
         "event": {
-          "id": "fp_ev_sweep_net",
+          "id": "detected_enemy_search",
           "tags": [],
           "repeatableForDistinctGroups": true,
           "targetScope": "random_mission_group",
@@ -184,7 +184,7 @@
       "wild": {
         "letters": [
           "C",
-          "P"
+          "J"
         ],
         "event": {
           "id": "fp_ev_civic_surge",
@@ -225,7 +225,7 @@
           "T"
         ],
         "event": {
-          "id": "fp_ev_coup_crackdown_p1",
+          "id": "fp_ev_coup_purge_sweep",
           "tags": [],
           "onlyIfMissionCodesActive": [
             "C"
@@ -283,7 +283,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "conflictGroup": "coup_abort"
         }
       },
       "wild": {
@@ -292,26 +293,31 @@
           "T"
         ],
         "event": {
-          "id": "fp_ev_envoy_compromised",
-          "tags": [
-            "abort_diplomacy"
-          ],
+          "id": "fp_ev_uprising_betrayed",
+          "tags": [],
           "onlyIfMissionCodesActive": [
-            "D"
+            "R"
           ],
           "targetScope": "matching_mission_groups",
           "effects": [
             {
-              "kind": "abort_mission",
-              "targetMissionCodes": [
-                "D"
+              "kind": "conditional",
+              "when": {
+                "kind": "actor_role",
+                "role": "insurgent"
+              },
+              "then": [
+                {
+                  "kind": "abort_mission",
+                  "targetMissionCodes": [
+                    "R"
+                  ]
+                },
+                {
+                  "kind": "detect_operatives",
+                  "scope": "phasing_in_environ"
+                }
               ]
-            },
-            {
-              "kind": "shift_loyalty",
-              "delta": 1,
-              "direction": "toward_opponent",
-              "allowTriggerRebellion": false
             }
           ]
         }
@@ -355,7 +361,7 @@
           "R"
         ],
         "event": {
-          "id": "fp_ev_sweep_net",
+          "id": "detected_enemy_search",
           "tags": [],
           "repeatableForDistinctGroups": true,
           "targetScope": "random_mission_group",
@@ -439,7 +445,7 @@
           "H"
         ],
         "event": {
-          "id": "fp_ev_sweep_net",
+          "id": "detected_enemy_search",
           "tags": [],
           "repeatableForDistinctGroups": true,
           "targetScope": "random_mission_group",
@@ -465,7 +471,7 @@
           "J"
         ],
         "event": {
-          "id": "fp_ev_coup_crackdown_p1",
+          "id": "fp_ev_coup_purge_sweep",
           "tags": [],
           "onlyIfMissionCodesActive": [
             "C"
@@ -523,7 +529,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "conflictGroup": "coup_abort"
         }
       },
       "special": {
@@ -549,7 +556,7 @@
       "wild": {
         "letters": [
           "G",
-          "J"
+          "H"
         ],
         "event": {
           "id": "fp_ev_fauna_ambush_0",
@@ -575,7 +582,7 @@
       "id": "fp_act_08",
       "urban": {
         "letters": [
-          "I"
+          "B"
         ],
         "event": {
           "id": "fp_ev_partisan_raid",
@@ -624,7 +631,7 @@
       },
       "special": {
         "letters": [
-          "I"
+          "B"
         ],
         "event": {
           "id": "fp_ev_civic_surge",
@@ -639,7 +646,7 @@
       },
       "wild": {
         "letters": [
-          "I"
+          "B"
         ],
         "event": {
           "id": "fp_ev_comms_blackout",
@@ -702,7 +709,7 @@
           "P"
         ],
         "event": {
-          "id": "fp_ev_coup_crackdown_p6",
+          "id": "fp_ev_coup_patrol_snare",
           "tags": [],
           "onlyIfMissionCodesActive": [
             "C"
@@ -758,7 +765,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "conflictGroup": "coup_abort"
         }
       }
     },
@@ -767,7 +775,7 @@
       "urban": {
         "letters": [
           "C",
-          "R"
+          "S"
         ],
         "event": {
           "id": "fp_ev_comms_blackout",
@@ -911,7 +919,8 @@
               "flag": "block_creatures",
               "value": true
             }
-          ]
+          ],
+          "conflictGroup": "creature_event"
         }
       }
     },
@@ -919,17 +928,16 @@
       "id": "fp_act_12",
       "urban": {
         "letters": [
-          "B",
-          "F"
+          "F",
+          "I"
         ],
         "event": {
-          "id": "fp_ev_cell_spotted",
+          "id": "fp_ev_civic_surge",
           "tags": [],
-          "targetScope": "environ",
+          "targetScope": "planet",
           "effects": [
             {
-              "kind": "detect_operatives",
-              "scope": "phasing_in_environ"
+              "kind": "record_popular_surge"
             }
           ]
         }
@@ -981,17 +989,20 @@
           "S"
         ],
         "event": {
-          "id": "fp_ev_cell_blown",
-          "tags": [],
+          "id": "fp_ev_fauna_ambush_2",
+          "tags": [
+            "creature"
+          ],
+          "fallbackTags": [
+            "security_drones"
+          ],
+          "conflictGroup": "creature_event",
           "targetScope": "random_mission_group",
           "effects": [
             {
-              "kind": "abort_mission",
-              "targetMissionCodes": "all_in_group"
-            },
-            {
-              "kind": "detect_operatives",
-              "scope": "phasing_in_environ"
+              "kind": "trigger_creature_encounter",
+              "fallbackDroneCount": 2,
+              "fallbackRequiresOpponentControl": true
             }
           ]
         }
@@ -1018,7 +1029,7 @@
       "wild": {
         "letters": [
           "F",
-          "S"
+          "R"
         ],
         "event": {
           "id": "fp_ev_patrol_ambush",
@@ -1079,7 +1090,7 @@
           "H"
         ],
         "event": {
-          "id": "fp_ev_coup_crackdown_p4",
+          "id": "fp_ev_coup_security_raid",
           "tags": [],
           "onlyIfMissionCodesActive": [
             "C"
@@ -1141,7 +1152,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "conflictGroup": "coup_abort"
         }
       },
       "wild": {
@@ -1170,7 +1182,7 @@
           "H"
         ],
         "event": {
-          "id": "fp_ev_coup_crackdown_p2",
+          "id": "fp_ev_coup_curfew_dragnet",
           "tags": [],
           "onlyIfMissionCodesActive": [
             "C"
@@ -1226,12 +1238,13 @@
                 }
               ]
             }
-          ]
+          ],
+          "conflictGroup": "coup_abort"
         }
       },
       "special": {
         "letters": [
-          "H"
+          "P"
         ],
         "event": {
           "id": "fp_ev_cell_spotted",
@@ -1270,26 +1283,22 @@
       "id": "fp_act_16",
       "urban": {
         "letters": [
-          "H"
+          "R"
         ],
         "event": {
-          "id": "fp_ev_factional_rift",
+          "id": "detected_enemy_search",
           "tags": [],
-          "targetScope": "planet",
+          "repeatableForDistinctGroups": true,
+          "targetScope": "random_mission_group",
           "effects": [
             {
-              "kind": "conditional",
-              "when": {
-                "kind": "loyalty_favors",
-                "side": "phasing"
-              },
-              "then": [
-                {
-                  "kind": "set_loyalty",
-                  "level": 0,
-                  "allowTriggerRebellion": false
-                }
-              ]
+              "kind": "detect_operatives",
+              "scope": "phasing_in_environ"
+            },
+            {
+              "kind": "trigger_search",
+              "onlyUnsearchedGroup": true,
+              "allowTwoSearches": true
             }
           ]
         }
@@ -1374,10 +1383,10 @@
       "id": "fp_act_17",
       "urban": {
         "letters": [
-          "I"
+          "T"
         ],
         "event": {
-          "id": "fp_ev_sweep_net",
+          "id": "detected_enemy_search",
           "tags": [],
           "repeatableForDistinctGroups": true,
           "targetScope": "random_mission_group",
@@ -1482,7 +1491,7 @@
       "special": {
         "letters": [
           "C",
-          "R"
+          "S"
         ],
         "event": {
           "id": "fp_ev_envoy_deadlock",
@@ -1518,34 +1527,29 @@
       "wild": {
         "letters": [
           "C",
-          "R"
+          "S"
         ],
         "event": {
-          "id": "fp_ev_uprising_betrayed",
-          "tags": [],
+          "id": "fp_ev_envoy_compromised",
+          "tags": [
+            "abort_diplomacy"
+          ],
           "onlyIfMissionCodesActive": [
-            "R"
+            "D"
           ],
           "targetScope": "matching_mission_groups",
           "effects": [
             {
-              "kind": "conditional",
-              "when": {
-                "kind": "actor_role",
-                "role": "insurgent"
-              },
-              "then": [
-                {
-                  "kind": "abort_mission",
-                  "targetMissionCodes": [
-                    "R"
-                  ]
-                },
-                {
-                  "kind": "detect_operatives",
-                  "scope": "phasing_in_environ"
-                }
+              "kind": "abort_mission",
+              "targetMissionCodes": [
+                "D"
               ]
+            },
+            {
+              "kind": "shift_loyalty",
+              "delta": 1,
+              "direction": "toward_opponent",
+              "allowTriggerRebellion": false
             }
           ]
         }
@@ -1556,15 +1560,16 @@
       "urban": {
         "letters": [
           "F",
-          "S"
+          "R"
         ],
         "event": {
-          "id": "fp_ev_civic_surge",
+          "id": "fp_ev_cell_spotted",
           "tags": [],
-          "targetScope": "planet",
+          "targetScope": "environ",
           "effects": [
             {
-              "kind": "record_popular_surge"
+              "kind": "detect_operatives",
+              "scope": "phasing_in_environ"
             }
           ]
         }
@@ -1726,20 +1731,17 @@
           "P"
         ],
         "event": {
-          "id": "fp_ev_fauna_ambush_2",
-          "tags": [
-            "creature"
-          ],
-          "fallbackTags": [
-            "security_drones"
-          ],
-          "conflictGroup": "creature_event",
+          "id": "fp_ev_cell_blown",
+          "tags": [],
           "targetScope": "random_mission_group",
           "effects": [
             {
-              "kind": "trigger_creature_encounter",
-              "fallbackDroneCount": 2,
-              "fallbackRequiresOpponentControl": true
+              "kind": "abort_mission",
+              "targetMissionCodes": "all_in_group"
+            },
+            {
+              "kind": "detect_operatives",
+              "scope": "phasing_in_environ"
             }
           ]
         }
@@ -1823,11 +1825,11 @@
       },
       "special": {
         "letters": [
-          "B",
-          "F"
+          "F",
+          "I"
         ],
         "event": {
-          "id": "fp_ev_sweep_net",
+          "id": "detected_enemy_search",
           "tags": [],
           "repeatableForDistinctGroups": true,
           "targetScope": "random_mission_group",
@@ -1850,7 +1852,7 @@
           "P"
         ],
         "event": {
-          "id": "fp_ev_sweep_net",
+          "id": "detected_enemy_search",
           "tags": [],
           "repeatableForDistinctGroups": true,
           "targetScope": "random_mission_group",
@@ -1873,7 +1875,7 @@
       "urban": {
         "letters": [
           "C",
-          "I"
+          "Q"
         ],
         "event": {
           "id": "fp_ev_partisan_raid",
@@ -1923,7 +1925,7 @@
       "special": {
         "letters": [
           "C",
-          "P"
+          "H"
         ],
         "event": {
           "id": "fp_ev_uprising_betrayed",
@@ -1997,48 +1999,68 @@
       "urban": {
         "letters": [
           "F",
-          "T"
+          "I"
         ],
         "event": {
-          "id": "fp_ev_mutiny_exposed",
+          "id": "fp_ev_coup_garrison_ambush",
           "tags": [],
           "onlyIfMissionCodesActive": [
-            "T"
+            "C"
           ],
           "targetScope": "matching_mission_groups",
           "effects": [
             {
               "kind": "abort_mission",
               "targetMissionCodes": [
-                "T"
+                "C"
               ]
             },
             {
-              "kind": "conditional",
-              "when": {
-                "kind": "enemy_leader_with_military",
-                "scope": "environ"
-              },
-              "then": [
+              "kind": "detect_operatives",
+              "scope": "phasing_in_environ"
+            },
+            {
+              "kind": "roll_table",
+              "die": "d6",
+              "rows": [
                 {
-                  "kind": "capture_mission_group",
-                  "requireEnemyPresenceInEnviron": true
-                }
-              ],
-              "else": [
+                  "from": 1,
+                  "to": 3,
+                  "effects": [
+                    {
+                      "kind": "shift_loyalty",
+                      "delta": 1,
+                      "direction": "toward_opponent",
+                      "allowTriggerRebellion": false
+                    }
+                  ]
+                },
                 {
-                  "kind": "found_attack",
-                  "attackers": "squad"
+                  "from": 4,
+                  "to": 6,
+                  "effects": [
+                    {
+                      "kind": "shift_loyalty",
+                      "delta": 1,
+                      "direction": "toward_opponent",
+                      "allowTriggerRebellion": false
+                    },
+                    {
+                      "kind": "found_attack",
+                      "attackers": "non_phasing_choice"
+                    }
+                  ]
                 }
               ]
             }
-          ]
+          ],
+          "conflictGroup": "coup_abort"
         }
       },
       "special": {
         "letters": [
           "F",
-          "S"
+          "I"
         ],
         "event": {
           "id": "fp_ev_comms_blackout",
@@ -2080,7 +2102,7 @@
       "id": "fp_act_25",
       "urban": {
         "letters": [
-          "Q"
+          "I"
         ],
         "event": {
           "id": "fp_ev_comms_blackout",
@@ -2122,10 +2144,10 @@
       },
       "wild": {
         "letters": [
-          "H"
+          "P"
         ],
         "event": {
-          "id": "fp_ev_coup_crackdown_p7",
+          "id": "fp_ev_coup_border_sweep",
           "tags": [],
           "onlyIfMissionCodesActive": [
             "C"
@@ -2181,7 +2203,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "conflictGroup": "coup_abort"
         }
       }
     },
@@ -2210,7 +2233,7 @@
           "S"
         ],
         "event": {
-          "id": "fp_ev_coup_crackdown_p5",
+          "id": "fp_ev_coup_strike_retaliation",
           "tags": [],
           "onlyIfMissionCodesActive": [
             "C"
@@ -2266,7 +2289,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "conflictGroup": "coup_abort"
         }
       },
       "wild": {
@@ -2296,54 +2320,35 @@
           "P"
         ],
         "event": {
-          "id": "fp_ev_coup_crackdown_p3",
+          "id": "fp_ev_mutiny_exposed",
           "tags": [],
           "onlyIfMissionCodesActive": [
-            "C"
+            "T"
           ],
           "targetScope": "matching_mission_groups",
           "effects": [
             {
               "kind": "abort_mission",
               "targetMissionCodes": [
-                "C"
+                "T"
               ]
             },
             {
-              "kind": "detect_operatives",
-              "scope": "phasing_in_environ"
-            },
-            {
-              "kind": "roll_table",
-              "die": "d6",
-              "rows": [
+              "kind": "conditional",
+              "when": {
+                "kind": "enemy_leader_with_military",
+                "scope": "environ"
+              },
+              "then": [
                 {
-                  "from": 1,
-                  "to": 3,
-                  "effects": [
-                    {
-                      "kind": "shift_loyalty",
-                      "delta": 1,
-                      "direction": "toward_opponent",
-                      "allowTriggerRebellion": false
-                    }
-                  ]
-                },
+                  "kind": "capture_mission_group",
+                  "requireEnemyPresenceInEnviron": true
+                }
+              ],
+              "else": [
                 {
-                  "from": 4,
-                  "to": 6,
-                  "effects": [
-                    {
-                      "kind": "shift_loyalty",
-                      "delta": 1,
-                      "direction": "toward_opponent",
-                      "allowTriggerRebellion": false
-                    },
-                    {
-                      "kind": "found_attack",
-                      "attackers": "non_phasing_choice"
-                    }
-                  ]
+                  "kind": "found_attack",
+                  "attackers": "squad"
                 }
               ]
             }
@@ -2368,8 +2373,8 @@
       },
       "wild": {
         "letters": [
-          "B",
-          "F"
+          "F",
+          "I"
         ],
         "event": {
           "id": "fp_ev_fauna_ambush_2",
@@ -2396,7 +2401,7 @@
       "urban": {
         "letters": [
           "D",
-          "R"
+          "H"
         ],
         "event": {
           "id": "fp_ev_cell_momentum",
@@ -2416,7 +2421,7 @@
       "special": {
         "letters": [
           "C",
-          "I"
+          "R"
         ],
         "event": {
           "id": "fp_ev_sweep_blindspot",
@@ -2481,19 +2486,23 @@
           "G"
         ],
         "event": {
-          "id": "fp_ev_sweep_net",
+          "id": "fp_ev_factional_rift",
           "tags": [],
-          "repeatableForDistinctGroups": true,
-          "targetScope": "random_mission_group",
+          "targetScope": "planet",
           "effects": [
             {
-              "kind": "detect_operatives",
-              "scope": "phasing_in_environ"
-            },
-            {
-              "kind": "trigger_search",
-              "onlyUnsearchedGroup": true,
-              "allowTwoSearches": true
+              "kind": "conditional",
+              "when": {
+                "kind": "loyalty_favors",
+                "side": "phasing"
+              },
+              "then": [
+                {
+                  "kind": "set_loyalty",
+                  "level": 0,
+                  "allowTriggerRebellion": false
+                }
+              ]
             }
           ]
         }
@@ -2564,7 +2573,13 @@
           "id": "fp_ev_directorate_atrocity",
           "tags": [],
           "targetScope": "planet",
-          "effects": [],
+          "effects": [
+            {
+              "kind": "open_atrocity_opportunity",
+              "decider": "hegemony",
+              "scope": "planet"
+            }
+          ],
           "availableTiers": [
             "galactic"
           ]
@@ -2578,7 +2593,13 @@
           "id": "fp_ev_directorate_atrocity",
           "tags": [],
           "targetScope": "planet",
-          "effects": [],
+          "effects": [
+            {
+              "kind": "open_atrocity_opportunity",
+              "decider": "hegemony",
+              "scope": "planet"
+            }
+          ],
           "availableTiers": [
             "galactic"
           ]
@@ -2592,7 +2613,13 @@
           "id": "fp_ev_directorate_atrocity",
           "tags": [],
           "targetScope": "planet",
-          "effects": [],
+          "effects": [
+            {
+              "kind": "open_atrocity_opportunity",
+              "decider": "hegemony",
+              "scope": "planet"
+            }
+          ],
           "availableTiers": [
             "galactic"
           ]

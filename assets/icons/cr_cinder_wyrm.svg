@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Cinder Wyrm Unique Creature Glyph">
-  <title>Unique Creature: Cinder Wyrm</title>
-  <polygon points="16,2 30,16 16,30 2,16" fill="#0B0F14" stroke="#E09F3E" stroke-width="1.75"/>
-  <!-- Coiled segmented geothermal badlands wyrm with ember eye -->
-  <path d="M10,21 C9,14 14,9 20,10 C22.5,10.5 23,13.5 20.5,15.5 C17,18 14,19 16,23.5" fill="none" stroke="#F0A43A" stroke-width="3" stroke-linecap="round"/>
-  <path d="M11,13 L9,11 M15,10 L14.5,7.5 M19,10.5 L20.5,8" fill="none" stroke="#F16A6F" stroke-width="1.5" stroke-linecap="round"/>
-  <circle cx="19.5" cy="12" r="1.4" fill="#EDF2F5"/>
-</svg>

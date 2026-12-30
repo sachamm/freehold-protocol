@@ -1,3 +1,3 @@
 # data/characters
 
-Original Rebel operatives and Imperial commanders/agents, including attributes, special traits, starting locations, and equipment/possessions.
+12 original Star System characters (7 Freehold Compact `insurgent` operatives and 5 Sovereign Directorate `hegemony` commanders/agents), including attributes, declarative traits, reserve defaults, and portrait references.

@@ -3,9 +3,8 @@
 Before making changes in this repository, read:
 
 1. `docs/CLEAN_ROOM_AND_LEGAL.md` — strict originality rules (zero third-party names, prose, scans, or assets).
-2. `docs/CAMPAIGN_DESIGN.md` — Rebel-focused campaign scope and tiered scenario ladder.
-3. `docs/LORE_BIBLE.md` — original setting names, tone, and conventions.
-4. `docs/IMPLEMENTATION_PLAN.md` — active content milestones.
+2. `docs/CAMPAIGN_DESIGN.md` — Freehold Compact (`insurgent`) Star System Edition scope and 3-scenario lineup.
+3. `docs/LORE_BIBLE.md` — original setting names, canonical IDs, tone, and conventions.
 
 ## Rules
 

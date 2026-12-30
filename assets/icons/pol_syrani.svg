@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Syrani Archivists Polity Emblem">
-  <title>Star-Faring Polity: Syrani Archivists</title>
-  <polygon points="16,2 29,16 16,30 3,16" fill="#0B0F14" stroke="#B78FE0" stroke-width="2"/>
-  <!-- Tri-spire archive prism & data eye -->
-  <polygon points="16,6 23,22 9,22" fill="#18212A" stroke="#EDF2F5" stroke-width="1.5" stroke-linejoin="miter"/>
-  <path d="M10,17 Q16,12 22,17 Q16,22 10,17 Z" fill="#7A4E9D" stroke="#B78FE0" stroke-width="1.5"/>
-  <circle cx="16" cy="17" r="2" fill="#EDF2F5"/>
-</svg>

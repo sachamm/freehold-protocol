@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Archive Wardens Local Populace Glyph">
-  <title>Local Populace: Archive Wardens</title>
-  <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
-  <!-- Monastic citadel custodian kite-shield and keystone arch -->
-  <path d="M16,6 L23.5,9.5 V17.5 C23.5,21.5 20,24.5 16,26 C12,24.5 8.5,21.5 8.5,17.5 V9.5 Z" fill="#2E3A46" stroke="#C29B57" stroke-width="1.5" stroke-linejoin="miter"/>
-  <path d="M13,19 V14 C13,12.2 14.3,11 16,11 C17.7,11 19,12.2 19,14 V19" fill="none" stroke="#EDF2F5" stroke-width="1.5" stroke-linecap="round"/>
-  <circle cx="16" cy="16" r="1.4" fill="#3FA7D6"/>
-</svg>

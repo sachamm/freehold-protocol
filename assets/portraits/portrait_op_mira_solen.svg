@@ -4,20 +4,24 @@
     <linearGradient id="bg-ms" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#281F1D"/><stop offset="100%" stop-color="#0D1218"/></linearGradient>
     <radialGradient id="rim-ms" cx="76%" cy="24%" r="58%"><stop offset="0%" stop-color="#F16A6F" stop-opacity="0.3"/><stop offset="100%" stop-color="#0D1218" stop-opacity="0"/></radialGradient>
     <linearGradient id="skin-ms" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E7C9AE"/><stop offset="70%" stop-color="#C2997A"/><stop offset="100%" stop-color="#8C654B"/></linearGradient>
+    <clipPath id="clip-oct-ms"><polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28"/></clipPath>
   </defs>
   <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
-  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#bg-ms)" stroke="#F2B94B" stroke-width="1.2" stroke-dasharray="7 4"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#bg-ms)"/>
   <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#rim-ms)"/>
-  <path d="M16,116 L24,80 L48,74 L64,84 L80,74 L104,80 L112,116 Z" fill="#2B3844" stroke="#E8E4DA" stroke-width="1.8"/>
-  <polygon points="20,86 44,76 46,96 22,104" fill="#D9822B" stroke="#F2B94B" stroke-width="1.6"/>
-  <polygon points="108,86 84,76 82,96 106,104" fill="#D9822B" stroke="#F2B94B" stroke-width="1.6"/>
-  <rect x="55" y="64" width="18" height="16" fill="#A67E62" stroke="#0B0F14" stroke-width="1.3"/>
-  <path d="M46,40 Q46,24 64,23 Q82,24 82,40 Q81,60 72,69 L56,69 Q47,60 46,40 Z" fill="url(#skin-ms)" stroke="#0B0F14" stroke-width="1.8"/>
-  <path d="M45,42 Q44,21 64,17 Q84,21 83,42 Q76,30 64,29 Q52,30 45,42 Z" fill="#201815" stroke="#B8C2CC" stroke-width="1.1"/>
-  <line x1="51" y1="45" x2="60" y2="46" stroke="#10161B" stroke-width="2.6" stroke-linecap="round"/>
-  <line x1="68" y1="46" x2="77" y2="45" stroke="#10161B" stroke-width="2.6" stroke-linecap="round"/>
-  <circle cx="56" cy="49.5" r="1.8" fill="#10161B"/><circle cx="72" cy="49.5" r="1.8" fill="#10161B"/>
-  <line x1="71" y1="36" x2="75" y2="54" stroke="#F16A6F" stroke-width="1.8" stroke-linecap="round"/>
-  <line x1="58" y1="60" x2="70" y2="60" stroke="#5A392C" stroke-width="2.1" stroke-linecap="round"/>
-  <polyline points="52,102 64,92 76,102" fill="none" stroke="#F2B94B" stroke-width="2.6"/>
+  <g clip-path="url(#clip-oct-ms)">
+    <path d="M14.74,124 L24,80 L48,74 L64,84 L80,74 L104,80 L113.26,124 Z" fill="#2B3844" stroke="#E8E4DA" stroke-width="1.8"/>
+    <polygon points="20,86 44,76 46,96 22,104" fill="#D9822B" stroke="#F2B94B" stroke-width="1.6"/>
+    <polygon points="108,86 84,76 82,96 106,104" fill="#D9822B" stroke="#F2B94B" stroke-width="1.6"/>
+    <rect x="55" y="64" width="18" height="16" fill="#A67E62" stroke="#0B0F14" stroke-width="1.3"/>
+    <path d="M46,40 Q46,24 64,23 Q82,24 82,40 Q81,60 72,69 L56,69 Q47,60 46,40 Z" fill="url(#skin-ms)" stroke="#0B0F14" stroke-width="1.8"/>
+    <path d="M45,42 Q44,21 64,17 Q84,21 83,42 Q76,30 64,29 Q52,30 45,42 Z" fill="#201815" stroke="#B8C2CC" stroke-width="1.1"/>
+    <line x1="51" y1="45" x2="60" y2="46" stroke="#10161B" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="68" y1="46" x2="77" y2="45" stroke="#10161B" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="56" cy="49.5" r="1.8" fill="#10161B"/><circle cx="72" cy="49.5" r="1.8" fill="#10161B"/>
+    <line x1="71" y1="36" x2="75" y2="54" stroke="#F16A6F" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="58" y1="60" x2="70" y2="60" stroke="#5A392C" stroke-width="2.1" stroke-linecap="round"/>
+    <polyline points="52,102 64,92 76,102" fill="none" stroke="#F2B94B" stroke-width="2.6"/>
+  </g>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="none" stroke="#F2B94B" stroke-width="1.2" stroke-dasharray="7 4"/>
 </svg>

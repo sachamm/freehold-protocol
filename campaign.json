@@ -2,13 +2,16 @@
   "schemaVersion": "0.2.0",
   "id": "freehold-protocol",
   "name": "Freehold Protocol",
-  "subtitle": "Freehold Compact Insurgency Campaign for Starcell Engine",
+  "subtitle": "Star System Insurgency Scenarios for Starcell Engine",
   "version": "0.2.0",
   "engineVersion": ">=0.2.0-alpha.1 <1.0.0",
   "license": "MIT",
   "description": "Three worlds hang in the balance. Lead the Freehold Compact into the dockyards of Kestrel Reach, or command the Directorate forces hunting them.",
   "defaultPlayerRole": "insurgent",
-  "playableRoles": ["insurgent", "hegemony"],
+  "playableRoles": [
+    "insurgent",
+    "hegemony"
+  ],
   "paths": {
     "galaxy": "data/galaxy",
     "factions": "data/factions",

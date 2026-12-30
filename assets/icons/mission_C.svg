@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Civic Coup Mission Icon">
-  <title>Mission C: Civic Coup</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Civic Coup or Regime Purge Mission Icon">
+  <title>Mission C: Civic Coup / Regime Purge</title>
   <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
-  <!-- Regime crown overturned by reversal arcs -->
   <polygon points="9,20 11,12 16,16 21,12 23,20" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.25" stroke-linejoin="miter"/>
   <path d="M7,12 A10,10 0 0,1 24,9" fill="none" stroke="#E09F3E" stroke-width="1.75" stroke-linecap="round"/>
   <polygon points="26,10 21,7 22,12" fill="#E09F3E"/>

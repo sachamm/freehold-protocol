@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Extract Detainees Mission Icon">
-  <title>Mission F: Extract Detainees</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Extract Detainees or Recover Officers Mission Icon">
+  <title>Mission F: Extract Detainees / Recover Officers</title>
   <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
-  <!-- Broken shackle links + extraction arrow -->
   <path d="M7,19 A4,4 0 0,1 13,15" fill="none" stroke="#EDF2F5" stroke-width="2" stroke-linecap="round"/>
   <path d="M25,19 A4,4 0 0,0 19,15" fill="none" stroke="#EDF2F5" stroke-width="2" stroke-linecap="round"/>
   <line x1="7" y1="22" x2="13" y2="22" stroke="#B8C2CC" stroke-width="2" stroke-linecap="round"/>

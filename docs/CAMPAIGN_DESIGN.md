@@ -1,31 +1,28 @@
-# Campaign Design — Freehold Protocol
+# Campaign Design — Freehold Protocol (Star System Edition)
 
 ## Core Premise & Player Perspective
 
-**Freehold Protocol** is designed primarily around the **Insurgent / Freehold Compact** experience (`defaultPlayerRole: "insurgent"`), pitting a human Freehold commander against Starcell Engine's **Hegemony / Sovereign Directorate AI**.
+**Freehold Protocol** is designed primarily around the **Insurgent / Freehold Compact** experience (`defaultPlayerRole: "insurgent"`), pitting a human Freehold commander against Starcell Engine's **Hegemony / Sovereign Directorate AI** across the three worlds of **Kestrel Reach** (`sys_kestrel_reach`).
 
-You start outgunned, scattered, and operating from the shadows:
-- Protect and relocate your **hidden Command Cell (HQ)** as Directorate patrol sweeps tighten.
+You start outgunned and covert:
+- Slip past orbital **Planetary Defense Bases (PDBs)** aboard small courier transports.
 - Dispatch small teams of **named operatives** on high-stakes missions—diplomacy, intelligence gathering, sabotage, recruitment, and prison breaks.
-- Shift **planetary loyalties** from subjugated or neutral toward open rebellion and trigger star-faring polity cascades.
-- Survive orbital blockades, Planetary Defense Bases (PDBs), garrison sweeps, and counter-insurgency hunters until the Freehold Compact achieves a decisive political or military victory.
+- Shift **planetary loyalties** from loyal or neutral toward Unrest and spark open rebellions across three distinct worlds and nine environs.
+- Survive opposing searches, local populace encounters, fauna/sentry hazards, and Directorate reinforcements until the Compact reaches its VP threshold or secures an instant-control victory.
 
-*(Note: Because Starcell Engine treats both roles symmetrically, `playableRoles` declares both `insurgent` and `hegemony` for dual-side AI self-play, Arena balance testing, and PvP. A dedicated **Hegemony-focused sibling campaign**—with Sovereign Directorate narrative framing, briefings, and regime-centric scenarios—is seeded in [HEGEMONY_CAMPAIGN_SEED.md](HEGEMONY_CAMPAIGN_SEED.md) for a future companion repository.)*
+*(Note: Because Starcell Engine treats both roles symmetrically, `playableRoles` declares both `insurgent` and `hegemony` for dual-side AI self-play, Arena balance testing, and PvP. Multi-tier Province / Galactic expansion prototypes are archived separately on local branch `archive/full-3-tier-campaign`.)*
 
-## Locked Tiered Scenario Ladder
+## Star System Scenario Lineup
 
-Per [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) §2.2, *Freehold Protocol* ships with three escalating scenarios locked to Starcell Engine's three mechanical tiers:
+All three playable scenarios share **1 active star system (`sys_kestrel_reach`)**, **3 planets** (`pln_kestrel_prime`, `pln_verdigris`, `pln_thalassa_iv`), **9 environs** spanning all 6 terrain specializations mapped to `urban` | `wild` | `special` action sections (`fire` → `special`), the 30-card Action Deck, 19 Star System mission definitions, 24 possessions, 8 transports, 12 characters, and 15 unit templates (`tier: "star_system"`, `hqMode` disabled):
 
-1. **Scenario 1 — "First Spark" (`star_system`, Tier 1, `hqMode: "disabled"`):**
-   - Authored inside the 5-system **Kestrel Marches** border sector as lore background geography; **plays on 1 active star system (`sys_kestrel_reach`) with exactly 3 active planets** (`pln_kestrel_prime`, `pln_verdigris`, `pln_thalassa_iv`).
-   - Covers all 6 terrain specializations mapped to `urban` | `wild` | `special` environs, initial PDB levels/postures, loyalty tracks, local populace profiles, unique fauna, and Tier 1 covert missions.
-   - Ideal for learning covert operations, planetary environs, opposing search sweeps, and verifying early engine milestones.
-2. **Scenario 2 — "Rim Corridor" (`province`, Tier 2, `hqMode: "relocatable_extension"`):**
-   - **1 full regional province (`prov_rim_corridor`, 12 star systems)** including `sys_kestrel_reach`, the provincial capital (`pln_vanguard_station`), inter-system hyperjump corridors, star-faring polities (`pol_velari`, `pol_korran`), regional sovereigns, orbital interception, and mid-scale fleet actions.
-   - Uses full Tier 2 Province mechanics **plus** the opt-in `relocatable_extension` Hidden HQ module.
-3. **Scenario 3 — "Freehold Protocol" (`galactic`, Tier 3, `hqMode: "relocatable_extension"` default & `"fixed_baseline"` classic preset):**
-   - **Full 4-province, 32-system galactic map** (`prov_core_meridian`, `prov_rim_corridor`, `prov_iron_veil`, `prov_drift_expanse`), complete 20-operative Freehold and 14-commander Directorate rosters, 6 regional sovereigns, 10 planetary secret archetypes, Galactic Events, Strategic Assignments, taxation/maintenance, and long-horizon victory conditions.
+1. **First Spark (`scn_first_spark.json`)** — Introductory 6-turn early uprising (`recommendedTutorial: true`, PDBs 1/0/0 Up, loyalties 0/−1/+1, 6 VP threshold; instant victory for controlling 2 worlds). Each world entering rebellion queues 1 Directorate Patrol Corvette.
+2. **Kestrel Flashpoint (`scn_kestrel_flashpoint.json`)** — Escalated 7-turn late uprising with Verdigris already under Compact control (Level 1 Up), Kestrel Prime fortified to Level 2 Up, Thalassa IV at Level 0 Up, scheduled Directorate Line Regiment reinforcements on turns 2/4/6 (replaced by a Patrol Corvette if a base is repaired on that even turn), and a 17 VP threshold (instant victory for Kestrel Prime plus 1 other world).
+3. **First Spark (Classic) (`scn_first_spark_classic.json`)** — Hard Classic-Format Challenge preset featuring 3 Compact operatives aboard *Salt Needle*, zero starting gear, elite Directorate officer *Captain Drake* plus *Agent Ruth*, PDBs 2/1/0 Up, loyalties 0/+1/+2, Line Regiment rebellion reinforcements, and a 12 VP threshold (with instant control of any single world as the primary Compact victory route).
 
-## Future Hegemony Campaign Compatibility
+## Repository Boundary & Verification
 
-All faction, galaxy, unit, possession, and character definitions in `docs/LORE_BIBLE.md` and `data/` are kept structurally clean and role-symmetric so the future **Hegemony-focused sibling campaign** (`defaultPlayerRole: "hegemony"`) can reuse the shared universe from the Sovereign Directorate's vantage point on the exact same Starcell Engine data contract. See [HEGEMONY_CAMPAIGN_SEED.md](HEGEMONY_CAMPAIGN_SEED.md).
+Per Approach #3 ([CLEAN_ROOM_AND_LEGAL.md](CLEAN_ROOM_AND_LEGAL.md)), this repository holds strictly declarative JSON (`campaign.json`, `data/**`, `tests/balance/*.json`), original prose (`docs/**`), and sanitized media (`assets/**` + `assets/SOURCES.md`) with zero executable JS/TS code. CI pins `starcell-engine` via `starcell-engine.lock.json` and runs:
+- Repository boundary check (zero `.js/.ts/.mjs/.cjs/.mts/.cts` files)
+- `validate-campaign.js`, `check-clean-room.js --mode campaign`, `sanitize-svg.js`, `check-provenance.js` (1:1 bijection; `--check-orphans` deferred for the 28 convention-loaded UI/terrain/status/encounter/fallback SVGs), and `check-deck-balance.js`
+- `smoke-tiers.js --seeds 5` across all 3 Star System scenarios

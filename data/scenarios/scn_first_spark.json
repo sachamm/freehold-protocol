@@ -3,15 +3,15 @@
     {
       "id": "scn_first_spark",
       "name": "First Spark",
-      "description": "The Directorate holds all three worlds. The Compact must slip in from space, build support and spark its first uprising.",
+      "description": "The Directorate holds all three worlds. The Compact must slip in from space, build support, and spark its first uprising.",
       "difficultyLabel": "Introductory · Tutorial Recommended",
       "recommendedTutorial": true,
-      "estimatedMinutes": "20–35 min",
+      "estimatedMinutes": "30–50 min",
       "briefing": {
-        "summary": "At Dockyard Nine, the night shift has stopped loading Directorate freighters. A list of demands is circulating on Verdigris. Five Compact operatives wait above the customs cordon for a signal to come down.",
-        "insurgentObjective": "Win with at least 8 VP at the end of turn 6, or control all three worlds for an instant victory. A rebellion on a world at Unrest (−2) is one route to VP.",
-        "hegemonyObjective": "Keep the Compact below 8 VP at the end of turn 6. Capture or eliminate every Compact operative outside the reserves for an instant victory.",
-        "historicalNote": "Charter Signal 01 — The Kestrel Reach Incident marked the opening flash of the Rim Corridor insurgency."
+        "summary": "Dockyard Nine has gone dark on Kestrel Prime, and the night shift refuses to clear Directorate ore barges. Beyond its customs cordon in Kestrel Reach, Verdigris simmers in dissent while Thalassa IV stays loyal to the regime. Five Freehold Compact operatives wait in high orbit aboard three couriers, carrying starting contraband to ignite the first uprising. Three Directorate commanders anchor the planetary garrisons and orbital Defense Bases—Level 1 Up on Kestrel Prime, Level 0 Up on Verdigris and Thalassa IV. Each world entering open rebellion queues one Directorate Patrol Corvette for the Directorate's next movement phase.",
+        "insurgentObjective": "Score at least 6 VP at the end of turn 6, or control any two worlds simultaneously for an instant victory. One Compact-controlled world yields +9 VP; a world in rebellion yields +6 VP; a world at Unrest (−2) not in rebellion yields +3 VP; and Patriotic (+2) worlds subtract 2 VP each. Directorate officers killed/captured (+1/+2 VP), Compact operatives lost (−1/−2 VP), and the Intelligence objective (±1 VP) also adjust the total.",
+        "hegemonyObjective": "Hold the Compact below 6 VP at the end of turn 6. For an instant victory, keep all three worlds under Directorate control and capture or eliminate every active Compact operative outside the reserves. Patriotic (+2) worlds reduce Compact VP by 2 each, and Directorate Intelligence or captures further reduce the score.",
+        "historicalNote": "Charter Signal 01 — The Kestrel Reach Incident marked the opening flash of the Freehold Compact uprising."
       },
       "setupMode": "early_uprising",
       "ruleset": {
@@ -38,47 +38,56 @@
         }
       },
       "turnLimit": 6,
-      "activeSystemIds": ["sys_kestrel_reach"],
+      "activeSystemIds": [
+        "sys_kestrel_reach"
+      ],
       "reserveOperativeIds": [
+        "op_bren_kalloway",
         "op_dax_morr",
-        "op_sera_kade",
-        "cmd_helena_drake",
+        "cmd_marcus_halden",
         "cmd_cassian_ruth"
       ],
       "startingForces": {
         "hegemony": {
           "units": [
-            { "unitTemplateId": "unit_heg_militia", "count": 4 },
-            { "unitTemplateId": "unit_heg_patrol_corvette", "count": 2 },
-            { "unitTemplateId": "unit_heg_line_regiment", "count": 1 }
+            {
+              "unitTemplateId": "unit_heg_militia",
+              "count": 4
+            },
+            {
+              "unitTemplateId": "unit_heg_patrol_corvette",
+              "count": 2
+            },
+            {
+              "unitTemplateId": "unit_heg_line_regiment",
+              "count": 1
+            }
           ],
           "operativeIds": [
-            "cmd_marcus_halden",
             "cmd_veronica_kess",
+            "cmd_helena_drake",
             "cmd_aldrich_vorn"
           ],
           "transportIds": [
-            "trp_dir_inquisitor_yacht",
-            "trp_dir_pool_shuttle"
+            "trp_dir_inquisitor_yacht"
           ]
         },
         "insurgent": {
-          "units": [
-            { "unitTemplateId": "unit_ins_frontier_rangers", "count": 1 }
-          ],
+          "units": [],
           "operativeIds": [
             "op_talia_voss",
-            "op_bren_kalloway",
             "op_mira_solen",
-            "op_corin_hale",
-            "op_vesper_lin"
+            "op_vesper_lin",
+            "op_sera_kade",
+            "op_corin_hale"
           ],
           "transportIds": [
             "trp_glass_wren",
-            "trp_cinder_dart"
+            "trp_salt_needle",
+            "trp_velar_kite"
           ],
           "possessionIds": [
-            "pos_arc_carbine",
+            "pos_flash_charge",
             "pos_pdb_spoof_beacon",
             "pos_holo_signet",
             "pos_med_nanokit"
@@ -98,7 +107,7 @@
         }
       ],
       "victorySchedule": {
-        "vpThreshold": 8,
+        "vpThreshold": 6,
         "insurgentControlledPlanet": 9,
         "rebellionPlanet": 6,
         "unrestNonRebellionPlanet": 3,
@@ -112,13 +121,24 @@
       },
       "instantVictory": {
         "insurgent": {
-          "kind": "all_planets_controlled",
-          "role": "insurgent"
+          "kind": "controlled_planet_count",
+          "role": "insurgent",
+          "op": "gte",
+          "count": 2
         },
         "hegemony": {
-          "kind": "min_operatives_neutralized",
-          "targetRole": "insurgent",
-          "count": "all"
+          "kind": "all_of",
+          "predicates": [
+            {
+              "kind": "all_planets_controlled",
+              "role": "hegemony"
+            },
+            {
+              "kind": "min_operatives_neutralized",
+              "targetRole": "insurgent",
+              "count": "all"
+            }
+          ]
         }
       },
       "assetRefs": {

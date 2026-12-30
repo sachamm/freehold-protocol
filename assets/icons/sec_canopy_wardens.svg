@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Canopy Wardens Secret Icon">
-  <title>Planetary Secret: Canopy Wardens</title>
-  <circle cx="16" cy="16" r="14" fill="#0B0F14" stroke="#4CC38A" stroke-width="1.75"/>
-  <!-- Layered frontier leaf-shield & tracker spear -->
-  <path d="M16,6 Q24,12 22,22 L16,26 L10,22 Q8,12 16,6 Z" fill="#18212A" stroke="#4CC38A" stroke-width="1.75"/>
-  <line x1="16" y1="8" x2="16" y2="24" stroke="#EDF2F5" stroke-width="1.75"/>
-  <line x1="16" y1="14" x2="20" y2="12" stroke="#F2B94B" stroke-width="1.5"/>
-  <line x1="16" y1="18" x2="12" y2="16" stroke="#F2B94B" stroke-width="1.5"/>
-</svg>

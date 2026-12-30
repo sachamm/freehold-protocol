@@ -1,25 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Freehold Protocol Star System Key Art">
   <title>Freehold Protocol — Star System Edition Key Art</title>
+  <desc>Widescreen orbital diorama of the Kestrel Reach star system showing Kestrel Prime, Verdigris, Thalassa IV, the courier Glass Wren, and a Directorate searchlight reticle.</desc>
   <defs>
     <linearGradient id="bg-space" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#070A0F"/>
       <stop offset="48%" stop-color="#0D1622"/>
       <stop offset="100%" stop-color="#171219"/>
     </linearGradient>
-    <radialGradient id="nebula-amber" cx="28%" cy="42%" r="48%">
-      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0.30"/>
-      <stop offset="35%" stop-color="#D9822B" stop-opacity="0.16"/>
+    <radialGradient id="nebula-amber" cx="58%" cy="30%" r="46%">
+      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0.32"/>
+      <stop offset="38%" stop-color="#D9822B" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="nebula-crimson" cx="78%" cy="32%" r="42%">
-      <stop offset="0%" stop-color="#9E2A2B" stop-opacity="0.26"/>
-      <stop offset="45%" stop-color="#74B4FF" stop-opacity="0.09"/>
+    <radialGradient id="nebula-crimson" cx="84%" cy="28%" r="40%">
+      <stop offset="0%" stop-color="#9E2A2B" stop-opacity="0.24"/>
+      <stop offset="45%" stop-color="#74B4FF" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="star-core" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#FFF7E2"/>
       <stop offset="18%" stop-color="#F2B94B"/>
-      <stop offset="48%" stop-color="#D9822B" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#D9822B" stop-opacity="0.70"/>
       <stop offset="100%" stop-color="#D9822B" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="planet-kestrel" x1="0.15" y1="0.1" x2="0.88" y2="0.92">
@@ -28,16 +29,29 @@
       <stop offset="82%" stop-color="#0E151E"/>
       <stop offset="100%" stop-color="#080C12"/>
     </linearGradient>
-    <linearGradient id="planet-rim" x1="0" y1="0" x2="1" y2="0.4">
-      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0.95"/>
+    <linearGradient id="planet-rim" gradientUnits="userSpaceOnUse" x1="-436" y1="-88" x2="268" y2="-355">
+      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#F2B94B" stop-opacity="0.95"/>
       <stop offset="60%" stop-color="#74B4FF" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="#74B4FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="planet-rim-outer" gradientUnits="userSpaceOnUse" x1="-420" y1="-130" x2="312" y2="-318">
+      <stop offset="0%" stop-color="#3FA7D6" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#3FA7D6" stop-opacity="0.32"/>
+      <stop offset="86%" stop-color="#3FA7D6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3FA7D6" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="verdigris-sphere" x1="0.2" y1="0.15" x2="0.9" y2="0.9">
       <stop offset="0%" stop-color="#4CC38A"/>
       <stop offset="38%" stop-color="#1E5242"/>
       <stop offset="86%" stop-color="#0B1918"/>
       <stop offset="100%" stop-color="#070C0E"/>
+    </linearGradient>
+    <linearGradient id="thalassa-sphere" x1="0.2" y1="0.15" x2="0.9" y2="0.9">
+      <stop offset="0%" stop-color="#74B4FF"/>
+      <stop offset="42%" stop-color="#23577A"/>
+      <stop offset="88%" stop-color="#0B1A26"/>
+      <stop offset="100%" stop-color="#070C12"/>
     </linearGradient>
     <linearGradient id="ship-hull" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#EDF2F5"/>
@@ -55,11 +69,16 @@
     </linearGradient>
     <linearGradient id="vignette-bottom" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#070A0F" stop-opacity="0"/>
-      <stop offset="68%" stop-color="#070A0F" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#070A0F" stop-opacity="0"/>
+      <stop offset="78%" stop-color="#070A0F" stop-opacity="0.52"/>
       <stop offset="100%" stop-color="#070A0F" stop-opacity="0.92"/>
     </linearGradient>
+    <clipPath id="tka-canvas">
+      <rect x="0" y="0" width="1600" height="900"/>
+    </clipPath>
   </defs>
 
+  <g clip-path="url(#tka-canvas)">
   <rect width="1600" height="900" fill="url(#bg-space)"/>
   <rect width="1600" height="900" fill="url(#nebula-amber)"/>
   <rect width="1600" height="900" fill="url(#nebula-crimson)"/>
@@ -69,66 +88,54 @@
     <circle cx="94" cy="82" r="1.4" opacity="0.6"/><circle cx="188" cy="146" r="1" opacity="0.45"/>
     <circle cx="272" cy="64" r="1.8" opacity="0.8"/><circle cx="430" cy="128" r="1.1" opacity="0.5"/>
     <circle cx="518" cy="58" r="1.5" opacity="0.7"/><circle cx="642" cy="172" r="1" opacity="0.4"/>
-    <circle cx="744" cy="94" r="1.6" opacity="0.65"/><circle cx="888" cy="136" r="1.2" opacity="0.5"/>
-    <circle cx="1012" cy="72" r="1.9" opacity="0.82"/><circle cx="1142" cy="122" r="1.1" opacity="0.45"/>
-    <circle cx="1276" cy="84" r="1.5" opacity="0.72"/><circle cx="1398" cy="164" r="1.2" opacity="0.55"/>
-    <circle cx="1512" cy="92" r="1.6" opacity="0.75"/><circle cx="144" cy="312" r="1.1" opacity="0.4"/>
-    <circle cx="64" cy="492" r="1.5" opacity="0.62"/><circle cx="218" cy="614" r="1.2" opacity="0.5"/>
-    <circle cx="96" cy="744" r="1.7" opacity="0.7"/><circle cx="328" cy="788" r="1.1" opacity="0.4"/>
-    <circle cx="624" cy="682" r="1.3" opacity="0.45"/><circle cx="804" cy="792" r="1.6" opacity="0.65"/>
-    <circle cx="1448" cy="432" r="1.4" opacity="0.58"/><circle cx="1534" cy="594" r="1.2" opacity="0.48"/>
-    <circle cx="1386" cy="762" r="1.7" opacity="0.72"/><circle cx="1212" cy="816" r="1.1" opacity="0.42"/>
+    <circle cx="744" cy="94" r="1.6" opacity="0.65"/><circle cx="1048" cy="116" r="1.2" opacity="0.5"/>
+    <circle cx="1142" cy="72" r="1.9" opacity="0.82"/><circle cx="1276" cy="84" r="1.5" opacity="0.72"/>
+    <circle cx="1398" cy="164" r="1.2" opacity="0.55"/><circle cx="1512" cy="92" r="1.6" opacity="0.75"/>
+    <circle cx="144" cy="312" r="1.1" opacity="0.4"/><circle cx="64" cy="492" r="1.5" opacity="0.62"/>
+    <circle cx="218" cy="614" r="1.2" opacity="0.5"/><circle cx="96" cy="744" r="1.7" opacity="0.7"/>
+    <circle cx="328" cy="788" r="1.1" opacity="0.4"/><circle cx="624" cy="682" r="1.3" opacity="0.45"/>
+    <circle cx="804" cy="792" r="1.6" opacity="0.65"/><circle cx="1448" cy="432" r="1.4" opacity="0.58"/>
+    <circle cx="1534" cy="594" r="1.2" opacity="0.48"/><circle cx="1386" cy="762" r="1.7" opacity="0.72"/>
   </g>
 
-  <!-- Astrometric chart grid & orbital curves -->
+  <!-- Astrometric chart grid & orbital curves centered on Kestrel Star (905, 250) -->
   <g fill="none" stroke="#3FA7D6" stroke-opacity="0.24">
-    <ellipse cx="440" cy="390" rx="340" ry="118" transform="rotate(-11 440 390)" stroke-width="1.5" stroke-dasharray="8 6"/>
-    <ellipse cx="440" cy="390" rx="560" ry="198" transform="rotate(-11 440 390)" stroke-width="1.4" stroke-dasharray="10 8"/>
-    <ellipse cx="440" cy="390" rx="790" ry="282" transform="rotate(-11 440 390)" stroke-width="1.2" stroke-dasharray="5 9"/>
+    <ellipse cx="905" cy="250" rx="280" ry="96" transform="rotate(-10 905 250)" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <ellipse cx="905" cy="250" rx="490" ry="168" transform="rotate(-10 905 250)" stroke-width="1.4" stroke-dasharray="10 8"/>
+    <ellipse cx="905" cy="250" rx="710" ry="244" transform="rotate(-10 905 250)" stroke-width="1.2" stroke-dasharray="5 9"/>
   </g>
   <g stroke="#B8C2CC" stroke-opacity="0.10" stroke-width="1">
-    <line x1="0" y1="390" x2="1600" y2="390" stroke-dasharray="4 10"/>
-    <line x1="440" y1="0" x2="440" y2="900" stroke-dasharray="4 10"/>
-    <circle cx="1160" cy="276" r="248" fill="none" stroke="#74B4FF" stroke-opacity="0.18" stroke-dasharray="14 8"/>
+    <line x1="0" y1="250" x2="1600" y2="250" stroke-dasharray="4 10"/>
+    <line x1="905" y1="0" x2="905" y2="900" stroke-dasharray="4 10"/>
   </g>
 
-  <!-- Radiant Kestrel Star -->
-  <circle cx="440" cy="390" r="270" fill="url(#star-core)"/>
-  <circle cx="440" cy="390" r="76" fill="#F2B94B" fill-opacity="0.92"/>
-  <circle cx="440" cy="390" r="44" fill="#FFF7E2"/>
-  <line x1="300" y1="390" x2="580" y2="390" stroke="#FFF2C6" stroke-width="1.5" stroke-opacity="0.42"/>
-  <line x1="440" y1="250" x2="440" y2="530" stroke="#FFF2C6" stroke-width="1.5" stroke-opacity="0.34"/>
+  <!-- Radiant Kestrel Star positioned clear of the left home-screen menu -->
+  <circle cx="905" cy="250" r="240" fill="url(#star-core)"/>
+  <circle cx="905" cy="250" r="66" fill="#F2B94B" fill-opacity="0.92"/>
+  <circle cx="905" cy="250" r="38" fill="#FFF7E2"/>
+  <line x1="775" y1="250" x2="1035" y2="250" stroke="#FFF2C6" stroke-width="1.5" stroke-opacity="0.42"/>
+  <line x1="905" y1="120" x2="905" y2="380" stroke="#FFF2C6" stroke-width="1.5" stroke-opacity="0.34"/>
 
-  <!-- Distant Verdigris Moon -->
-  <g transform="translate(838, 224)">
-    <circle r="48" fill="url(#verdigris-sphere)" stroke="#4CC38A" stroke-opacity="0.45" stroke-width="1.5"/>
-    <path d="M-38,-22 A48,48 0 0,0 -26,40" fill="none" stroke="#F2B94B" stroke-width="2" stroke-opacity="0.55"/>
-    <path d="M-12,-28 Q16,-16 28,8 Q8,22 -18,16 Z" fill="#4CC38A" fill-opacity="0.22"/>
+  <!-- Planet Verdigris on Orbit 1 (-10 deg ellipse rx=280, ry=96 at t=-20 deg) -->
+  <g transform="translate(1154, 170)">
+    <circle r="44" fill="url(#verdigris-sphere)" stroke="#4CC38A" stroke-opacity="0.5" stroke-width="1.5"/>
+    <path d="M-34,-20 A44,44 0 0,0 -22,36" fill="none" stroke="#F2B94B" stroke-width="2" stroke-opacity="0.6"/>
+    <path d="M-10,-26 Q14,-14 26,8 Q8,20 -16,14 Z" fill="#4CC38A" fill-opacity="0.24"/>
   </g>
 
-  <!-- Directorate orbital reticle and searchlight cone -->
-  <g transform="translate(1152, 232)">
-    <polygon points="0,0 -290,260 -150,330" fill="url(#reticle-sweep)"/>
-    <circle r="38" fill="none" stroke="#9E2A2B" stroke-width="3"/>
-    <circle r="38" fill="none" stroke="#EDF2F5" stroke-width="1.2" stroke-dasharray="10 6"/>
-    <line x1="-54" y1="0" x2="-22" y2="0" stroke="#74B4FF" stroke-width="2"/>
-    <line x1="22" y1="0" x2="54" y2="0" stroke="#74B4FF" stroke-width="2"/>
-    <line x1="0" y1="-54" x2="0" y2="-22" stroke="#74B4FF" stroke-width="2"/>
-    <line x1="0" y1="22" x2="0" y2="54" stroke="#74B4FF" stroke-width="2"/>
-    <!-- Patrol corvette silhouette -->
-    <polygon points="-28,6 28,6 18,-10 -8,-10 -22,0" fill="#2E3A46" stroke="#74B4FF" stroke-width="1.75"/>
-    <rect x="-12" y="-14" width="14" height="5" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1"/>
+  <!-- Planet Thalassa IV on Orbit 2 (-10 deg ellipse rx=490, ry=168 at t=+30 deg) -->
+  <g transform="translate(1345, 253)">
+    <circle r="34" fill="url(#thalassa-sphere)" stroke="#74B4FF" stroke-opacity="0.55" stroke-width="1.4"/>
+    <path d="M-26,-10 Q0,-22 24,-6 Q2,6 -26,-10 Z" fill="#3FA7D6" fill-opacity="0.28"/>
+    <circle cx="-10" cy="8" r="2" fill="#F2B94B" opacity="0.85"/>
+    <circle cx="8" cy="12" r="1.5" fill="#74B4FF" opacity="0.9"/>
   </g>
 
   <!-- Hero Planet: Kestrel Prime Arc Horizon -->
-  <g transform="translate(1150, 745)">
+  <g transform="translate(1150, 760)">
     <circle r="445" fill="url(#planet-kestrel)"/>
-    <!-- Atmospheric rim arc -->
     <path d="M-436,-88 A445,445 0 0,1 268,-355" fill="none" stroke="url(#planet-rim)" stroke-width="6"/>
-    <path d="M-420,-130 A445,445 0 0,1 312,-318" fill="none" stroke="#3FA7D6" stroke-opacity="0.32" stroke-width="1.5"/>
-    <!-- Orbital tether & arcology city lights -->
-    <line x1="-185" y1="-404" x2="-242" y2="-528" stroke="#C29B57" stroke-width="2" stroke-opacity="0.72"/>
-    <circle cx="-242" cy="-528" r="6" fill="#0B0F14" stroke="#F2B94B" stroke-width="2"/>
+    <path d="M-420,-130 A445,445 0 0,1 312,-318" fill="none" stroke="url(#planet-rim-outer)" stroke-width="1.5"/>
     <g fill="#F2B94B" opacity="0.78">
       <rect x="-252" y="-338" width="16" height="3" rx="1"/>
       <rect x="-226" y="-344" width="24" height="3" rx="1"/>
@@ -147,8 +154,21 @@
     </g>
   </g>
 
+  <!-- Directorate orbital reticle and searchlight cone in clear sky (above Kestrel Prime horizon) -->
+  <g transform="translate(1480, 315)">
+    <polygon points="0,0 -360,120 -260,210" fill="url(#reticle-sweep)"/>
+    <circle r="38" fill="none" stroke="#F16A6F" stroke-width="2.6"/>
+    <circle r="38" fill="none" stroke="#EDF2F5" stroke-width="1.2" stroke-dasharray="10 6"/>
+    <line x1="-54" y1="0" x2="-22" y2="0" stroke="#74B4FF" stroke-width="2"/>
+    <line x1="22" y1="0" x2="54" y2="0" stroke="#74B4FF" stroke-width="2"/>
+    <line x1="0" y1="-54" x2="0" y2="-22" stroke="#74B4FF" stroke-width="2"/>
+    <line x1="0" y1="22" x2="0" y2="54" stroke="#74B4FF" stroke-width="2"/>
+    <polygon points="-28,6 28,6 18,-10 -8,-10 -22,0" fill="#2E3A46" stroke="#74B4FF" stroke-width="1.75"/>
+    <rect x="-12" y="-14" width="14" height="5" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1"/>
+  </g>
+
   <!-- Courier ship Glass Wren banking past the horizon -->
-  <g transform="translate(744, 488) rotate(-14)">
+  <g transform="translate(768, 520) rotate(-14)">
     <polygon points="-24,6 -210,20 -204,2" fill="url(#engine-plume)" opacity="0.9"/>
     <polygon points="-24,-4 -165,-10 -160,-22" fill="url(#engine-plume)" opacity="0.65"/>
     <polygon points="-46,-16 68,2 108,10 62,18 -40,14 -62,0" fill="url(#ship-hull)" stroke="#0B0F14" stroke-width="2"/>
@@ -169,5 +189,6 @@
     <path d="M28,826 V872 H74"/>
     <path d="M1526,872 H1572 V826"/>
     <line x1="28" y1="848" x2="1572" y2="848" stroke-opacity="0.16" stroke-dasharray="4 6"/>
+  </g>
   </g>
 </svg>
