@@ -42,7 +42,7 @@
   </g>
   <!-- Skyline Arcology Spires, Dockyard Nine gantry & idle unlit freighter -->
   <g fill="#0E151E" stroke="#334658" stroke-width="1.5">
-    <rect x="0" y="330" width="960" height="90"/>
+    <rect x="-2" y="330" width="964" height="92"/>
     <polygon points="40,330 62,202 112,202 134,330"/>
     <polygon points="158,330 168,248 216,248 226,330"/>
     <polygon points="242,330 251,178 261,178 270,330"/>

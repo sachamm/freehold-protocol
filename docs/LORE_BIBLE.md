@@ -25,7 +25,7 @@
 | **Rebellion Coral** | Political state alert | `#F16A6F` | Active rebellion badges on dark surfaces |
 
 ### 1.3 Naming & Canonical ID Conventions
-- **Canonical IDs:** Lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across canonical entity definitions, with domain prefixes (`sys_`, `pln_`, `env_`, `op_`, `cmd_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `mis_`, `scn_`, `trait_`, `mode_`, `reinf_`, `orb_`, `fp_act_`, `fp_ev_`). *(Exceptions: shared Action Deck event keys `fp_ev_*` may be reused across multiple cards, mission choice IDs are locally scoped to their mission definition, and `detected_enemy_search` is an engine-reserved event tag.)*
+- **Canonical IDs:** Lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across canonical entity definitions, with domain prefixes (`sys_`, `pln_`, `env_`, `op_`, `cmd_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `mis_`, `scn_`, `trait_`, `mode_`, `reinf_`, `orb_`, `fp_act_`, `fp_ev_`). *(Exceptions: shared Action Deck event keys `fp_ev_*` may be reused across multiple cards, choice option IDs in missions and Action Deck events such as `suppress_pdb_grid` and `disrupt_garrison_unit` are locally scoped, and `detected_enemy_search` is an engine-reserved event ID.)*
 - **Strict Originality:** Refer to the factions exclusively as **The Freehold Compact** (`insurgent`) and **The Sovereign Directorate** (`hegemony`).
 
 ---
@@ -148,7 +148,7 @@ All three Star System scenarios play on **Kestrel Reach** (`sys_kestrel_reach`) 
 | `pos_hushfield_emitter` | Hushfield Emitter | `object` | `repairable` | Flat +4 Hiding even when multiple searchers sweep you (breaks on 3–6 and returns to the pool). |
 | `pos_pdb_spoof_beacon` | PDB Spoof Beacon | `object` | `reusable` | Permanent: shifts opponent effective Defense Base level down by 1 during detection (Level 0 Up becomes Down), and grants +2 Hiding against military searches (no effect against operative searches). |
 | `pos_forged_transit_charter` | Forged Transit Charter | `object` | `expended_to_pool` | +2 Hiding against one enemy search; returns to the pool after use. |
-| `pos_cipher_key_matrix` | Cipher Key Matrix | `object` | `reusable` | Permanent +1 Intelligence on searches, Field Reconnaissance (I), and Targeted Elimination (A). |
+| `pos_cipher_key_matrix` | Cipher Key Matrix | `object` | `reusable` | Permanent +1 Hiding against enemy searches, and +1 bonus draw on Field Reconnaissance (I) and Targeted Elimination (A). |
 | `pos_med_nanokit` | Med-Nanokit | `object` | `repairable` | Heals all wounds in the owner's stack at the start of your turn (breaks on 6 and returns to the pool). |
 | `pos_field_rig_toolkit` | Field Rig Toolkit | `object` | `reusable` | Permanent +1 bonus draw on Cell Sabotage (S) missions. |
 | `pos_chameleon_cloak` | Chameleon Cloak | `object` | `reusable` | Permanent +1 Hiding against enemy searches in any environ. |

@@ -751,15 +751,25 @@
       "modes": [
         {
           "id": "mode_cipher_matrix_search",
-          "label": "Decryption Suite (+1 Intelligence on Searches)",
+          "label": "Decryption Suite (+1 Hiding against Enemy Searches)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "opponent",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "permanent"
           },
           "effects": [
             {
               "kind": "modify_stat",
-              "stat": "intelligence",
+              "stat": "hiding",
               "delta": 1,
               "appliesTo": "owner",
               "duration": "phase"
@@ -768,7 +778,7 @@
         },
         {
           "id": "mode_cipher_matrix_mission",
-          "label": "Decryption Suite (+1 Intelligence on A/I Missions)",
+          "label": "Decryption Suite (+1 Bonus Draw on A/I Missions)",
           "trigger": "on_declare_mission",
           "when": {
             "kind": "mission_code_in",
@@ -783,7 +793,7 @@
           "effects": [
             {
               "kind": "modify_stat",
-              "stat": "intelligence",
+              "stat": "mission_bonus_draws",
               "delta": 1,
               "missionCodeFilter": [
                 "A",
@@ -796,7 +806,7 @@
         }
       ],
       "description": "Hardware decryption suite accelerating intelligence synthesis.",
-      "tacticalHint": "Permanent +1 Intelligence on searches, Field Reconnaissance (I), and Targeted Elimination (A)."
+      "tacticalHint": "Permanent +1 Hiding against enemy searches, and +1 bonus draw on Field Reconnaissance (I) and Targeted Elimination (A)."
     },
     {
       "id": "pos_med_nanokit",

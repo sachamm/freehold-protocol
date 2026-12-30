@@ -18,7 +18,7 @@
           "id": "pln_kestrel_prime",
           "name": "Kestrel Prime",
           "description": "Civic heart of the sector, dominated by stacked arcology towers, busy freight gantries, and a fortified Directorate customs vault.",
-          "tacticalHint": "Its Defense Base starts Up at Level 1 in First Spark and Level 2 in Kestrel Flashpoint and First Spark (Classic). Sabotage flips the base Down to stop orbital detection and Defense Base fire, though a rebelling world flips to Compact control at Interphase only with its base Up and zero Directorate troops on the planet. The Compact can repair a Down base Up there on odd turns once those troops are gone.",
+          "tacticalHint": "Its Defense Base starts Up at Level 1 in First Spark and Level 2 in Kestrel Flashpoint and First Spark (Classic). Sabotage flips the base Down to stop orbital detection and Defense Base fire, though a rebelling world flips to Compact control at Interphase only with its base Up and zero Directorate troops on the planet. Once Directorate troops are gone, the Compact can repair a Down base back to Up on odd turns.",
           "earlyStart": 0,
           "lateStart": -1,
           "defaultPdbLevel": 1,

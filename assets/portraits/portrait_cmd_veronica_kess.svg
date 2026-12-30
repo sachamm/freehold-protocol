@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Inquisitor Kess">
   <title>Inquisitor Kess — Sovereign Directorate ISD Hunter</title>
-  <desc>Square dossier portrait of Inquisitor Kess with dark bobbed hair, crimson-lined high collar, and glowing crimson eyes beneath a crimson rank bar.</desc>
+  <desc>Square dossier portrait of Inquisitor Kess, Internal Security Directorate investigator with dark bobbed hair, a crimson collar panel, and coral eye dots beneath a crimson rank bar.</desc>
   <defs>
     <linearGradient id="bg-vk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#281820"/><stop offset="100%" stop-color="#0C1016"/></linearGradient>
     <radialGradient id="rim-vk" cx="76%" cy="28%" r="58%"><stop offset="0%" stop-color="#F16A6F" stop-opacity="0.3"/><stop offset="100%" stop-color="#0C1016" stop-opacity="0"/></radialGradient>
