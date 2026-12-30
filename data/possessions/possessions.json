@@ -291,6 +291,16 @@
           "id": "mode_needle_stealth",
           "label": "Low Profile (+1 Hiding)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "permanent"
           },
@@ -538,6 +548,16 @@
           "id": "mode_orbital_relay_sweep",
           "label": "Orbital Reconnaissance (Reveal Enemy Forces on Planet)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "breakdown",
             "failOn": [
@@ -588,6 +608,16 @@
           "id": "mode_hushfield_emitter_jam",
           "label": "Broad-Spectrum Hushfield (+4 Hiding against All Searchers)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "breakdown",
             "failOn": [
@@ -659,6 +689,16 @@
           "id": "mode_pdb_spoof_military_hide",
           "label": "Sweep Counter-Ping (+2 Hiding against Military Search)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "permanent"
           },
@@ -707,6 +747,16 @@
           "id": "mode_forged_charter_evade",
           "label": "Cleared Credentials (+2 Hiding against One Search)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "single_use",
             "returnToDeck": true
@@ -755,7 +805,7 @@
           "trigger": "on_search_attempt",
           "activationWindows": [
             {
-              "turn": "opponent",
+              "turn": "actor",
               "phase": "search"
             },
             {
@@ -805,7 +855,7 @@
           ]
         }
       ],
-      "description": "Hardware decryption suite accelerating intelligence synthesis.",
+      "description": "Hardware decryption suite masking operatives from enemy sweeps while accelerating field intelligence synthesis.",
       "tacticalHint": "Permanent +1 Hiding against enemy searches, and +1 bonus draw on Field Reconnaissance (I) and Targeted Elimination (A)."
     },
     {
@@ -940,6 +990,16 @@
           "id": "mode_chameleon_wild_hide",
           "label": "Adaptive Camouflage (+1 Hiding)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "permanent"
           },
@@ -1362,6 +1422,16 @@
           "id": "mode_pelagic_probe_hide",
           "label": "Sensor Masking (+2 Hiding, Breaks on 6)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "breakdown",
             "failOn": [
