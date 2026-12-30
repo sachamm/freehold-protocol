@@ -244,7 +244,7 @@
         }
       ],
       "description": "Single-use shaped charges ideal for snapping orbital defense relays.",
-      "tacticalHint": "+2 Cell Sabotage draws, or flip an opponent Defense Base Down once a mission-phase fight reaches round 2. Single use; returns to pool."
+      "tacticalHint": "+2 Cell Sabotage draws, or flip an opponent Defense Base Down once a mission-phase fight reaches round 2. Single use; returns to the pool."
     },
     {
       "id": "pos_needle_pistol",
@@ -750,9 +750,9 @@
       },
       "modes": [
         {
-          "id": "mode_cipher_matrix_intel",
-          "label": "Decryption Suite (+1 Intelligence)",
-          "trigger": "passive",
+          "id": "mode_cipher_matrix_search",
+          "label": "Decryption Suite (+1 Intelligence on Searches)",
+          "trigger": "on_search_attempt",
           "durability": {
             "kind": "permanent"
           },
@@ -762,13 +762,41 @@
               "stat": "intelligence",
               "delta": 1,
               "appliesTo": "owner",
-              "duration": "passive"
+              "duration": "phase"
+            }
+          ]
+        },
+        {
+          "id": "mode_cipher_matrix_mission",
+          "label": "Decryption Suite (+1 Intelligence on A/I Missions)",
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "A",
+              "I"
+            ]
+          },
+          "durability": {
+            "kind": "permanent"
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "intelligence",
+              "delta": 1,
+              "missionCodeFilter": [
+                "A",
+                "I"
+              ],
+              "appliesTo": "owner",
+              "duration": "phase"
             }
           ]
         }
       ],
       "description": "Hardware decryption suite accelerating intelligence synthesis.",
-      "tacticalHint": "Permanent +1 Intelligence."
+      "tacticalHint": "Permanent +1 Intelligence on searches, Field Reconnaissance (I), and Targeted Elimination (A)."
     },
     {
       "id": "pos_med_nanokit",
@@ -871,7 +899,7 @@
           ]
         }
       ],
-      "description": "Compact diagnostic patch kit for industrial and relay sabotage.",
+      "description": "Portable diagnostic patch kit for industrial and relay sabotage.",
       "tacticalHint": "Permanent +1 bonus draw on Cell Sabotage (S) missions."
     },
     {
@@ -1344,7 +1372,7 @@
           ]
         }
       ],
-      "description": "Compact recon probe spoofing local sweep sensors across every terrain.",
+      "description": "Miniature recon probe spoofing local sweep sensors across every terrain.",
       "tacticalHint": "+2 Hiding against enemy searches in any environ (breaks on 6 and returns to the pool). Uses a transport passenger seat; adds no hiding penalty."
     }
   ],

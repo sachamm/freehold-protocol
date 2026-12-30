@@ -7,7 +7,7 @@
   "scenarioIds": [
     "scn_first_spark_classic"
   ],
-  "notes": "Hard Classic-Format Challenge preset (scn_first_spark_classic) is intentionally asymmetric and harder for the Freehold Compact than the standard Tier 1 scenarios. Narrowed empirical band [0.19, 0.36] reflects pinned d5aa2b2 balanced-personality multi-tier mirror measurements (non-balanced personalities such as shadow_cell are tracked separately in multi-personality Arena sweeps). Heuristic AI Compact victories in First Spark (Classic) are dominated by instant-control wins rather than the 12 VP threshold; synthetic threshold checks verify the VP route remains mechanically achievable. See missionDiversitySpec for the diversity measurement contract. scenarioExpectedTurnBands reflects typical mean/median turn ranges. ladderPairings and exploiterChecks are tracked in first-spark.json.",
+  "notes": "Hard Classic-Format Challenge preset (scn_first_spark_classic) is intentionally asymmetric and harder for the Freehold Compact than the standard Star System scenarios. Narrowed empirical band [0.19, 0.36] reflects pinned d5aa2b2 balanced-personality multi-tier mirror measurements (non-balanced personalities such as shadow_cell are tracked separately in multi-personality Arena sweeps). Heuristic AI Compact victories in First Spark (Classic) are dominated by instant-control wins rather than the 12 VP threshold; synthetic threshold checks verify the VP route remains mechanically achievable. See missionDiversitySpec for the diversity measurement contract. scenarioExpectedTurnBands reflects typical mean/median/P10-P90 turn ranges. ladderPairings and exploiterChecks are tracked in first-spark.json.",
   "pairedSeeds": 1300,
   "roleSwappedPairs": true,
   "expectedCompactWinBand": [
@@ -87,5 +87,6 @@
   },
   "scenarioWeights": {
     "scn_first_spark_classic": 1
-  }
+  },
+  "winBandScope": "per_scenario_tier_weighted"
 }

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Agent Ruth">
   <title>Agent Ruth — Sovereign Directorate Field Tracker</title>
-  <desc>Square dossier portrait of Agent Ruth, Internal Security Directorate tracker beneath a crimson rank bar.</desc>
+  <desc>Square dossier portrait of Agent Ruth wearing a dark field visor with a glowing coral optics slit and high black collar beneath a crimson rank bar.</desc>
   <defs>
     <linearGradient id="bg-cr" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1C242C"/><stop offset="100%" stop-color="#0B0F14"/></linearGradient>
     <radialGradient id="rim-cr" cx="28%" cy="30%" r="58%"><stop offset="0%" stop-color="#74B4FF" stop-opacity="0.3"/><stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/></radialGradient>

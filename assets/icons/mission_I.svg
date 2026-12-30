@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mission I: Reconnaissance and Surveillance Mission Icon">
-  <title>Mission I: Reconnaissance and Surveillance Mission Icon</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Reconnaissance and Surveillance Mission Icon">
+  <title>Mission I: Reconnaissance and Surveillance</title>
   <rect x="2" y="2" width="28" height="28" rx="4" fill="#0B0F14" stroke="#B8C2CC" stroke-width="1.5"/>
   <!-- Survey lens eye -->
   <path d="M5,16 Q16,7 27,16 Q16,25 5,16 Z" fill="#18212A" stroke="#3FA7D6" stroke-width="1.75"/>

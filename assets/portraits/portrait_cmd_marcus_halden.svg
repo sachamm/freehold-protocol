@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Sector Marshal Halden">
   <title>Sector Marshal Halden — Sovereign Directorate Commander</title>
-  <desc>Square dossier portrait of Sector Marshal Halden, Sovereign Directorate officer beneath a crimson rank bar.</desc>
+  <desc>Square dossier portrait of Sector Marshal Halden wearing a peaked officer cap with brass diamond insignia and gold epaulettes beneath a crimson rank bar.</desc>
   <defs>
     <linearGradient id="bg-mh" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E2A38"/><stop offset="100%" stop-color="#0E141C"/></linearGradient>
     <radialGradient id="rim-mh" cx="25%" cy="30%" r="55%"><stop offset="0%" stop-color="#74B4FF" stop-opacity="0.28"/><stop offset="100%" stop-color="#0E141C" stop-opacity="0"/></radialGradient>

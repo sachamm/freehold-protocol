@@ -178,7 +178,7 @@
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_canopy_militia.svg"
       },
-      "description": "Wilderness fighters drawn from Verdigris canopy hollows and Thalassa kelp atolls.",
+      "description": "Wilderness fighters drawn from Verdigris canopy hollows and Thalassa IV kelp atolls.",
       "tacticalHint": "Non-mobile uprising defender with Wild environ affinity."
     },
     {
@@ -391,7 +391,7 @@
         "counterIcon": "assets/icons/unit_ins_frontier_rangers.svg"
       },
       "description": "Mobile wilderness scouts slipping effortlessly between frontier landing pads.",
-      "tacticalHint": "Mobile Wild detachment (2 SP ground, 1 SP space; 3 FP). Operatives stacked with any military unit avoid operative searches, cannot run missions, and remain exposed to Sanction Target."
+      "tacticalHint": "Mobile Wild detachment (2 SP ground, 1 SP space; 3 FP). Operatives stacked with any military unit avoid all enemy searches, cannot run missions, and remain exposed to Sanction Target."
     },
     {
       "id": "unit_ins_underlevel_runners",

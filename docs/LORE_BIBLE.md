@@ -25,7 +25,7 @@
 | **Rebellion Coral** | Political state alert | `#F16A6F` | Active rebellion badges on dark surfaces |
 
 ### 1.3 Naming & Canonical ID Conventions
-- **Canonical IDs:** Lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across the pack, with domain prefixes (`sys_`, `pln_`, `env_`, `op_`, `cmd_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `mis_`, `scn_`, `trait_`, `mode_`, `reinf_`, `orb_`, `fp_act_`, `fp_ev_`).
+- **Canonical IDs:** Lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across canonical entity definitions, with domain prefixes (`sys_`, `pln_`, `env_`, `op_`, `cmd_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `mis_`, `scn_`, `trait_`, `mode_`, `reinf_`, `orb_`, `fp_act_`, `fp_ev_`). *(Exceptions: shared Action Deck event keys `fp_ev_*` may be reused across multiple cards, mission choice IDs are locally scoped to their mission definition, and `detected_enemy_search` is an engine-reserved event tag.)*
 - **Strict Originality:** Refer to the factions exclusively as **The Freehold Compact** (`insurgent`) and **The Sovereign Directorate** (`hegemony`).
 
 ---
@@ -139,7 +139,7 @@ All three Star System scenarios play on **Kestrel Reach** (`sys_kestrel_reach`) 
 | `pos_arc_carbine` | Arc Carbine | `weapon` | `reusable` | Permanent +1 Combat in operative encounters. |
 | `pos_pulse_sabre` | Pulse Sabre | `weapon` | `reusable` | Permanent +2 Combat in Hand-to-Hand mode. |
 | `pos_monowire_garrote` | Monowire Garrote | `weapon` | `reusable` | +2 Targeted Elimination (A) bonus draws and +1 attacking Hand-to-Hand Combat. |
-| `pos_breach_charges` | Breach Charges | `weapon` | `expended_to_pool` | +2 Cell Sabotage draws, or flip an opponent Defense Base Down once a mission-phase fight reaches round 2. Single use; returns to pool. |
+| `pos_breach_charges` | Breach Charges | `weapon` | `expended_to_pool` | +2 Cell Sabotage draws, or flip an opponent Defense Base Down once a mission-phase fight reaches round 2. Single use; returns to the pool. |
 | `pos_needle_pistol` | Needle Pistol | `weapon` | `reusable` | Permanent +1 Combat and +1 Hiding against searches. |
 | `pos_stasis_bolas` | Stasis Bolas | `weapon` | `expended_to_pool` | Declare during an active Movement, Search, or Mission phase item-response window against any detected enemy operative on the same planet; returns to the pool after use. If it disables the sole enemy combatant, you choose Capture or Eliminate. |
 | `pos_thermal_lance` | Thermal Lance | `weapon` | `repairable` | +3 Combat with a 1-in-6 breakdown check after combat (returns to the pool on breakdown). |
@@ -148,7 +148,7 @@ All three Star System scenarios play on **Kestrel Reach** (`sys_kestrel_reach`) 
 | `pos_hushfield_emitter` | Hushfield Emitter | `object` | `repairable` | Flat +4 Hiding even when multiple searchers sweep you (breaks on 3–6 and returns to the pool). |
 | `pos_pdb_spoof_beacon` | PDB Spoof Beacon | `object` | `reusable` | Permanent: shifts opponent effective Defense Base level down by 1 during detection (Level 0 Up becomes Down), and grants +2 Hiding against military searches (no effect against operative searches). |
 | `pos_forged_transit_charter` | Forged Transit Charter | `object` | `expended_to_pool` | +2 Hiding against one enemy search; returns to the pool after use. |
-| `pos_cipher_key_matrix` | Cipher Key Matrix | `object` | `reusable` | Permanent +1 Intelligence. |
+| `pos_cipher_key_matrix` | Cipher Key Matrix | `object` | `reusable` | Permanent +1 Intelligence on searches, Field Reconnaissance (I), and Targeted Elimination (A). |
 | `pos_med_nanokit` | Med-Nanokit | `object` | `repairable` | Heals all wounds in the owner's stack at the start of your turn (breaks on 6 and returns to the pool). |
 | `pos_field_rig_toolkit` | Field Rig Toolkit | `object` | `reusable` | Permanent +1 bonus draw on Cell Sabotage (S) missions. |
 | `pos_chameleon_cloak` | Chameleon Cloak | `object` | `reusable` | Permanent +1 Hiding against enemy searches in any environ. |
