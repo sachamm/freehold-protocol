@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Freehold Protocol Steam Header Capsule">
-  <title>Freehold Protocol — Steam Header Capsule</title>
+  <title>Freehold Protocol — Star System Edition (Steam Header Capsule)</title>
+  <desc>Wide store header displaying the Freehold Protocol outlined wordmark and faction crests opposite the Kestrel star and glowing planetary horizon.</desc>
   <defs>
     <linearGradient id="sh-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#05080D"/>
@@ -23,15 +24,20 @@
       <stop offset="72%" stop-color="#0D1722"/>
       <stop offset="100%" stop-color="#060A10"/>
     </radialGradient>
-    <linearGradient id="sh-rim" x1="0" y1="0" x2="1" y2="0.4">
-      <stop offset="0%" stop-color="#FFF2C6" stop-opacity="0.95"/>
-      <stop offset="48%" stop-color="#F2B94B" stop-opacity="0.72"/>
-      <stop offset="100%" stop-color="#74B4FF" stop-opacity="0.1"/>
+    <linearGradient id="sh-rim" gradientUnits="userSpaceOnUse" x1="585.79" y1="346.20" x2="899.13" y2="250.40">
+      <stop offset="0%" stop-color="#FFF2C6" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#FFF2C6" stop-opacity="0.95"/>
+      <stop offset="54%" stop-color="#F2B94B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#74B4FF" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="sh-planet-clip">
       <circle cx="776" cy="408" r="200"/>
     </clipPath>
+    <clipPath id="sh-canvas">
+      <rect x="0" y="0" width="920" height="430"/>
+    </clipPath>
   </defs>
+  <g clip-path="url(#sh-canvas)">
   <rect width="920" height="430" fill="url(#sh-bg)"/>
   <rect width="920" height="430" fill="url(#sh-nebula)"/>
   <g fill="#EDF2F5">
@@ -54,7 +60,7 @@
       <circle cx="678" cy="322" r="2"/><circle cx="690" cy="328" r="1.3"/><circle cx="742" cy="296" r="1.8"/>
       <circle cx="808" cy="316" r="1.9"/><circle cx="820" cy="322" r="1.2"/>
     </g>
-    <path d="M586,338 A200,200 0 0,1 898,248" fill="none" stroke="url(#sh-rim)" stroke-width="6"/>
+    <path d="M585.79,346.20 A200,200 0 0,1 899.13,250.40" fill="none" stroke="url(#sh-rim)" stroke-width="6"/>
   </g>
   <circle cx="776" cy="408" r="200" fill="none" stroke="#74B4FF" stroke-opacity="0.54" stroke-width="2"/>
   <rect x="18" y="18" width="884" height="394" fill="none" stroke="#B8C2CC" stroke-opacity="0.34" stroke-width="1.2"/>
@@ -62,17 +68,55 @@
     <path d="M18,44 L18,18 L44,18"/><path d="M876,18 L902,18 L902,44"/>
     <path d="M18,386 L18,412 L44,412"/><path d="M876,412 L902,412 L902,386"/>
   </g>
-  <rect x="54" y="118" width="82" height="4" fill="#F2B94B"/>
-  <text x="54" y="186" fill="#EDF2F5" font-family="sans-serif" font-size="62" font-weight="800" letter-spacing="3">FREEHOLD</text>
-  <text x="54" y="240" fill="#F2B94B" font-family="sans-serif" font-size="50" font-weight="800" letter-spacing="7">PROTOCOL</text>
-  <text x="56" y="284" fill="#C9D5E0" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="4">STAR SYSTEM EDITION</text>
+  <!-- Outlined geometric Survey-Plate wordmark (font-independent) -->
+  <rect x="54" y="114" width="82" height="4" fill="#F2B94B"/>
+  <g fill="none" stroke="#EDF2F5" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter" aria-label="FREEHOLD">
+    <path d="M9,0.5 L1,0.5 L1,11.5 M1,6 L7.8,6" transform="translate(54.00,136.00) scale(4.0000)"/>
+    <path d="M1,11.5 L1,0.5 L7.2,0.5 L9.2,2.4 L9.2,4.8 L7.2,6.6 L1,6.6 M6.95,7.2 L9.5,11.5" transform="translate(106.40,136.00) scale(4.0000)"/>
+    <path d="M9,0.5 L1,0.5 L1,11.5 L9,11.5 M1,6 L7.8,6" transform="translate(158.80,136.00) scale(4.0000)"/>
+    <path d="M9,0.5 L1,0.5 L1,11.5 L9,11.5 M1,6 L7.8,6" transform="translate(211.20,136.00) scale(4.0000)"/>
+    <path d="M1,0.5 L1,11.5 M9,0.5 L9,11.5 M1,6 L9,6" transform="translate(263.60,136.00) scale(4.0000)"/>
+    <path d="M2.5,0.5 L7.5,0.5 L9.5,2.5 L9.5,9.5 L7.5,11.5 L2.5,11.5 L0.5,9.5 L0.5,2.5 Z" transform="translate(316.00,136.00) scale(4.0000)"/>
+    <path d="M1,0.5 L1,11.5 L9.2,11.5" transform="translate(368.40,136.00) scale(4.0000)"/>
+    <path d="M1,11.5 L1,0.5 L6.5,0.5 L9.2,3 L9.2,9 L6.5,11.5 Z" transform="translate(420.80,136.00) scale(4.0000)"/>
+  </g>
+  <g fill="none" stroke="#F2B94B" stroke-width="2.1" stroke-linecap="square" stroke-linejoin="miter" aria-label="PROTOCOL">
+    <path d="M1,11.5 L1,0.5 L7.2,0.5 L9.3,2.5 L9.3,5 L7.2,7 L1,7" transform="translate(54.00,198.00) scale(3.1667)"/>
+    <path d="M1,11.5 L1,0.5 L7.2,0.5 L9.2,2.4 L9.2,4.8 L7.2,6.6 L1,6.6 M6.95,7.2 L9.5,11.5" transform="translate(99.28,198.00) scale(3.1667)"/>
+    <path d="M2.5,0.5 L7.5,0.5 L9.5,2.5 L9.5,9.5 L7.5,11.5 L2.5,11.5 L0.5,9.5 L0.5,2.5 Z" transform="translate(144.57,198.00) scale(3.1667)"/>
+    <path d="M0.5,0.5 L9.5,0.5 M5,0.5 L5,11.5" transform="translate(189.85,198.00) scale(3.1667)"/>
+    <path d="M2.5,0.5 L7.5,0.5 L9.5,2.5 L9.5,9.5 L7.5,11.5 L2.5,11.5 L0.5,9.5 L0.5,2.5 Z" transform="translate(235.13,198.00) scale(3.1667)"/>
+    <path d="M9.5,2.3 L7.5,0.5 L2.5,0.5 L0.5,2.5 L0.5,9.5 L2.5,11.5 L7.5,11.5 L9.5,9.7" transform="translate(280.42,198.00) scale(3.1667)"/>
+    <path d="M2.5,0.5 L7.5,0.5 L9.5,2.5 L9.5,9.5 L7.5,11.5 L2.5,11.5 L0.5,9.5 L0.5,2.5 Z" transform="translate(325.70,198.00) scale(3.1667)"/>
+    <path d="M1,0.5 L1,11.5 L9.2,11.5" transform="translate(370.98,198.00) scale(3.1667)"/>
+  </g>
+  <g fill="none" stroke="#C9D5E0" stroke-width="1.4" stroke-linecap="square" stroke-linejoin="miter" aria-label="STAR SYSTEM EDITION">
+    <path d="M9.2,2.2 L7.2,0.5 L2.6,0.5 L0.8,2.3 L0.8,4.3 L2.6,5.8 L7.4,6.4 L9.2,7.9 L9.2,9.8 L7.4,11.5 L2.4,11.5 L0.6,9.8" transform="translate(56.00,266.00) scale(1.1667)"/>
+    <path d="M0.5,0.5 L9.5,0.5 M5,0.5 L5,11.5" transform="translate(72.45,266.00) scale(1.1667)"/>
+    <path d="M0.5,11.5 L4.5,0.5 L5.5,0.5 L9.5,11.5 M2.2,7.6 L7.8,7.6" transform="translate(88.90,266.00) scale(1.1667)"/>
+    <path d="M1,11.5 L1,0.5 L7.2,0.5 L9.2,2.4 L9.2,4.8 L7.2,6.6 L1,6.6 M6.95,7.2 L9.5,11.5" transform="translate(105.35,266.00) scale(1.1667)"/>
+    <path d="M9.2,2.2 L7.2,0.5 L2.6,0.5 L0.8,2.3 L0.8,4.3 L2.6,5.8 L7.4,6.4 L9.2,7.9 L9.2,9.8 L7.4,11.5 L2.4,11.5 L0.6,9.8" transform="translate(138.25,266.00) scale(1.1667)"/>
+    <path d="M0.5,0.5 L5,6 L9.5,0.5 M5,6 L5,11.5" transform="translate(154.70,266.00) scale(1.1667)"/>
+    <path d="M9.2,2.2 L7.2,0.5 L2.6,0.5 L0.8,2.3 L0.8,4.3 L2.6,5.8 L7.4,6.4 L9.2,7.9 L9.2,9.8 L7.4,11.5 L2.4,11.5 L0.6,9.8" transform="translate(171.15,266.00) scale(1.1667)"/>
+    <path d="M0.5,0.5 L9.5,0.5 M5,0.5 L5,11.5" transform="translate(187.60,266.00) scale(1.1667)"/>
+    <path d="M9,0.5 L1,0.5 L1,11.5 L9,11.5 M1,6 L7.8,6" transform="translate(204.05,266.00) scale(1.1667)"/>
+    <path d="M0.5,11.5 L0.5,0.5 L5,7.2 L9.5,0.5 L9.5,11.5" transform="translate(220.50,266.00) scale(1.1667)"/>
+    <path d="M9,0.5 L1,0.5 L1,11.5 L9,11.5 M1,6 L7.8,6" transform="translate(253.40,266.00) scale(1.1667)"/>
+    <path d="M1,11.5 L1,0.5 L6.5,0.5 L9.2,3 L9.2,9 L6.5,11.5 Z" transform="translate(269.85,266.00) scale(1.1667)"/>
+    <path d="M2,0.5 L8,0.5 M5,0.5 L5,11.5 M2,11.5 L8,11.5" transform="translate(286.30,266.00) scale(1.1667)"/>
+    <path d="M0.5,0.5 L9.5,0.5 M5,0.5 L5,11.5" transform="translate(302.75,266.00) scale(1.1667)"/>
+    <path d="M2,0.5 L8,0.5 M5,0.5 L5,11.5 M2,11.5 L8,11.5" transform="translate(319.20,266.00) scale(1.1667)"/>
+    <path d="M2.5,0.5 L7.5,0.5 L9.5,2.5 L9.5,9.5 L7.5,11.5 L2.5,11.5 L0.5,9.5 L0.5,2.5 Z" transform="translate(335.65,266.00) scale(1.1667)"/>
+    <path d="M1,11.5 L1,0.5 L9,11.5 L9,0.5" transform="translate(352.10,266.00) scale(1.1667)"/>
+  </g>
   <g transform="translate(54, 316)">
-    <polygon points="12,0 32,0 44,12 44,32 32,44 12,44 0,32 0,12" fill="#0B0F14" stroke="#F0A43A" stroke-width="2"/>
+    <polygon points="12,0 32,0 44,12 44,32 32,44 12,44 0,32 0,12" fill="#0B0F14" stroke="#F0A43A" stroke-width="2.4"/>
     <polygon points="22,8 25,19 36,22 25,25 22,36 19,25 8,22 19,19" fill="#F2B94B"/>
   </g>
   <g transform="translate(110, 316)">
     <rect width="44" height="44" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="2"/>
     <rect x="5" y="5" width="34" height="34" fill="#0B0F14" stroke="#74B4FF" stroke-width="1.2"/>
     <polygon points="22,10 31,15 31,29 22,34 13,29 13,15" fill="#9E2A2B" stroke="#C29B57" stroke-width="1.5"/>
+  </g>
   </g>
 </svg>

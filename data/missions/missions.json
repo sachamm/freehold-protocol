@@ -101,9 +101,20 @@
               {
                 "id": "damage_pdb_array",
                 "feasibleWhen": {
-                  "kind": "base_state",
-                  "owner": "opponent",
-                  "status": "up"
+                  "kind": "any_of",
+                  "conditions": [
+                    {
+                      "kind": "base_state",
+                      "owner": "opponent",
+                      "status": "up"
+                    },
+                    {
+                      "kind": "base_state",
+                      "owner": "opponent",
+                      "status": "down",
+                      "minLevel": 1
+                    }
+                  ]
                 },
                 "effects": [
                   {
@@ -127,8 +138,8 @@
         "province",
         "galactic"
       ],
-      "description": "Disrupt enemy infrastructure: disable an operational Defense Base or eliminate garrison/mobile military units.",
-      "tacticalHint": "1 S removes static militia or flips PDB down. 2 S eliminates any military unit or drops PDB level by 1!"
+      "description": "Slip charges past the cordon to disable a Directorate Defense Base or thin the garrison.",
+      "tacticalHint": "1 S removes one Directorate militia or flips an Up Directorate Defense Base Down. 2 S eliminates any Directorate unit here, or flips an Up base Down and lowers a Level 1–2 Directorate Defense Base by one level."
     },
     {
       "id": "mis_fp_sabotage_hegemony",
@@ -231,9 +242,20 @@
               {
                 "id": "damage_pdb_array",
                 "feasibleWhen": {
-                  "kind": "base_state",
-                  "owner": "opponent",
-                  "status": "up"
+                  "kind": "any_of",
+                  "conditions": [
+                    {
+                      "kind": "base_state",
+                      "owner": "opponent",
+                      "status": "up"
+                    },
+                    {
+                      "kind": "base_state",
+                      "owner": "opponent",
+                      "status": "down",
+                      "minLevel": 1
+                    }
+                  ]
                 },
                 "effects": [
                   {
@@ -257,8 +279,8 @@
         "province",
         "galactic"
       ],
-      "description": "Disrupt enemy infrastructure: disable an operational Defense Base or eliminate garrison/mobile military units.",
-      "tacticalHint": "1 S removes static militia or flips PDB down. 2 S eliminates any military unit or drops PDB level by 1!"
+      "description": "Raid a Compact depot, dismantle garrison cells, or disable a captured Defense Base.",
+      "tacticalHint": "1 S removes one static Compact militia or flips an Up Compact Defense Base Down. 2 S eliminates any Compact unit here, or flips an Up base Down and lowers a Level 1–2 Compact Defense Base by one level."
     },
     {
       "id": "mis_fp_diplomacy_insurgent",
@@ -326,8 +348,8 @@
         "province",
         "galactic"
       ],
-      "description": "Shift planetary loyalty toward your faction through diplomatic leverage and clandestine treaties.",
-      "tacticalHint": "Multi-letter mission: Bank early once reaching Patriotic (+2) to lock in stability, or pull worlds off Unrest (-2) to prevent rebellion."
+      "description": "Build local charter support to push planetary loyalty toward Unrest (−2).",
+      "tacticalHint": "One D shifts loyalty one step toward Unrest; two D shift it two. Once a world reaches Unrest (−2), a later R card can ignite an uprising."
     },
     {
       "id": "mis_fp_diplomacy_hegemony",
@@ -395,8 +417,8 @@
         "province",
         "galactic"
       ],
-      "description": "Shift planetary loyalty toward your faction through diplomatic leverage and clandestine treaties.",
-      "tacticalHint": "Multi-letter mission: Bank early once reaching Patriotic (+2) to lock in stability, or pull worlds off Unrest (-2) to prevent rebellion."
+      "description": "Deploy Directorate envoys and patronage to raise planetary loyalty toward Patriotic (+2).",
+      "tacticalHint": "One D raises loyalty one step; two D raise it two. Pull worlds off Unrest (−2) to block Compact uprisings, or push to Patriotic (+2), which costs the Compact 2 VP per world."
     },
     {
       "id": "mis_fp_ignite_uprising",
@@ -478,8 +500,8 @@
         "province",
         "galactic"
       ],
-      "description": "Ignite open planetary Rebellion (Insurgent, requires Unrest -2 at completion) or execute Stop Rebellion (Hegemony, 2 R).",
-      "tacticalHint": "Can be co-assigned with Diplomacy/Coup to unlock in the same phase — order unlockers BEFORE R!"
+      "description": "Launch open rebellion on a world whose loyalty has reached Unrest (−2).",
+      "tacticalHint": "R counts only if the world was already at Unrest (−2) before that card was drawn. Assignable above Unrest only if co-assigned Compact Charter Diplomacy (D) or Civic Coup (C) missions in the same environ during the same phase can reach Unrest (−2); resolve those draws first."
     },
     {
       "id": "mis_fp_pacify_uprising",
@@ -522,8 +544,8 @@
         "province",
         "galactic"
       ],
-      "description": "Ignite open planetary Rebellion (Insurgent, requires Unrest -2 at completion) or execute Stop Rebellion (Hegemony, 2 R).",
-      "tacticalHint": "Can be co-assigned with Diplomacy/Coup to unlock in the same phase — order unlockers BEFORE R!"
+      "description": "Suppress an active rebellion or roll back open Compact control on a rebellious world.",
+      "tacticalHint": "Needs 2 R on a world in Rebellion or under Compact control. No attribute adds bonus draws, so any officer can lead it; Diplomacy and Regime Purge cannot be assigned there."
     },
     {
       "id": "mis_fp_coup_insurgent",
@@ -630,8 +652,8 @@
         "province",
         "galactic"
       ],
-      "description": "Orchestrate an abrupt regime purge or civic coup in urban/special environs with a Coup Rating.",
-      "tacticalHint": "High-risk loyalty shift. Aborting Coup never triggers rebellion by itself."
+      "description": "Trigger a rapid civic coup in an urban or special environ with a Coup Rating to shift loyalty toward Unrest.",
+      "tacticalHint": "Assign in an environ with a Coup Rating on a world with no planet-wide Coup marker. Requires an operative with Intelligence 2+ — except a Safehouse Camp may run Civic Coup alone with ordinary draws only (zero bonus draws). Aborting never starts a rebellion on its own."
     },
     {
       "id": "mis_fp_coup_hegemony",
@@ -729,8 +751,8 @@
         "province",
         "galactic"
       ],
-      "description": "Orchestrate an abrupt regime purge or civic coup in urban/special environs with a Coup Rating.",
-      "tacticalHint": "High-risk loyalty shift. Aborting Coup never triggers rebellion by itself."
+      "description": "Execute a swift regime purge in an environ with a Coup Rating to restore Directorate loyalty.",
+      "tacticalHint": "Assign in an environ with a Coup Rating on a world with no planet-wide Coup marker, using an officer with Intelligence 2+. High-variance shift toward Patriotic (+2)."
     },
     {
       "id": "mis_fp_recon_insurgent",
@@ -808,8 +830,8 @@
         "province",
         "galactic"
       ],
-      "description": "Gather covert intelligence, reveal concealed enemy military stacks, and claim the ±1 VP intel objective.",
-      "tacticalHint": "1 I reveals enemy military and detects operatives across the whole planet; 2 I additionally claims the ±1 VP intel objective."
+      "description": "Gather covert intelligence across the planet, expose concealed Directorate stacks, and claim the Compact intelligence objective.",
+      "tacticalHint": "1 I reveals Directorate military units and detects officers on the planet; 2 I claims the +1 VP Compact Intelligence objective (once per faction)."
     },
     {
       "id": "mis_fp_recon_hegemony",
@@ -887,8 +909,8 @@
         "province",
         "galactic"
       ],
-      "description": "Gather covert intelligence, reveal concealed enemy military stacks, and claim the ±1 VP intel objective.",
-      "tacticalHint": "1 I reveals enemy military and detects operatives across the whole planet; 2 I additionally claims the ±1 VP intel objective."
+      "description": "Deploy Internal Security Directorate (ISD) field analysts to expose hidden Compact units or score the intelligence objective.",
+      "tacticalHint": "1 I reveals Compact military units and detects operatives on the planet; 2 I claims the −1 VP Directorate Intelligence objective (once per faction)."
     },
     {
       "id": "mis_fp_extract_insurgent",
@@ -951,8 +973,8 @@
         "province",
         "galactic"
       ],
-      "description": "Extract friendly prisoners held inside the environ before interrogation or relocation.",
-      "tacticalHint": "Target environs holding captured friendly operatives."
+      "description": "Break captured Compact operatives out of Directorate custody in this environ.",
+      "tacticalHint": "Requires a captured Compact operative in this environ. Each F frees one prisoner (up to 4 F)."
     },
     {
       "id": "mis_fp_extract_hegemony",
@@ -1015,8 +1037,8 @@
         "province",
         "galactic"
       ],
-      "description": "Extract friendly prisoners held inside the environ before interrogation or relocation.",
-      "tacticalHint": "Target environs holding captured friendly operatives."
+      "description": "Recover captured Directorate officers held by Compact cells in this environ.",
+      "tacticalHint": "Requires a captured Directorate officer in this environ. Each F recovers one officer (up to 4 F)."
     },
     {
       "id": "mis_fp_elimination_insurgent",
@@ -1100,8 +1122,8 @@
         "province",
         "galactic"
       ],
-      "description": "Sanction a detected enemy operative or commander with a high-risk targeted strike.",
-      "tacticalHint": "Requires detected enemy target. Failing exposes the strike team to retaliation."
+      "description": "Eliminate a detected Directorate officer, or any officer stacked with troops, through a high-risk covert strike.",
+      "tacticalHint": "Requires a detected Directorate officer, or any stacked with troops, in this environ. Uses Intelligence for bonus draws; failure risks capture or elimination of the strike team."
     },
     {
       "id": "mis_fp_elimination_hegemony",
@@ -1185,8 +1207,8 @@
         "province",
         "galactic"
       ],
-      "description": "Sanction a detected enemy operative or commander with a high-risk targeted strike.",
-      "tacticalHint": "Requires detected enemy target. Failing exposes the strike team to retaliation."
+      "description": "Sanction a detected Compact operative, or any operative stacked with troops, through a lethal Internal Security strike.",
+      "tacticalHint": "Requires a detected Compact operative, or any stacked with troops, in this environ. Uses Intelligence for bonus draws; failure risks capture or elimination of the strike team."
     },
     {
       "id": "mis_fp_establish_safehouse",
@@ -1246,8 +1268,8 @@
         "province",
         "galactic"
       ],
-      "description": "Establish a concealed Safehouse Camp supporting ongoing operations in the environ.",
-      "tacticalHint": "Camp can run restricted missions autonomously until swept by superior enemy strength."
+      "description": "Establish a public Safehouse Camp on a Loyal or Patriotic world to run local operations autonomously.",
+      "tacticalHint": "Assign in an environ without a local Safehouse on a Loyal (+1) or Patriotic (+2) world that is Directorate-controlled or in Stopped Rebellion. Active from the next turn with zero bonus draws. Removed automatically if loyalty falls to Dissent or rebellion starts, or if revealed Directorate troops here reach strength (environ size + 3)."
     },
     {
       "id": "mis_fp_turn_garrison",
@@ -1326,8 +1348,8 @@
         "province",
         "galactic"
       ],
-      "description": "Subvert local Directorate garrison troops into Compact uprising militia.",
-      "tacticalHint": "Enemy player chooses which qualifying unit is removed during owner-selected subversion."
+      "description": "Subvert local Directorate garrison units into Compact fighters matching this environ's terrain.",
+      "tacticalHint": "1 T flips one Directorate militia into local Compact militia; 2 T swaps a patrol, a line unit, or two militia into a mobile Compact detachment (2 T has no effect against a single militia). The Directorate selects which qualifying unit is removed."
     },
     {
       "id": "mis_fp_recruit_insurgent",
@@ -1385,14 +1407,14 @@
         "province",
         "galactic"
       ],
-      "description": "Recruit a reserve operative onto active duty in this environ.",
-      "tacticalHint": "Strengthens action economy by expanding your mission teams for later turns."
+      "description": "Bring a reserve Compact operative into active service in this environ.",
+      "tacticalHint": "Expands your active operative roster from reserves to field more mission teams."
     },
     {
       "id": "mis_fp_recruit_hegemony",
       "code": "G",
       "role": "hegemony",
-      "name": "Commission Operative",
+      "name": "Commission Officer",
       "allowedForCamp": false,
       "minLetters": 1,
       "maxLetters": 1,
@@ -1444,8 +1466,8 @@
         "province",
         "galactic"
       ],
-      "description": "Recruit a reserve operative onto active duty in this environ.",
-      "tacticalHint": "Strengthens action economy by expanding your mission teams for later turns."
+      "description": "Commission a reserve Directorate officer onto active duty in this environ.",
+      "tacticalHint": "Assignable only when active Directorate officers are at or below your starting officer count."
     },
     {
       "id": "mis_fp_acquire_contraband",
@@ -1485,432 +1507,8 @@
         "province",
         "galactic"
       ],
-      "description": "Acquire a concealed possession (weapon, object, or companion) from the campaign pool.",
-      "tacticalHint": "Possessions stay hidden from your opponent until you declare or trigger them."
-    },
-    {
-      "id": "mis_fp_summon_sovereign_insurgent",
-      "code": "E",
-      "role": "insurgent",
-      "name": "Summon Sovereign",
-      "allowedForCamp": false,
-      "minLetters": 1,
-      "maxLetters": 2,
-      "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "environ_size",
-      "checkAttribute": "diplomacy",
-      "triggersRebellionOnAbort": false,
-      "triggersRebellionOnAttempt": false,
-      "disturbsPrisoner": false,
-      "repeatableOnPlanet": true,
-      "assetRefs": {
-        "icon": "assets/icons/mission_E.svg"
-      },
-      "assignPrerequisites": [
-        {
-          "kind": "planet_control_state",
-          "states": [
-            "hegemony_controlled",
-            "rebellion",
-            "insurgent_controlled",
-            "rebellion_stopped"
-          ]
-        }
-      ],
-      "bonusDrawFormula": {
-        "terms": [
-          {
-            "kind": "max_group_stat",
-            "stat": "diplomacy",
-            "coefficient": 1
-          },
-          {
-            "kind": "extra_operatives",
-            "coefficient": 1
-          }
-        ]
-      },
-      "outcomesByLetterCount": {
-        "1": [
-          {
-            "kind": "summon_sovereign"
-          }
-        ],
-        "2": [
-          {
-            "kind": "summon_sovereign"
-          },
-          {
-            "kind": "record_popular_surge"
-          }
-        ]
-      },
-      "availableTiers": [
-        "province",
-        "galactic"
-      ],
-      "description": "Extended Tier 2–3 campaign mission."
-    },
-    {
-      "id": "mis_fp_summon_sovereign_hegemony",
-      "code": "E",
-      "role": "hegemony",
-      "name": "Charter Envoy",
-      "allowedForCamp": false,
-      "minLetters": 1,
-      "maxLetters": 2,
-      "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "environ_size",
-      "checkAttribute": "diplomacy",
-      "triggersRebellionOnAbort": false,
-      "triggersRebellionOnAttempt": false,
-      "disturbsPrisoner": false,
-      "repeatableOnPlanet": true,
-      "assetRefs": {
-        "icon": "assets/icons/mission_E.svg"
-      },
-      "assignPrerequisites": [
-        {
-          "kind": "planet_control_state",
-          "states": [
-            "hegemony_controlled",
-            "rebellion",
-            "rebellion_stopped"
-          ]
-        }
-      ],
-      "bonusDrawFormula": {
-        "terms": [
-          {
-            "kind": "max_group_stat",
-            "stat": "diplomacy",
-            "coefficient": 1
-          },
-          {
-            "kind": "extra_operatives",
-            "coefficient": 1
-          }
-        ]
-      },
-      "outcomesByLetterCount": {
-        "1": [
-          {
-            "kind": "summon_sovereign"
-          }
-        ],
-        "2": [
-          {
-            "kind": "summon_sovereign"
-          },
-          {
-            "kind": "shift_loyalty",
-            "delta": 1,
-            "direction": "toward_actor",
-            "allowTriggerRebellion": false
-          }
-        ]
-      },
-      "availableTiers": [
-        "province",
-        "galactic"
-      ],
-      "description": "Extended Tier 2–3 campaign mission."
-    },
-    {
-      "id": "mis_fp_resource_heist_insurgent",
-      "code": "H",
-      "role": "insurgent",
-      "name": "Resource Theft",
-      "allowedForCamp": false,
-      "minLetters": 1,
-      "maxLetters": 2,
-      "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "alternate_draw",
-      "checkAttribute": "intelligence",
-      "triggersRebellionOnAbort": false,
-      "triggersRebellionOnAttempt": false,
-      "disturbsPrisoner": false,
-      "repeatableOnPlanet": true,
-      "assetRefs": {
-        "icon": "assets/icons/mission_H.svg"
-      },
-      "assignPrerequisites": [
-        {
-          "kind": "planet_controlled_by",
-          "controller": "opponent"
-        }
-      ],
-      "bonusDrawFormula": {
-        "terms": [
-          {
-            "kind": "max_group_stat",
-            "stat": "intelligence",
-            "coefficient": 1
-          },
-          {
-            "kind": "extra_operatives",
-            "coefficient": 1
-          }
-        ]
-      },
-      "outcomesByLetterCount": {
-        "1": [
-          {
-            "kind": "adjust_resource",
-            "target": "opponent",
-            "currency": "resources",
-            "delta": -2
-          },
-          {
-            "kind": "adjust_resource",
-            "target": "actor",
-            "currency": "resources",
-            "delta": 2
-          }
-        ],
-        "2": [
-          {
-            "kind": "adjust_resource",
-            "target": "opponent",
-            "currency": "resources",
-            "delta": -4
-          },
-          {
-            "kind": "adjust_resource",
-            "target": "actor",
-            "currency": "resources",
-            "delta": 4
-          }
-        ]
-      },
-      "availableTiers": [
-        "galactic"
-      ],
-      "description": "Extended Tier 2–3 campaign mission."
-    },
-    {
-      "id": "mis_fp_orbital_strike_insurgent",
-      "code": "J",
-      "role": "insurgent",
-      "name": "Orbital Strike",
-      "allowedForCamp": false,
-      "minLetters": 1,
-      "maxLetters": 2,
-      "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "direct_check",
-      "checkAttribute": "spaceLeadership",
-      "triggersRebellionOnAbort": false,
-      "triggersRebellionOnAttempt": false,
-      "disturbsPrisoner": false,
-      "repeatableOnPlanet": true,
-      "assetRefs": {
-        "icon": "assets/icons/mission_J.svg"
-      },
-      "assignPrerequisites": [
-        {
-          "kind": "enemy_present_in_environ",
-          "unitKind": "military"
-        }
-      ],
-      "bonusDrawFormula": {
-        "terms": [
-          {
-            "kind": "max_group_stat",
-            "stat": "leadership",
-            "coefficient": 1
-          }
-        ]
-      },
-      "outcomesByLetterCount": {
-        "1": [
-          {
-            "kind": "eliminate_enemy_units",
-            "maxUnits": 1,
-            "targetScope": "environ",
-            "chooser": "phasing"
-          }
-        ],
-        "2": [
-          {
-            "kind": "eliminate_enemy_units",
-            "maxUnits": 2,
-            "targetScope": "environ",
-            "chooser": "phasing"
-          }
-        ]
-      },
-      "availableTiers": [
-        "galactic"
-      ],
-      "description": "Extended Tier 2–3 campaign mission."
-    },
-    {
-      "id": "mis_fp_orbital_strike_hegemony",
-      "code": "J",
-      "role": "hegemony",
-      "name": "Orbital Strike",
-      "allowedForCamp": false,
-      "minLetters": 1,
-      "maxLetters": 2,
-      "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "direct_check",
-      "checkAttribute": "spaceLeadership",
-      "triggersRebellionOnAbort": true,
-      "triggersRebellionOnAttempt": false,
-      "disturbsPrisoner": false,
-      "repeatableOnPlanet": true,
-      "assetRefs": {
-        "icon": "assets/icons/mission_J.svg"
-      },
-      "assignPrerequisites": [
-        {
-          "kind": "enemy_present_in_environ",
-          "unitKind": "military"
-        }
-      ],
-      "bonusDrawFormula": {
-        "terms": [
-          {
-            "kind": "max_group_stat",
-            "stat": "leadership",
-            "coefficient": 1
-          }
-        ]
-      },
-      "outcomesByLetterCount": {
-        "1": [
-          {
-            "kind": "eliminate_enemy_units",
-            "maxUnits": 1,
-            "targetScope": "environ",
-            "chooser": "phasing"
-          }
-        ],
-        "2": [
-          {
-            "kind": "eliminate_enemy_units",
-            "maxUnits": 2,
-            "targetScope": "environ",
-            "chooser": "phasing"
-          }
-        ]
-      },
-      "availableTiers": [
-        "galactic"
-      ],
-      "description": "Extended Tier 2–3 campaign mission."
-    },
-    {
-      "id": "mis_fp_special_quest_insurgent",
-      "code": "Q",
-      "role": "insurgent",
-      "name": "Special Quest",
-      "allowedForCamp": false,
-      "minLetters": 1,
-      "maxLetters": 2,
-      "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "environ_size",
-      "checkAttribute": "intelligence",
-      "triggersRebellionOnAbort": false,
-      "triggersRebellionOnAttempt": false,
-      "disturbsPrisoner": false,
-      "repeatableOnPlanet": true,
-      "assetRefs": {
-        "icon": "assets/icons/mission_Q.svg"
-      },
-      "assignPrerequisites": [
-        {
-          "kind": "actor_role",
-          "role": "insurgent"
-        }
-      ],
-      "bonusDrawFormula": {
-        "terms": [
-          {
-            "kind": "max_group_stat",
-            "stat": "intelligence",
-            "coefficient": 1
-          }
-        ]
-      },
-      "outcomesByLetterCount": {
-        "1": [
-          {
-            "kind": "set_intel_objective"
-          }
-        ],
-        "2": [
-          {
-            "kind": "set_intel_objective"
-          },
-          {
-            "kind": "acquire_possession",
-            "count": 1
-          }
-        ]
-      },
-      "availableTiers": [
-        "galactic"
-      ],
-      "description": "Extended Tier 2–3 campaign mission."
-    },
-    {
-      "id": "mis_fp_question_prisoner_hegemony",
-      "code": "Q",
-      "role": "hegemony",
-      "name": "Question Prisoner",
-      "allowedForCamp": false,
-      "minLetters": 1,
-      "maxLetters": 2,
-      "multiLetterBehavior": "bank_or_continue",
-      "actionDrawMode": "environ_size",
-      "checkAttribute": "intelligence",
-      "triggersRebellionOnAbort": false,
-      "triggersRebellionOnAttempt": false,
-      "disturbsPrisoner": true,
-      "repeatableOnPlanet": true,
-      "assetRefs": {
-        "icon": "assets/icons/mission_Q.svg"
-      },
-      "assignPrerequisites": [
-        {
-          "kind": "actor_role",
-          "role": "hegemony"
-        },
-        {
-          "kind": "enemy_prisoner_present",
-          "scope": "environ"
-        }
-      ],
-      "bonusDrawFormula": {
-        "terms": [
-          {
-            "kind": "max_group_stat",
-            "stat": "intelligence",
-            "coefficient": 1
-          }
-        ]
-      },
-      "outcomesByLetterCount": {
-        "1": [
-          {
-            "kind": "set_intel_objective"
-          }
-        ],
-        "2": [
-          {
-            "kind": "set_intel_objective"
-          },
-          {
-            "kind": "detect_operatives",
-            "scope": "enemy_on_planet"
-          }
-        ]
-      },
-      "availableTiers": [
-        "galactic"
-      ],
-      "description": "Extended Tier 2–3 campaign mission."
+      "description": "Draw a concealed possession (weapon, object, or companion) from the campaign pool.",
+      "tacticalHint": "Possessions remain hidden from the Directorate until declared or triggered."
     }
   ]
 }

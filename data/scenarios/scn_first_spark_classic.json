@@ -1,0 +1,158 @@
+{
+  "scenarios": [
+    {
+      "id": "scn_first_spark_classic",
+      "name": "First Spark (Classic)",
+      "description": "Hard asymmetric challenge for the Compact: three operatives enter from space with zero starting gear against fortified Level 2/1/0 Directorate defenses in Kestrel Reach.",
+      "difficultyLabel": "Hard for the Compact · Classic-Format Challenge",
+      "recommendedTutorial": false,
+      "estimatedMinutes": "25–45 min",
+      "briefing": {
+        "summary": "Kestrel Reach stands firmly in Sovereign Directorate hands: Kestrel Prime is Neutral (0) under a Level 2 Defense Base, Verdigris is Loyal (+1) behind a Level 1 grid, and Thalassa IV is Patriotic (+2) with a Level 0 sensor screen. Aboard Salt Needle, three Compact operatives—Mira Solen, Dax Morr, and field medic Sera Kade—slip into orbit with zero starting contraband to crack the cordon from space. Captain Drake commands the Directorate garrison alongside Agent Ruth. Every world pushed into rebellion queues a fresh Directorate Line Regiment for the Directorate's next movement phase, so seize one world outright rather than trading points.",
+        "insurgentObjective": "Hard challenge: taking control of any single world wins immediately and is your primary route to victory. Reaching 12 VP at the end of turn 6 also wins, though it is a steep long shot against this garrison. Rebellions yield +6 VP and Unrest (−2) worlds neither in rebellion nor Compact-controlled yield +3 VP, while Patriotic (+2) worlds subtract 2 VP each. Directorate officers killed/captured (+1/+2 VP), Compact operatives lost (−1/−2 VP), and the Intelligence objective (±1 VP) also apply.",
+        "hegemonyObjective": "Prevent the Compact from controlling any single world and hold the Compact below 12 VP at the end of turn 6, or win immediately by controlling all three worlds while neutralizing every active Compact operative outside the reserves. A shipless elite officer (Captain Drake) on a Directorate-controlled planet may receive a standard-pool replacement transport at Directorate turn end if active transport count falls below starting strength.",
+        "historicalNote": "Archival Dossier 01-C — The initial Salt Needle infiltration entered Kestrel Reach without caches or local militias against entrenched sector garrisons."
+      },
+      "setupMode": "early_uprising",
+      "ruleset": {
+        "schemaVersion": 1,
+        "tier": "star_system",
+        "baseline": "official_2e",
+        "corrections": {
+          "officialErrata": true,
+          "officialFaq": true,
+          "scannerVsLevel0Mode": "faq_down",
+          "possessionClassification": "faq",
+          "detectionDeclineMode": "mandatory_when_eligible",
+          "sameCardLoyaltyAndRebellion": "strictly_subsequent_draw"
+        },
+        "visibility": {
+          "undetectedOperativeVisibility": "public_untargetable",
+          "possessionCountsVisible": false,
+          "missionAssignmentsVisible": true
+        },
+        "variantFlags": {
+          "keepMobileRevealed": false,
+          "rebellionControlIgnoresPdb": false,
+          "actionResolutionMode": "card_deck"
+        }
+      },
+      "turnLimit": 6,
+      "activeSystemIds": [
+        "sys_kestrel_reach"
+      ],
+      "planetOverrides": {
+        "pln_kestrel_prime": {
+          "loyalty": 0,
+          "pdbLevel": 2,
+          "pdbStatus": "up"
+        },
+        "pln_verdigris": {
+          "loyalty": 1,
+          "pdbLevel": 1,
+          "pdbStatus": "up"
+        },
+        "pln_thalassa_iv": {
+          "loyalty": 2,
+          "pdbLevel": 0,
+          "pdbStatus": "up"
+        }
+      },
+      "reserveOperativeIds": [
+        "op_talia_voss",
+        "op_bren_kalloway",
+        "op_corin_hale",
+        "op_vesper_lin",
+        "cmd_marcus_halden",
+        "cmd_veronica_kess",
+        "cmd_aldrich_vorn"
+      ],
+      "startingForces": {
+        "hegemony": {
+          "units": [
+            {
+              "unitTemplateId": "unit_heg_line_regiment",
+              "count": 1
+            },
+            {
+              "unitTemplateId": "unit_heg_patrol_corvette",
+              "count": 3
+            },
+            {
+              "unitTemplateId": "unit_heg_militia",
+              "count": 3
+            }
+          ],
+          "operativeIds": [
+            "cmd_helena_drake",
+            "cmd_cassian_ruth"
+          ],
+          "transportIds": [
+            "trp_dir_pool_cutter"
+          ]
+        },
+        "insurgent": {
+          "units": [],
+          "operativeIds": [
+            "op_mira_solen",
+            "op_dax_morr",
+            "op_sera_kade"
+          ],
+          "transportIds": [
+            "trp_salt_needle"
+          ],
+          "possessionIds": []
+        }
+      },
+      "reinforcements": [
+        {
+          "id": "reinf_heg_classic_rebellion_line",
+          "role": "hegemony",
+          "trigger": {
+            "kind": "on_planet_enters_rebellion",
+            "countPerOccurrence": 1
+          },
+          "unitTemplateId": "unit_heg_line_regiment",
+          "count": 1
+        }
+      ],
+      "victorySchedule": {
+        "vpThreshold": 12,
+        "insurgentControlledPlanet": 9,
+        "rebellionPlanet": 6,
+        "unrestNonRebellionPlanet": 3,
+        "patrioticPlanet": -2,
+        "killedEnemyOperative": 1,
+        "killedFriendlyOperative": -1,
+        "capturedEnemyOperative": 2,
+        "capturedFriendlyOperative": -2,
+        "insurgentIntelObjective": 1,
+        "hegemonyIntelObjective": -1
+      },
+      "instantVictory": {
+        "insurgent": {
+          "kind": "any_planet_controlled",
+          "role": "insurgent"
+        },
+        "hegemony": {
+          "kind": "all_of",
+          "predicates": [
+            {
+              "kind": "all_planets_controlled",
+              "role": "hegemony"
+            },
+            {
+              "kind": "min_operatives_neutralized",
+              "targetRole": "insurgent",
+              "count": "all"
+            }
+          ]
+        }
+      },
+      "assetRefs": {
+        "scenarioMap": "assets/maps/map_sys_kestrel_reach.svg",
+        "briefingArt": "assets/ui/briefing_first_spark.svg"
+      }
+    }
+  ]
+}

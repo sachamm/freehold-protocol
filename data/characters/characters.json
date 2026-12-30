@@ -18,7 +18,6 @@
         "pln_kestrel_prime"
       ],
       "startsInReserve": false,
-      "signatureTransportId": "trp_glass_wren",
       "tags": [
         "diplomat",
         "leader"
@@ -26,35 +25,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_talia_voss.svg"
       },
-      "traits": [
-        {
-          "id": "trait_charter_envoy",
-          "label": "Charter Envoy (+1 Diplomacy Mission Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "D"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "D"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Charter Envoy & Cell Coordinator",
       "bio": "Former trade mediator from Kestrel Prime who turned her diplomatic credentials into the backbone of the Kestrel Compact cell.",
-      "tacticalHint": "Assign Talia to Diplomacy (D) missions — her Charter Envoy trait grants +1 bonus draw."
+      "tacticalHint": "Diplomacy 4 adds four bonus draws to Charter Diplomacy (D); also brings Leadership 3 and flies Glass Wren (Maneuver 4) when deployed together."
     },
     {
       "id": "op_bren_kalloway",
@@ -74,7 +47,6 @@
         "pln_verdigris"
       ],
       "startsInReserve": false,
-      "signatureTransportId": "trp_cinder_dart",
       "tags": [
         "intelligence",
         "saboteur"
@@ -82,37 +54,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_bren_kalloway.svg"
       },
-      "traits": [
-        {
-          "id": "trait_signal_intuition",
-          "label": "Signal Intuition (+1 Intel & Sabotage Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "I",
-              "S"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "I",
-                "S"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Signals Analyst & Saboteur",
       "bio": "Dockyard telemetry specialist capable of spoofing customs relays and locating weak nodes in Directorate infrastructure.",
-      "tacticalHint": "Strong Intelligence (4) and Signal Intuition (+1 I/S bonus draw). Excels on Kestrel Prime raids."
+      "tacticalHint": "Intelligence 4 resists enemy searches and adds four bonus draws on Field Reconnaissance (I) and Targeted Elimination (A). Cell Sabotage (S) has no attribute bonus; flies Cinder Dart when deployed together (Maneuver 5, capped at pilot Navigation + 1 for Evasion 5 with Bren, or Evasion 9 with a Navigation 4 pilot)."
     },
     {
       "id": "op_mira_solen",
@@ -140,27 +84,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_mira_solen.svg"
       },
-      "traits": [
-        {
-          "id": "trait_iron_resolve",
-          "label": "Iron Resolve (-1 Wound in Character Combat)",
-          "boostable": false,
-          "trigger": "on_character_combat",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "wound_reduction",
-              "delta": 1,
-              "combatSide": "any",
-              "appliesTo": "owner",
-              "duration": "combat"
-            }
-          ]
-        }
-      ],
       "title": "Vanguard Shock Captain",
       "bio": "Veteran deep-sea salvage enforcer from Thalassa IV whose armored resolve anchors the Compact's toughest strike teams.",
-      "tacticalHint": "Highest Tier 1 Combat (6) and Endurance (5) with Iron Resolve (-1 wound). Pair with Capture or Assassination teams."
+      "tacticalHint": "Combat 6 and Endurance 5 make her the Compact's toughest fighter. Pair her with a diplomat or infiltrator to protect them; owns signature vessel Salt Needle (Maneuver 3, 6 passengers)."
     },
     {
       "id": "op_corin_hale",
@@ -180,7 +106,6 @@
         "pln_kestrel_prime"
       ],
       "startsInReserve": false,
-      "signatureTransportId": "trp_velar_kite",
       "tags": [
         "pilot",
         "navigator"
@@ -188,30 +113,13 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_corin_hale.svg"
       },
-      "traits": [
-        {
-          "id": "trait_slipstream_pilot",
-          "label": "Slipstream Pilot (+1 Evasion on Detection)",
-          "boostable": true,
-          "trigger": "on_detection_check",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "evasion",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Blockade Pilot & Astrogator",
       "bio": "Free-port courier pilot who threads cargo skiffs beneath orbital defense grids without tripping beacons.",
-      "tacticalHint": "Use Corin to pilot key operative insertions past Level 1–2 Defense Bases."
+      "tacticalHint": "Navigation 4 paired with Velar Kite (Maneuver 4) delivers Evasion 8 past orbital Defense Bases, or Evasion 9 aboard Cinder Dart."
     },
     {
       "id": "op_vesper_lin",
-      "name": "Vesper Lin",
+      "name": "Vesper Tarn",
       "role": "insurgent",
       "characterClass": "operative",
       "combat": 4,
@@ -234,26 +142,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_vesper_lin.svg"
       },
-      "traits": [
-        {
-          "id": "trait_ghost_step",
-          "label": "Ghost Step (+2 Hiding vs Search)",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "hiding",
-              "delta": 2,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Ghost Infiltrator",
       "bio": "Silent urban courier operating behind a violet phase-scarf, slipping past patrol sweeps with uncanny calm.",
-      "tacticalHint": "Ideal solo operative for low-signature Sabotage and Intelligence draws inside heavily garrisoned environs."
+      "tacticalHint": "Intelligence 4 resists enemy searches and adds four bonus draws on Field Reconnaissance (I) or Targeted Elimination (A); Combat 4 backs Vesper up if caught."
     },
     {
       "id": "op_dax_morr",
@@ -280,35 +171,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_op_dax_morr.svg"
       },
-      "traits": [
-        {
-          "id": "trait_jailbreak_specialist",
-          "label": "Jailbreak Specialist (+1 Rescue Mission Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "F"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "F"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Extraction Specialist",
-      "bio": "Former Verdigris canyon tracker who broke three rebel organizers out of customs lockups before joining the Compact.",
-      "tacticalHint": "Reserve operative ready to bolster Rescue (F) missions or reinforce depleted strike teams."
+      "bio": "Former Verdigris canyon tracker who broke three union organizers out of customs lockups before joining the Compact.",
+      "tacticalHint": "Combat 5 and Endurance 4 provide durable escort strength for Extract Detainees (F) and contested strike teams."
     },
     {
       "id": "op_sera_kade",
@@ -352,669 +217,7 @@
       ],
       "title": "Field Medic & Mediator",
       "bio": "Pelagic trauma surgeon whose quiet bedside manner calms hostile stevedores and patches wounded cells between sweeps.",
-      "tacticalHint": "Reserve healer and secondary diplomat — strong insurance against tough wound attrition."
-    },
-    {
-      "id": "op_joren_vel",
-      "name": "Joren Vel",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 3,
-      "endurance": 4,
-      "intelligence": 3,
-      "leadership": 3,
-      "groundLeadership": 2,
-      "spaceLeadership": 4,
-      "diplomacy": 2,
-      "navigation": 4,
-      "evasion": 3,
-      "homePlanetIds": [
-        "pln_velar_prime"
-      ],
-      "startsInReserve": false,
-      "signatureTransportId": "trp_amber_lark",
-      "tags": [
-        "pilot",
-        "naval"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_joren_vel.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_blockade_tactician",
-          "label": "Blockade Tactician (+1 Navigation)",
-          "boostable": true,
-          "trigger": "passive",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "navigation",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "passive"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_nyla_korr",
-      "name": "Nyla Korr",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 3,
-      "endurance": 4,
-      "intelligence": 4,
-      "leadership": 2,
-      "groundLeadership": 2,
-      "spaceLeadership": 2,
-      "diplomacy": 1,
-      "navigation": 3,
-      "evasion": 2,
-      "homePlanetIds": [
-        "pln_korra_forge"
-      ],
-      "startsInReserve": false,
-      "signatureTransportId": "trp_iron_sparrow",
-      "tags": [
-        "repair",
-        "saboteur"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_nyla_korr.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_foundry_rigger",
-          "label": "Foundry Rigger (+1 Sabotage & Heist Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "S",
-              "H"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "S",
-                "H"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_kael_dorn",
-      "name": "Kael Dorn",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 5,
-      "endurance": 4,
-      "intelligence": 2,
-      "leadership": 4,
-      "groundLeadership": 4,
-      "spaceLeadership": 1,
-      "diplomacy": 2,
-      "navigation": 2,
-      "evasion": 2,
-      "homePlanetIds": [
-        "pln_cinder_ford"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "leader",
-        "uprising"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_kael_dorn.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_uprising_captain",
-          "label": "Uprising Captain (+1 Military Combat Shift)",
-          "boostable": false,
-          "trigger": "on_military_combat",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "military_combat_shift",
-              "delta": 1,
-              "appliesTo": "owner_force",
-              "duration": "combat"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_orla_venn",
-      "name": "Orla Venn",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 3,
-      "endurance": 3,
-      "intelligence": 4,
-      "leadership": 2,
-      "groundLeadership": 1,
-      "spaceLeadership": 2,
-      "diplomacy": 2,
-      "navigation": 3,
-      "evasion": 4,
-      "homePlanetIds": [
-        "pln_red_anchorage"
-      ],
-      "startsInReserve": false,
-      "signatureTransportId": "trp_ghost_skiff",
-      "tags": [
-        "stealth",
-        "intelligence"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_orla_venn.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_counter_sweep_decoy",
-          "label": "Counter-Sweep Decoy (+2 Hiding vs Operative Search)",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "hiding",
-              "delta": 2,
-              "searcherKinds": [
-                "operative"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_torin_ash",
-      "name": "Torin Ash",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 3,
-      "endurance": 4,
-      "intelligence": 3,
-      "leadership": 2,
-      "groundLeadership": 2,
-      "spaceLeadership": 1,
-      "diplomacy": 4,
-      "navigation": 2,
-      "evasion": 2,
-      "homePlanetIds": [
-        "pln_sable_citadel"
-      ],
-      "royalAffiliationIds": [
-        "sov_archon_verek"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "diplomat",
-        "royalty"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_torin_ash.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_sable_envoy",
-          "label": "Sable Charter Envoy (+1 Sovereign & Diplomacy Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "D",
-              "E"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "D",
-                "E"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_lyra_chen",
-      "name": "Lyra Chen",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 2,
-      "endurance": 3,
-      "intelligence": 5,
-      "leadership": 1,
-      "groundLeadership": 1,
-      "spaceLeadership": 2,
-      "diplomacy": 3,
-      "navigation": 2,
-      "evasion": 3,
-      "homePlanetIds": [
-        "pln_lumen_prime"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "intelligence",
-        "comms"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_lyra_chen.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_archive_cipher",
-          "label": "Archive Cipher (+1 Recon Mission Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "I",
-              "Q"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "I",
-                "Q"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_soren_krell",
-      "name": "Soren Krell",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 4,
-      "endurance": 4,
-      "intelligence": 3,
-      "leadership": 4,
-      "groundLeadership": 3,
-      "spaceLeadership": 5,
-      "diplomacy": 2,
-      "navigation": 4,
-      "evasion": 3,
-      "homePlanetIds": [
-        "pln_aurelia_prime"
-      ],
-      "startsInReserve": false,
-      "signatureTransportId": "trp_drifter_crow",
-      "tags": [
-        "naval",
-        "leader"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_soren_krell.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_defector_commodore",
-          "label": "Defector Commodore (+1 Military Combat Shift)",
-          "boostable": false,
-          "trigger": "on_military_combat",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "military_combat_shift",
-              "delta": 1,
-              "appliesTo": "owner_force",
-              "duration": "combat"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_amara_syra",
-      "name": "Amara Syra",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 2,
-      "endurance": 3,
-      "intelligence": 4,
-      "leadership": 2,
-      "groundLeadership": 1,
-      "spaceLeadership": 2,
-      "diplomacy": 5,
-      "navigation": 2,
-      "evasion": 3,
-      "homePlanetIds": [
-        "pln_syra_spire"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "diplomat",
-        "archive"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_amara_syra.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_syrani_mediator",
-          "label": "Syrani Mediator (+1 Diplomacy)",
-          "boostable": true,
-          "trigger": "passive",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "diplomacy",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "passive"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_garrett_voss",
-      "name": "Garrett Voss",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 6,
-      "endurance": 4,
-      "intelligence": 3,
-      "leadership": 2,
-      "groundLeadership": 2,
-      "spaceLeadership": 1,
-      "diplomacy": 1,
-      "navigation": 2,
-      "evasion": 3,
-      "homePlanetIds": [
-        "pln_khorvath_forge"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "combat",
-        "assassin"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_garrett_voss.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_strike_operative",
-          "label": "Strike Operative (+1 Elimination Mission Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "A"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "A"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_selene_teth",
-      "name": "Selene Teth",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 4,
-      "endurance": 4,
-      "intelligence": 3,
-      "leadership": 2,
-      "groundLeadership": 2,
-      "spaceLeadership": 3,
-      "diplomacy": 2,
-      "navigation": 4,
-      "evasion": 3,
-      "homePlanetIds": [
-        "pln_tethys_deep"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "navigator",
-        "pelagic"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_selene_teth.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_abyssal_guide",
-          "label": "Abyssal Guide (+2 Hiding in Liquid Environs)",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "liquid"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "hiding",
-              "delta": 2,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_riven_cairn",
-      "name": "Riven Cairn",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 4,
-      "endurance": 4,
-      "intelligence": 3,
-      "leadership": 1,
-      "groundLeadership": 1,
-      "spaceLeadership": 1,
-      "diplomacy": 1,
-      "navigation": 3,
-      "evasion": 4,
-      "homePlanetIds": [
-        "pln_far_cairn"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "stealth",
-        "survival"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_riven_cairn.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_frontier_stalker",
-          "label": "Frontier Stalker (+2 Hiding in Wild & Fire Environs)",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "wild",
-              "fire"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "hiding",
-              "delta": 2,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_ines_valen",
-      "name": "Ines Valen",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 2,
-      "endurance": 3,
-      "intelligence": 4,
-      "leadership": 3,
-      "groundLeadership": 2,
-      "spaceLeadership": 2,
-      "diplomacy": 5,
-      "navigation": 2,
-      "evasion": 3,
-      "homePlanetIds": [
-        "pln_valen_court"
-      ],
-      "royalAffiliationIds": [
-        "sov_chancellor_orla"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "diplomat",
-        "royalty"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_ines_valen.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_valen_patronage",
-          "label": "Valen Patronage (+1 Sovereign & Diplomacy Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "D",
-              "E"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "D",
-                "E"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "op_malik_orv",
-      "name": "Malik Orv",
-      "role": "insurgent",
-      "characterClass": "operative",
-      "combat": 3,
-      "endurance": 4,
-      "intelligence": 4,
-      "leadership": 2,
-      "groundLeadership": 2,
-      "spaceLeadership": 1,
-      "diplomacy": 2,
-      "navigation": 2,
-      "evasion": 2,
-      "homePlanetIds": [
-        "pln_solis_haven"
-      ],
-      "startsInReserve": false,
-      "tags": [
-        "medic",
-        "repair"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_op_malik_orv.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_combat_surgeon",
-          "label": "Combat Surgeon (Heal Same Stack at Turn Start)",
-          "boostable": false,
-          "trigger": "turn_start",
-          "effects": [
-            {
-              "kind": "heal_operatives",
-              "scope": "same_stack",
-              "amount": "all"
-            }
-          ]
-        }
-      ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "tacticalHint": "Field Triage heals all wounded operatives in her stack at the start of your turn; also brings Intelligence 4 and Diplomacy 3."
     },
     {
       "id": "cmd_marcus_halden",
@@ -1032,7 +235,6 @@
       "evasion": 2,
       "eliteOfficer": true,
       "startsInReserve": false,
-      "signatureTransportId": "trp_dir_courier_alpha",
       "tags": [
         "officer",
         "garrison"
@@ -1040,26 +242,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_marcus_halden.svg"
       },
-      "traits": [
-        {
-          "id": "trait_fortified_command",
-          "label": "Fortified Command (+1 Military Combat Shift)",
-          "boostable": false,
-          "trigger": "on_military_combat",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "military_combat_shift",
-              "delta": 1,
-              "appliesTo": "owner_force",
-              "duration": "combat"
-            }
-          ]
-        }
-      ],
       "title": "Sector Marshal",
       "bio": "Seasoned Directorate garrison officer tasked with keeping Kestrel Reach orderly, taxed, and free of sedition.",
-      "tacticalHint": "Strong Ground Leadership anchors military combats and deters Compact uprisings."
+      "tacticalHint": "Leadership 4, Combat 5, and Endurance 5 anchor Directorate ground combats and Regime Purge (C) missions; flies Directorate Courier Alpha when deployed together."
     },
     {
       "id": "cmd_veronica_kess",
@@ -1077,7 +262,6 @@
       "evasion": 3,
       "eliteOfficer": true,
       "startsInReserve": false,
-      "signatureTransportId": "trp_dir_inquisitor_yacht",
       "tags": [
         "inquisitor",
         "agent"
@@ -1085,32 +269,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_veronica_kess.svg"
       },
-      "traits": [
-        {
-          "id": "trait_urban_sweep",
-          "label": "Urban Sweep (+1 Search in Urban Environs)",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "urban"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "search",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "ISD Inquisitor",
-      "bio": "Relentless Internal Security investigator famous for dismantling hidden courier cells across the outer rim.",
-      "tacticalHint": "High Intelligence & Search synergy. Detach from military stacks before running operative searches."
+      "bio": "Relentless Internal Security Directorate (ISD) investigator famous for dismantling hidden courier cells across the Kestrel Marches.",
+      "tacticalHint": "Intelligence 4 and Combat 4 excel at searching detected Compact operatives and running ISD Surveillance (I); any eligible officer can search and becomes detected. Flies Inquisitor's Yacht when deployed together."
     },
     {
       "id": "cmd_aldrich_vorn",
@@ -1135,35 +296,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_aldrich_vorn.svg"
       },
-      "traits": [
-        {
-          "id": "trait_loyalty_decree",
-          "label": "Loyalty Decree (+1 Pacify Uprising Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "R"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "R"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "Political Commissar",
       "bio": "Orthodox Directorate envoy wielding patronage, propaganda, and harsh reprisals to roll back planetary unrest.",
-      "tacticalHint": "Primary Stop Rebellion (2 R) and loyalist Diplomacy specialist."
+      "tacticalHint": "Diplomacy 4 makes him the Directorate's strongest envoy in Kestrel Reach. Pacify Uprising (2 R) has no attribute bonus, so any officer can lead it."
     },
     {
       "id": "cmd_helena_drake",
@@ -1188,26 +323,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_helena_drake.svg"
       },
-      "traits": [
-        {
-          "id": "trait_orbital_cordon",
-          "label": "Orbital Cordon (+1 Navigation)",
-          "boostable": true,
-          "trigger": "passive",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "navigation",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "passive"
-            }
-          ]
-        }
-      ],
       "title": "Orbital Patrol Captain",
       "bio": "Sharp naval tactician specializing in blockade interdiction and rapid orbital response along the Kestrel lanes.",
-      "tacticalHint": "Reserve commander strengthening space leadership and orbital patrol coordination."
+      "tacticalHint": "Navigation 4, Combat 4, and Leadership 3 give the Directorate a fast pool-transport pilot and versatile garrison leader."
     },
     {
       "id": "cmd_cassian_ruth",
@@ -1232,469 +350,9 @@
       "assetRefs": {
         "portrait": "assets/portraits/portrait_cmd_cassian_ruth.svg"
       },
-      "traits": [
-        {
-          "id": "trait_wild_pursuit",
-          "label": "Wild Pursuit (+1 Search in Wild Environs)",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "wild",
-              "fire"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "search",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
       "title": "ISD Field Tracker",
-      "bio": "Visor-equipped wilderness hunter trained to flush rebel cells out of canopy wetlands and strip-mine basins.",
-      "tacticalHint": "Reserve counter-insurgency specialist ideal for sweeping detected wild-terrain operatives."
-    },
-    {
-      "id": "cmd_tiberius_varn",
-      "name": "High Admiral Varn",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 4,
-      "endurance": 5,
-      "intelligence": 3,
-      "leadership": 4,
-      "groundLeadership": 2,
-      "spaceLeadership": 5,
-      "diplomacy": 2,
-      "navigation": 4,
-      "evasion": 2,
-      "eliteOfficer": true,
-      "startsInReserve": false,
-      "tags": [
-        "officer",
-        "admiral"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_tiberius_varn.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_fleet_supremacy",
-          "label": "Fleet Supremacy (+1 Military Combat Shift)",
-          "boostable": false,
-          "trigger": "on_military_combat",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "military_combat_shift",
-              "delta": 1,
-              "appliesTo": "owner_force",
-              "duration": "combat"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "cmd_sylvia_marn",
-      "name": "Prefect Marn",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 2,
-      "endurance": 4,
-      "intelligence": 4,
-      "leadership": 3,
-      "groundLeadership": 2,
-      "spaceLeadership": 2,
-      "diplomacy": 4,
-      "navigation": 2,
-      "evasion": 2,
-      "eliteOfficer": false,
-      "startsInReserve": false,
-      "tags": [
-        "governor",
-        "diplomat"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_sylvia_marn.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_provincial_mandate",
-          "label": "Provincial Mandate (+1 Diplomacy Mission Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "D"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "D"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "cmd_gideon_khor",
-      "name": "Colonel Khor",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 6,
-      "endurance": 5,
-      "intelligence": 2,
-      "leadership": 4,
-      "groundLeadership": 5,
-      "spaceLeadership": 1,
-      "diplomacy": 1,
-      "navigation": 2,
-      "evasion": 2,
-      "eliteOfficer": true,
-      "startsInReserve": false,
-      "tags": [
-        "officer",
-        "assault"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_gideon_khor.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_shock_assault",
-          "label": "Shock Assault (+1 Military Combat Shift)",
-          "boostable": false,
-          "trigger": "on_military_combat",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "military_combat_shift",
-              "delta": 1,
-              "appliesTo": "owner_force",
-              "duration": "combat"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "cmd_nadia_crane",
-      "name": "Hunter-Agent Crane",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 6,
-      "endurance": 4,
-      "intelligence": 4,
-      "leadership": 1,
-      "groundLeadership": 1,
-      "spaceLeadership": 1,
-      "diplomacy": 1,
-      "navigation": 3,
-      "evasion": 4,
-      "eliteOfficer": false,
-      "startsInReserve": true,
-      "tags": [
-        "agent",
-        "assassin"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_nadia_crane.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_sanction_hunter",
-          "label": "Sanction Hunter (+1 Sanction Target Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "A"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "A"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "cmd_octavius_greene",
-      "name": "Grand Marshal Greene",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 5,
-      "endurance": 5,
-      "intelligence": 4,
-      "leadership": 5,
-      "groundLeadership": 5,
-      "spaceLeadership": 4,
-      "diplomacy": 3,
-      "navigation": 3,
-      "evasion": 2,
-      "eliteOfficer": true,
-      "startsInReserve": false,
-      "tags": [
-        "officer",
-        "supreme_commander"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_octavius_greene.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_theater_coordination",
-          "label": "Theater Coordination (+1 Leadership)",
-          "boostable": false,
-          "trigger": "passive",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "leadership",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "passive"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "cmd_beatrice_lor",
-      "name": "Director Lor",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 3,
-      "endurance": 4,
-      "intelligence": 5,
-      "leadership": 3,
-      "groundLeadership": 2,
-      "spaceLeadership": 2,
-      "diplomacy": 2,
-      "navigation": 2,
-      "evasion": 3,
-      "eliteOfficer": true,
-      "startsInReserve": false,
-      "tags": [
-        "inquisitor",
-        "isd_chief"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_beatrice_lor.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_isd_dragnet",
-          "label": "ISD Dragnet (+1 Surveillance & Inquiry Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "I",
-              "Q"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "I",
-                "Q"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "cmd_darius_kane",
-      "name": "Admiral Kane",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 4,
-      "endurance": 4,
-      "intelligence": 3,
-      "leadership": 4,
-      "groundLeadership": 2,
-      "spaceLeadership": 5,
-      "diplomacy": 1,
-      "navigation": 4,
-      "evasion": 2,
-      "eliteOfficer": true,
-      "startsInReserve": true,
-      "tags": [
-        "officer",
-        "admiral"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_darius_kane.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_orbital_barrage",
-          "label": "Orbital Barrage (+1 Orbital Strike Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "J"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "J"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "cmd_valeria_sorn",
-      "name": "Envoy Sorn",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 2,
-      "endurance": 3,
-      "intelligence": 4,
-      "leadership": 2,
-      "groundLeadership": 1,
-      "spaceLeadership": 1,
-      "diplomacy": 5,
-      "navigation": 2,
-      "evasion": 3,
-      "eliteOfficer": false,
-      "startsInReserve": true,
-      "tags": [
-        "diplomat",
-        "royalty"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_valeria_sorn.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_directorate_envoy",
-          "label": "Directorate Envoy (+1 Diplomacy & Sovereign Draw)",
-          "boostable": true,
-          "trigger": "on_declare_mission",
-          "when": {
-            "kind": "mission_code_in",
-            "codes": [
-              "D",
-              "E"
-            ]
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
-              "delta": 1,
-              "missionCodeFilter": [
-                "D",
-                "E"
-              ],
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
-    },
-    {
-      "id": "cmd_lorenz_falk",
-      "name": "Major Falk",
-      "role": "hegemony",
-      "characterClass": "commander",
-      "combat": 5,
-      "endurance": 4,
-      "intelligence": 3,
-      "leadership": 3,
-      "groundLeadership": 3,
-      "spaceLeadership": 2,
-      "diplomacy": 1,
-      "navigation": 2,
-      "evasion": 2,
-      "eliteOfficer": false,
-      "startsInReserve": true,
-      "tags": [
-        "officer",
-        "garrison"
-      ],
-      "assetRefs": {
-        "portrait": "assets/portraits/portrait_cmd_lorenz_falk.svg"
-      },
-      "traits": [
-        {
-          "id": "trait_frontier_enforcer",
-          "label": "Frontier Enforcer (+1 Search)",
-          "boostable": true,
-          "trigger": "on_search_attempt",
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "search",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        }
-      ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "bio": "Internal Security Directorate (ISD) wilderness hunter equipped with thermal visors to flush Compact cells out of canopy wetlands and strip-mine basins.",
+      "tacticalHint": "Combat 5, Endurance 4, and Intelligence 4 make Ruth a lethal counter-insurgency hunter on searches and Sanction Target (A) missions."
     }
   ]
 }

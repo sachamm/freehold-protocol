@@ -1,25 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Bren Kalloway">
   <title>Bren Kalloway — Freehold Compact Signals Operative</title>
+  <desc>Octagonal dossier portrait of Bren Kalloway, Freehold Compact signals operative wearing a dark signals jacket and cyan tactical optic.</desc>
   <defs>
     <linearGradient id="bg-bk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#192836"/><stop offset="100%" stop-color="#0C131B"/></linearGradient>
     <radialGradient id="rim-bk" cx="28%" cy="32%" r="60%"><stop offset="0%" stop-color="#3FA7D6" stop-opacity="0.34"/><stop offset="100%" stop-color="#0C131B" stop-opacity="0"/></radialGradient>
     <linearGradient id="skin-bk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C89E7C"/><stop offset="70%" stop-color="#A67C5D"/><stop offset="100%" stop-color="#78543B"/></linearGradient>
+    <clipPath id="clip-oct-bk"><polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28"/></clipPath>
   </defs>
   <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
-  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#bg-bk)" stroke="#F2B94B" stroke-width="1.2" stroke-dasharray="7 4"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#bg-bk)"/>
   <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#rim-bk)"/>
-  <path d="M20,116 L28,84 L52,74 L64,82 L76,74 L100,84 L108,116 Z" fill="#23303E" stroke="#B8C2CC" stroke-width="1.6"/>
-  <polygon points="44,76 64,96 84,76 76,70 64,80 52,70" fill="#18212A" stroke="#F0A43A" stroke-width="1.4"/>
-  <rect x="56" y="64" width="16" height="15" fill="#8C6548" stroke="#0B0F14" stroke-width="1.2"/>
-  <path d="M47,42 Q48,25 64,24 Q80,25 81,42 Q80,62 64,70 Q48,62 47,42 Z" fill="url(#skin-bk)" stroke="#0B0F14" stroke-width="1.7"/>
-  <path d="M46,38 Q48,18 66,18 Q84,19 82,40 Q76,29 63,28 Q52,29 46,38 Z" fill="#15191F" stroke="#7A8B9C" stroke-width="1.1"/>
-  <!-- Tactical cyber-monocle lens -->
-  <rect x="65" y="42" width="16" height="9" rx="2" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.6"/>
-  <circle cx="73" cy="46.5" r="3" fill="#74B4FF"/>
-  <line x1="81" y1="46.5" x2="86" y2="52" stroke="#F2B94B" stroke-width="1.5"/>
-  <line x1="51" y1="44" x2="60" y2="43" stroke="#10161B" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="55.5" cy="47.5" r="1.8" fill="#10161B"/>
-  <path d="M64,46 L61,54 L66,55" fill="none" stroke="#5A3D28" stroke-width="1.3"/>
-  <line x1="58" y1="60" x2="70" y2="59" stroke="#4D3321" stroke-width="1.9" stroke-linecap="round"/>
-  <circle cx="42" cy="96" r="4" fill="#3FA7D6" stroke="#0B0F14" stroke-width="1.2"/>
+  <g clip-path="url(#clip-oct-bk)">
+    <path d="M18.59,124 L28,84 L52,74 L64,82 L76,74 L100,84 L109.41,124 Z" fill="#23303E" stroke="#B8C2CC" stroke-width="1.6"/>
+    <polygon points="44,76 64,96 84,76 76,70 64,80 52,70" fill="#18212A" stroke="#F0A43A" stroke-width="1.4"/>
+    <rect x="56" y="64" width="16" height="17" fill="#8C6548" stroke="#0B0F14" stroke-width="1.2"/>
+    <path d="M47,42 Q48,25 64,24 Q80,25 81,42 Q80,62 64,70 Q48,62 47,42 Z" fill="url(#skin-bk)" stroke="#0B0F14" stroke-width="1.7"/>
+    <path d="M46,38 Q48,18 66,18 Q84,19 82,40 Q76,29 63,28 Q52,29 46,38 Z" fill="#15191F" stroke="#7A8B9C" stroke-width="1.1"/>
+    <rect x="65" y="42" width="16" height="9" rx="2" fill="#0B0F14" stroke="#3FA7D6" stroke-width="1.6"/>
+    <circle cx="73" cy="46.5" r="3" fill="#74B4FF"/>
+    <line x1="81" y1="46.5" x2="86" y2="52" stroke="#F2B94B" stroke-width="1.5"/>
+    <line x1="51" y1="44" x2="60" y2="43" stroke="#10161B" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="55.5" cy="47.5" r="1.8" fill="#10161B"/>
+    <path d="M64,46 L61,54 L66,55" fill="none" stroke="#5A3D28" stroke-width="1.3"/>
+    <line x1="58" y1="60" x2="70" y2="59" stroke="#4D3321" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="42" cy="96" r="4" fill="#3FA7D6" stroke="#0B0F14" stroke-width="1.2"/>
+  </g>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="none" stroke="#F2B94B" stroke-width="1.2" stroke-dasharray="7 4"/>
 </svg>

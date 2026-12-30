@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 620" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Freehold Protocol Steam Library Hero">
   <title>Freehold Protocol — Steam Library Hero Banner</title>
+  <desc>Wide library hero banner spanning the Kestrel star, distant moon, glowing planetary rim, and fleeing courier craft against deep orbital space.</desc>
   <defs>
     <linearGradient id="lh-bg" x1="0" y1="0" x2="1" y2="0.4">
       <stop offset="0%" stop-color="#05080D"/>
@@ -28,9 +29,10 @@
       <stop offset="70%" stop-color="#0D1722"/>
       <stop offset="100%" stop-color="#060A10"/>
     </radialGradient>
-    <linearGradient id="lh-rim" x1="0" y1="0" x2="1" y2="0.4">
-      <stop offset="0%" stop-color="#FFF2C6" stop-opacity="0.95"/>
-      <stop offset="42%" stop-color="#F2B94B" stop-opacity="0.8"/>
+    <linearGradient id="lh-rim" gradientUnits="userSpaceOnUse" x1="1274.16" y1="386.67" x2="1806.42" y2="223.62">
+      <stop offset="0%" stop-color="#FFF2C6" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#FFF2C6" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#F2B94B" stop-opacity="0.8"/>
       <stop offset="86%" stop-color="#74B4FF" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#74B4FF" stop-opacity="0"/>
     </linearGradient>
@@ -47,7 +49,11 @@
     <clipPath id="lh-planet-clip">
       <circle cx="1600" cy="500" r="345"/>
     </clipPath>
+    <clipPath id="lh-canvas">
+      <rect x="0" y="0" width="1920" height="620"/>
+    </clipPath>
   </defs>
+  <g clip-path="url(#lh-canvas)">
   <rect width="1920" height="620" fill="url(#lh-bg)"/>
   <rect width="1920" height="620" fill="url(#lh-nebula)"/>
   <rect width="1920" height="620" fill="url(#lh-dir)"/>
@@ -74,7 +80,7 @@
       <circle cx="1436" cy="342" r="2.2"/><circle cx="1448" cy="348" r="1.4"/><circle cx="1518" cy="296" r="2.0"/>
       <circle cx="1532" cy="304" r="1.3"/><circle cx="1632" cy="368" r="2.3"/><circle cx="1646" cy="376" r="1.4"/>
     </g>
-    <path d="M1274,384 A345,345 0 0,1 1806,226" fill="none" stroke="url(#lh-rim)" stroke-width="8"/>
+    <path d="M1274.16,386.67 A345,345 0 0,1 1806.42,223.62" fill="none" stroke="url(#lh-rim)" stroke-width="8"/>
   </g>
   <circle cx="1600" cy="500" r="345" fill="none" stroke="#74B4FF" stroke-opacity="0.52" stroke-width="2"/>
 
@@ -91,5 +97,6 @@
     <circle cx="880" cy="88" r="1.2"/><circle cx="1120" cy="72" r="1.6"/><circle cx="1440" cy="94" r="1.4"/>
     <circle cx="1760" cy="82" r="1.6"/><circle cx="960" cy="492" r="1.3"/><circle cx="710" cy="542" r="1.2"/>
     <circle cx="520" cy="508" r="1.5"/><circle cx="1090" cy="396" r="1.1"/>
+  </g>
   </g>
 </svg>

@@ -1,25 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Captain Drake">
   <title>Captain Drake — Sovereign Directorate Orbital Commander</title>
+  <desc>Square dossier portrait of Captain Drake, Sovereign Directorate patrol commander wearing a naval bridge comm-set and angled brass shoulder stripes beneath a crimson rank bar.</desc>
   <defs>
     <linearGradient id="bg-hd" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#172A3E"/><stop offset="100%" stop-color="#0B131D"/></linearGradient>
     <radialGradient id="rim-hd" cx="72%" cy="26%" r="58%"><stop offset="0%" stop-color="#74B4FF" stop-opacity="0.34"/><stop offset="100%" stop-color="#0B131D" stop-opacity="0"/></radialGradient>
     <linearGradient id="skin-hd" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#BC9173"/><stop offset="72%" stop-color="#9A7154"/><stop offset="100%" stop-color="#6F4D36"/></linearGradient>
+    <clipPath id="clip-sq-hd"><rect x="10" y="10" width="108" height="108"/></clipPath>
   </defs>
   <rect x="4" y="4" width="120" height="120" fill="#0B0F14" stroke="#74B4FF" stroke-width="3"/>
-  <rect x="10" y="10" width="108" height="108" fill="url(#bg-hd)" stroke="#EDF2F5" stroke-width="1.4"/>
+  <rect x="10" y="10" width="108" height="108" fill="url(#bg-hd)"/>
   <rect x="10" y="10" width="108" height="108" fill="url(#rim-hd)"/>
-  <rect x="14" y="14" width="100" height="9" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.2"/>
-  <path d="M18,114 L26,82 L50,74 L64,84 L78,74 L102,82 L110,114 Z" fill="#213245" stroke="#74B4FF" stroke-width="1.7"/>
-  <line x1="28" y1="86" x2="46" y2="80" stroke="#C29B57" stroke-width="3"/>
-  <line x1="82" y1="80" x2="100" y2="86" stroke="#C29B57" stroke-width="3"/>
-  <rect x="56" y="65" width="16" height="15" fill="#7D583F" stroke="#0B0F14" stroke-width="1.2"/>
-  <path d="M47,42 Q47,26 64,25 Q81,26 81,42 Q80,62 64,70 Q48,62 47,42 Z" fill="url(#skin-hd)" stroke="#0B0F14" stroke-width="1.7"/>
-  <path d="M45,44 Q44,20 64,19 Q84,20 83,44 Q77,31 64,30 Q51,31 45,44 Z" fill="#171A20" stroke="#74B4FF" stroke-width="1"/>
-  <!-- Naval bridge comm-set -->
-  <path d="M45,44 L45,56 L58,60" fill="none" stroke="#74B4FF" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="45" cy="48" r="4" fill="#2E3A46" stroke="#74B4FF" stroke-width="1.4"/>
-  <line x1="52" y1="45" x2="60" y2="45" stroke="#10161B" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="68" y1="45" x2="76" y2="45" stroke="#10161B" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="56" cy="49" r="1.8" fill="#10161B"/><circle cx="72" cy="49" r="1.8" fill="#10161B"/>
-  <line x1="58" y1="60" x2="70" y2="60" stroke="#452C1D" stroke-width="1.9" stroke-linecap="round"/>
+  <g clip-path="url(#clip-sq-hd)">
+    <rect x="14" y="14" width="100" height="7" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.2"/>
+    <path d="M16.67,124 L26,82 L50,74 L64,84 L78,74 L102,82 L111.33,124 Z" fill="#213245" stroke="#74B4FF" stroke-width="1.7"/>
+    <line x1="28" y1="86" x2="46" y2="80" stroke="#C29B57" stroke-width="3"/>
+    <line x1="82" y1="80" x2="100" y2="86" stroke="#C29B57" stroke-width="3"/>
+    <rect x="56" y="65" width="16" height="15" fill="#7D583F" stroke="#0B0F14" stroke-width="1.2"/>
+    <path d="M47,44 Q47,28 64,27 Q81,28 81,44 Q80,62 64,70 Q48,62 47,44 Z" fill="url(#skin-hd)" stroke="#0B0F14" stroke-width="1.7"/>
+    <path d="M45,46 Q44,25 64,24 Q84,25 83,46 Q77,33 64,32 Q51,33 45,46 Z" fill="#171A20" stroke="#74B4FF" stroke-width="1"/>
+    <!-- Naval bridge comm-set -->
+    <path d="M45,46 L45,58 L58,62" fill="none" stroke="#74B4FF" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="45" cy="50" r="4" fill="#2E3A46" stroke="#74B4FF" stroke-width="1.4"/>
+    <line x1="52" y1="47" x2="60" y2="47" stroke="#10161B" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="68" y1="47" x2="76" y2="47" stroke="#10161B" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="56" cy="51" r="1.8" fill="#10161B"/><circle cx="72" cy="51" r="1.8" fill="#10161B"/>
+    <line x1="58" y1="62" x2="70" y2="62" stroke="#452C1D" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <rect x="10" y="10" width="108" height="108" fill="none" stroke="#EDF2F5" stroke-width="1.4"/>
 </svg>

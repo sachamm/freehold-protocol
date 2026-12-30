@@ -1,0 +1,92 @@
+{
+  "benchmarkId": "bench_star_system_classic_tier1",
+  "campaignId": "freehold-protocol",
+  "tier": "star_system",
+  "hqMode": "disabled",
+  "asymmetricChallenge": true,
+  "scenarioIds": [
+    "scn_first_spark_classic"
+  ],
+  "notes": "Hard Classic-Format Challenge preset (scn_first_spark_classic) is intentionally asymmetric and harder for the Freehold Compact than the standard Star System scenarios. Narrowed empirical band [0.19, 0.36] reflects pinned d5aa2b2 balanced-personality multi-tier mirror measurements (non-balanced personalities such as shadow_cell are tracked separately in multi-personality Arena sweeps). Heuristic AI Compact victories in First Spark (Classic) are dominated by instant-control wins rather than the 12 VP threshold; synthetic threshold checks verify the VP route remains mechanically achievable. See missionDiversitySpec for the diversity measurement contract. scenarioExpectedTurnBands reflects typical mean/median/P10-P90 turn ranges. ladderPairings and exploiterChecks are tracked in first-spark.json.",
+  "pairedSeeds": 1300,
+  "roleSwappedPairs": true,
+  "expectedCompactWinBand": [
+    0.19,
+    0.36
+  ],
+  "winBandPersonality": "balanced",
+  "maxStalemateRate": 0.05,
+  "maxRawAgentFaults": 0,
+  "maxIllegalActions": 0,
+  "scenarioExpectedTurnBands": {
+    "scn_first_spark_classic": [
+      3,
+      6
+    ]
+  },
+  "requiredTelemetry": [
+    "winRateByRole",
+    "victoryRouteBreakdown",
+    "openingDestinationDiversity",
+    "turnCompletionDistribution",
+    "vpDistribution"
+  ],
+  "difficultyPairings": [
+    {
+      "id": "mirror_standard",
+      "insurgentTier": "standard",
+      "hegemonyTier": "standard",
+      "weight": 0.3
+    },
+    {
+      "id": "mirror_veteran",
+      "insurgentTier": "veteran",
+      "hegemonyTier": "veteran",
+      "weight": 0.35
+    },
+    {
+      "id": "mirror_expert",
+      "insurgentTier": "expert",
+      "hegemonyTier": "expert",
+      "weight": 0.35
+    }
+  ],
+  "minMissionEntropy": 0.65,
+  "maxSingleMissionShare": 0.4,
+  "scenarioExpectedCompactWinBands": {
+    "scn_first_spark_classic": [
+      0.19,
+      0.36
+    ]
+  },
+  "missionDiversitySpec": {
+    "countingUnit": "accepted_mission_groups",
+    "grouping": "role_specific_tier1_definitions",
+    "shareGrouping": "role_specific_tier1_definitions",
+    "evaluationScope": "per_scenario",
+    "personality": "balanced",
+    "categoryCount": 19,
+    "pooling": "both_roles_across_weighted_difficulty_pairings",
+    "normalization": "shannon_entropy_div_ln_K",
+    "difficultyWeighting": "uses difficultyPairings weights",
+    "certificationStatus": "open_phase3_arena_target",
+    "pinnedHeuristicBaselineNote": "Pinned d5aa2b2 balanced 1-ply heuristic mirrors measure First Spark (Classic) at K=19 H_norm ~0.60-0.63 (max K=19 share ~0.38-0.43; K=11 max letter share ~0.48-0.53). The 0.65 / 0.40 gates are Phase 3 Arena search-planner certification targets and remain an open acceptance item."
+  },
+  "personalitySweeps": {
+    "insurgent": [
+      "shadow_cell",
+      "mass_uprising",
+      "strike_vanguard"
+    ],
+    "hegemony": [
+      "iron_garrison",
+      "hunter_killer",
+      "political_technocrat"
+    ],
+    "crossProduct": true
+  },
+  "scenarioWeights": {
+    "scn_first_spark_classic": 1
+  },
+  "winBandScope": "per_scenario_tier_weighted"
+}

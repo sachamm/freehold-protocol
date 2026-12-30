@@ -3,14 +3,14 @@
     {
       "id": "scn_kestrel_flashpoint",
       "name": "Kestrel Flashpoint",
-      "description": "The Compact holds Verdigris. Break through the level 2 defense base on Kestrel Prime or use Directorate reinforcements to retake the system.",
+      "description": "The Compact holds Verdigris. Break through the Level 2 Defense Base on Kestrel Prime or use Directorate reinforcements to retake the system.",
       "difficultyLabel": "Tactical Challenge",
       "recommendedTutorial": false,
-      "estimatedMinutes": "30–50 min",
+      "estimatedMinutes": "45–75 min",
       "briefing": {
-        "summary": "The last Directorate shuttle has lifted off from Timberline Pad. Across the system, the garrison on Kestrel Prime brings a second defense grid online. Directorate reinforcements are due on turns 2, 4 and 6.",
-        "insurgentObjective": "Score at least 12 VP at the end of turn 7. For an instant victory, control Kestrel Prime and any one other world, including Verdigris.",
-        "hegemonyObjective": "Keep the Compact below 12 VP at the end of turn 7. For an instant victory, control all three worlds and capture or eliminate at least three Compact operatives.",
+        "summary": "Six weeks after the Dockyard Nine strike, the last Directorate shuttle has lifted off from Timberline Pad, leaving Verdigris under open Freehold Compact control with a Level 1 Up Defense Base and three local detachments. On Kestrel Prime, Sector Marshal Halden, Inquisitor Kess, and Internal Security Directorate (ISD) tracker Agent Ruth bring a Level 2 Up Defense Base online alongside hardened regiments and both exclusive command vessels. Five Compact operatives—spearheaded by Mira Solen and Dax Morr aboard four couriers—must strike beyond Verdigris across Kestrel Reach before Directorate Line Regiments land on turns 2, 4, and 6. Whenever a Defense Base is repaired on an even turn, a Patrol Corvette replaces that turn's regiment.",
+        "insurgentObjective": "Score at least 17 VP at the end of turn 7, or control Kestrel Prime plus at least one other world for an instant victory. Each Compact-controlled world yields +9 VP; a world in rebellion yields +6 VP; a world at Unrest (−2) that is neither in rebellion nor Compact-controlled yields +3 VP; and Patriotic (+2) worlds subtract 2 VP each. Directorate officers killed/captured (+1/+2 VP), Compact operatives lost (−1/−2 VP), and the Intelligence objective (±1 VP) also adjust the tally.",
+        "hegemonyObjective": "Prevent the Compact from controlling Kestrel Prime plus one other world and keep the Compact below 17 VP at the end of turn 7. For an instant victory, hold all three worlds under Directorate control and capture or eliminate at least three Compact operatives. Repairing Defense Bases on even turns swaps that turn's Line Regiment reinforcement for a Patrol Corvette.",
         "historicalNote": "Six weeks after the Dockyard Nine signal, Verdigris declared open alignment with the Freehold Protocol."
       },
       "setupMode": "late_uprising",
@@ -38,7 +38,9 @@
         }
       },
       "turnLimit": 7,
-      "activeSystemIds": ["sys_kestrel_reach"],
+      "activeSystemIds": [
+        "sys_kestrel_reach"
+      ],
       "planetOverrides": {
         "pln_kestrel_prime": {
           "pdbLevel": 2,
@@ -51,47 +53,68 @@
         }
       },
       "reserveOperativeIds": [
-        "op_dax_morr",
+        "op_vesper_lin",
         "op_sera_kade",
-        "cmd_helena_drake",
-        "cmd_cassian_ruth"
+        "cmd_aldrich_vorn",
+        "cmd_helena_drake"
       ],
       "startingForces": {
         "hegemony": {
           "units": [
-            { "unitTemplateId": "unit_heg_militia", "count": 4 },
-            { "unitTemplateId": "unit_heg_patrol_corvette", "count": 3 },
-            { "unitTemplateId": "unit_heg_line_regiment", "count": 2 }
+            {
+              "unitTemplateId": "unit_heg_militia",
+              "count": 4
+            },
+            {
+              "unitTemplateId": "unit_heg_patrol_corvette",
+              "count": 3
+            },
+            {
+              "unitTemplateId": "unit_heg_line_regiment",
+              "count": 2
+            }
           ],
           "operativeIds": [
             "cmd_marcus_halden",
             "cmd_veronica_kess",
-            "cmd_aldrich_vorn"
+            "cmd_cassian_ruth"
           ],
           "transportIds": [
             "trp_dir_courier_alpha",
-            "trp_dir_pool_cutter"
+            "trp_dir_inquisitor_yacht"
           ]
         },
         "insurgent": {
           "units": [
-            { "unitTemplateId": "unit_ins_uprising_militia", "count": 2 },
-            { "unitTemplateId": "unit_ins_civic_cell", "count": 1 }
+            {
+              "unitTemplateId": "unit_ins_uprising_militia",
+              "count": 1
+            },
+            {
+              "unitTemplateId": "unit_ins_civic_cell",
+              "count": 1
+            },
+            {
+              "unitTemplateId": "unit_ins_canopy_militia",
+              "count": 1
+            }
           ],
           "operativeIds": [
-            "op_talia_voss",
-            "op_bren_kalloway",
             "op_mira_solen",
+            "op_dax_morr",
+            "op_bren_kalloway",
             "op_corin_hale",
-            "op_vesper_lin"
+            "op_talia_voss"
           ],
           "transportIds": [
             "trp_salt_needle",
-            "trp_velar_kite"
+            "trp_cinder_dart",
+            "trp_velar_kite",
+            "trp_glass_wren"
           ],
           "possessionIds": [
             "pos_pulse_sabre",
-            "pos_signal_scrambler",
+            "pos_hushfield_emitter",
             "pos_cipher_key_matrix",
             "pos_kestrel_hound"
           ]
@@ -103,7 +126,11 @@
           "role": "hegemony",
           "trigger": {
             "kind": "on_turns",
-            "turns": [2, 4, 6]
+            "turns": [
+              2,
+              4,
+              6
+            ]
           },
           "unitTemplateId": "unit_heg_line_regiment",
           "count": 1,
@@ -111,7 +138,7 @@
         }
       ],
       "victorySchedule": {
-        "vpThreshold": 12,
+        "vpThreshold": 17,
         "insurgentControlledPlanet": 9,
         "rebellionPlanet": 6,
         "unrestNonRebellionPlanet": 3,
@@ -133,8 +160,15 @@
         "hegemony": {
           "kind": "all_of",
           "predicates": [
-            { "kind": "all_planets_controlled", "role": "hegemony" },
-            { "kind": "min_operatives_neutralized", "targetRole": "insurgent", "count": 3 }
+            {
+              "kind": "all_planets_controlled",
+              "role": "hegemony"
+            },
+            {
+              "kind": "min_operatives_neutralized",
+              "targetRole": "insurgent",
+              "count": 3
+            }
           ]
         }
       },

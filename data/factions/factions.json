@@ -16,17 +16,17 @@
         "unit_ins_crag_militia": 8,
         "unit_ins_civic_cell": 8,
         "unit_ins_frontier_rangers": 8,
-        "unit_ins_raider_corvette": 6,
-        "unit_ins_blockade_runner": 6,
-        "unit_ins_compact_commandos": 4,
-        "unit_ins_badlands_raiders": 6
+        "unit_ins_badlands_raiders": 6,
+        "unit_ins_underlevel_runners": 8,
+        "unit_ins_tidebreak_crew": 8,
+        "unit_ins_ridgewind_detachment": 8
       },
       "loyaltyLabels": {
-        "-2": "Unrest",
-        "-1": "Dissent",
         "0": "Neutral",
         "1": "Loyal",
-        "2": "Patriotic"
+        "2": "Patriotic",
+        "-2": "Unrest",
+        "-1": "Dissent"
       },
       "rebellionSpawnCostTables": {
         "standard": {
@@ -57,27 +57,21 @@
     {
       "role": "hegemony",
       "name": "The Sovereign Directorate",
-      "description": "An entrenched core-world administrative autocracy projecting orbital control through Planetary Defense Bases, Garrison Marshals, and ISD hunter squads.",
-      "playstyleSummary": "Hold orbital detection networks, sweep detected operatives, neutralize uprisings with Stop Rebellion missions, and outlast the insurgency to the turn limit.",
+      "description": "An entrenched core-world administrative autocracy projecting orbital control through Planetary Defense Bases, Garrison Marshals, and Internal Security Directorate (ISD) hunter squads.",
+      "playstyleSummary": "Hold orbital detection networks, deploy Internal Security Directorate (ISD) sweeps against detected operatives, suppress uprisings with Pacify Uprising missions, and outlast the insurgency to the turn limit.",
       "pdbRepairParity": "even",
       "resourceCap": 99,
       "unitPoolLimits": {
         "unit_heg_militia": 24,
         "unit_heg_patrol_corvette": 12,
-        "unit_heg_line_regiment": 14,
-        "unit_heg_isd_hunters": 8,
-        "unit_heg_iron_vanguard": 8,
-        "unit_heg_carrier_wing": 6,
-        "unit_heg_dreadnought_group": 6,
-        "unit_heg_siege_barrage": 3,
-        "unit_heg_worldbreaker_array": 1
+        "unit_heg_line_regiment": 14
       },
       "loyaltyLabels": {
-        "-2": "Unrest",
-        "-1": "Dissent",
         "0": "Neutral",
         "1": "Loyal",
-        "2": "Patriotic"
+        "2": "Patriotic",
+        "-2": "Unrest",
+        "-1": "Dissent"
       },
       "theme": {
         "primaryHex": "#74B4FF",

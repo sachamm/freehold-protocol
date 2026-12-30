@@ -117,7 +117,7 @@
       "modes": [
         {
           "id": "mode_garrote_assassination",
-          "label": "Silent Elimination (+2 Assassination Draws)",
+          "label": "Silent Elimination (+2 Targeted Elimination Draws)",
           "trigger": "on_declare_mission",
           "when": {
             "kind": "mission_code_in",
@@ -162,7 +162,7 @@
         }
       ],
       "description": "Easily concealed silent takedown wire favored by urban cell infiltrators.",
-      "tacticalHint": "+2 Assassination draws and +1 attacking Hand-to-Hand."
+      "tacticalHint": "+2 Targeted Elimination (A) bonus draws and +1 attacking Hand-to-Hand Combat."
     },
     {
       "id": "pos_breach_charges",
@@ -217,7 +217,7 @@
         },
         {
           "id": "mode_breach_pdb",
-          "label": "Sabotage Defense Base (Flip Opponent PDB Down)",
+          "label": "Sabotage Defense Base (Round 2+ Mission Fight: Flip PDB Down)",
           "trigger": "on_activated_use",
           "activationWindows": [
             {
@@ -244,7 +244,7 @@
         }
       ],
       "description": "Single-use shaped charges ideal for snapping orbital defense relays.",
-      "tacticalHint": "Single-use (+2 Sabotage OR flip opponent PDB down); returns to pool."
+      "tacticalHint": "+2 Cell Sabotage draws, or flip an opponent Defense Base Down once a mission-phase fight reaches round 2. Single use; returns to the pool."
     },
     {
       "id": "pos_needle_pistol",
@@ -291,6 +291,16 @@
           "id": "mode_needle_stealth",
           "label": "Low Profile (+1 Hiding)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "permanent"
           },
@@ -306,7 +316,7 @@
         }
       ],
       "description": "Suppressor-fitted pocket sidearm adding lethality without bulk.",
-      "tacticalHint": "Permanent +1 Combat and +1 Hiding vs searches."
+      "tacticalHint": "Permanent +1 Combat and +1 Hiding against searches."
     },
     {
       "id": "pos_stasis_bolas",
@@ -368,8 +378,8 @@
           ]
         }
       ],
-      "description": "Single-use energy snare neutralizing a detected foe on the same planet.",
-      "tacticalHint": "If it disables the sole enemy combatant, you choose Capture or Eliminate!"
+      "description": "Single-use energy snare held ready for Movement, Search, or Mission phase item-response windows to disable a detected enemy operative on the same planet.",
+      "tacticalHint": "Declare during an active Movement, Search, or Mission phase item-response window against any detected enemy operative on the same planet; returns to the pool after use. If it disables the sole enemy combatant, you choose Capture or Eliminate."
     },
     {
       "id": "pos_thermal_lance",
@@ -421,7 +431,7 @@
         }
       ],
       "description": "Heavy anti-armor beam effective against predators and armored enforcers.",
-      "tacticalHint": "+3 Combat with a 1-in-6 breakdown check after combat."
+      "tacticalHint": "+3 Combat with a 1-in-6 breakdown check after combat (returns to the pool on breakdown)."
     },
     {
       "id": "pos_disruptor_rifle",
@@ -474,7 +484,7 @@
         },
         {
           "id": "mode_disruptor_extract",
-          "label": "Covering Fire (+1 Rescue Mission Draw)",
+          "label": "Covering Fire (+1 Extract Detainees Draw)",
           "trigger": "on_declare_mission",
           "when": {
             "kind": "mission_code_in",
@@ -506,7 +516,7 @@
         }
       ],
       "description": "Overcharged carbine throwing heavy suppressive arcs.",
-      "tacticalHint": "+2 Firefight Combat and +1 Rescue draw (breakdown on 6)."
+      "tacticalHint": "+2 Firefight Combat and +1 Extract Detainees (F) bonus draw (breaks on 6 and returns to the pool)."
     },
     {
       "id": "pos_orbital_relay_slate",
@@ -527,10 +537,10 @@
           "maxPerOperative": null
         },
         "as_printed": {
-          "kind": "object",
-          "countsAsPassenger": false,
+          "kind": "companion",
+          "countsAsPassenger": true,
           "countsForHidingPenalty": false,
-          "maxPerOperative": null
+          "maxPerOperative": 1
         }
       },
       "modes": [
@@ -538,6 +548,16 @@
           "id": "mode_orbital_relay_sweep",
           "label": "Orbital Reconnaissance (Reveal Enemy Forces on Planet)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "breakdown",
             "failOn": [
@@ -554,46 +574,20 @@
               "duration": "turn"
             }
           ]
-        },
-        {
-          "id": "mode_orbital_relay_detect",
-          "label": "Signal Intercept (Detect Enemy Operatives on Planet)",
-          "trigger": "on_activated_use",
-          "activationWindows": [
-            {
-              "turn": "opponent",
-              "phase": "search"
-            }
-          ],
-          "durability": {
-            "kind": "breakdown",
-            "failOn": [
-              6
-            ],
-            "rollCadence": "per_use",
-            "effectStillApplies": true,
-            "returnToDeck": true
-          },
-          "effects": [
-            {
-              "kind": "detect_operatives",
-              "scope": "enemy_on_planet"
-            }
-          ]
         }
       ],
-      "description": "Tactical comms slate classified as an Object (not Companion).",
-      "tacticalHint": "Reveals enemy military or detects operatives across the entire planet."
+      "description": "Handheld uplink that borrows a passing survey satellite for one sweep of the ground below.",
+      "tacticalHint": "When searched, reveals enemy military units on the planet for the turn (breaks on 6 and returns to the pool)."
     },
     {
-      "id": "pos_signal_scrambler",
-      "name": "Signal Scrambler",
+      "id": "pos_hushfield_emitter",
+      "name": "Hushfield Emitter",
       "lifecycleMode": "repairable",
       "canBeDamaged": true,
       "nonRepairable": false,
       "repairCost": 1,
       "assetRefs": {
-        "icon": "assets/icons/pos_signal_scrambler.svg"
+        "icon": "assets/icons/pos_hushfield_emitter.svg"
       },
       "classificationByProfile": {
         "faq": {
@@ -611,12 +605,24 @@
       },
       "modes": [
         {
-          "id": "mode_signal_scrambler_jam",
-          "label": "Broad-Spectrum Jamming (+4 Hiding vs All Searchers)",
+          "id": "mode_hushfield_emitter_jam",
+          "label": "Broad-Spectrum Hushfield (+4 Hiding against All Searchers)",
           "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "breakdown",
             "failOn": [
+              3,
+              4,
               5,
               6
             ],
@@ -636,16 +642,15 @@
           ]
         }
       ],
-      "description": "Broad-spectrum jammer blanketing operative signatures against every searcher.",
-      "tacticalHint": "Flat +4 Hiding bonus even when multiple searchers sweep you (breaks on 5–6)."
+      "description": "Broad-spectrum acoustic and signal dampener masking operative traces against every searcher.",
+      "tacticalHint": "Flat +4 Hiding even when multiple searchers sweep you (breaks on 3–6 and returns to the pool)."
     },
     {
       "id": "pos_pdb_spoof_beacon",
       "name": "PDB Spoof Beacon",
-      "lifecycleMode": "repairable",
-      "canBeDamaged": true,
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
       "nonRepairable": false,
-      "repairCost": 1,
       "assetRefs": {
         "icon": "assets/icons/pos_pdb_spoof_beacon.svg"
       },
@@ -666,16 +671,10 @@
       "modes": [
         {
           "id": "mode_pdb_spoof_shift",
-          "label": "Transponder Spoof (-1 Effective Opponent PDB Level)",
+          "label": "Transponder Spoof (−1 Effective Opponent PDB Level)",
           "trigger": "on_detection_check",
           "durability": {
-            "kind": "breakdown",
-            "failOn": [
-              6
-            ],
-            "rollCadence": "per_use",
-            "effectStillApplies": true,
-            "returnToDeck": true
+            "kind": "permanent"
           },
           "effects": [
             {
@@ -685,10 +684,40 @@
               "effectiveOnly": true
             }
           ]
+        },
+        {
+          "id": "mode_pdb_spoof_military_hide",
+          "label": "Sweep Counter-Ping (+2 Hiding against Military Search)",
+          "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
+          "durability": {
+            "kind": "permanent"
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "hiding",
+              "delta": 2,
+              "searcherKinds": [
+                "military"
+              ],
+              "appliesTo": "owner",
+              "duration": "phase"
+            }
+          ]
         }
       ],
-      "description": "Transponder emitter spoofing Directorate defense-base friend-or-foe locks.",
-      "tacticalHint": "Shifts opponent's effective PDB level down by 1 (Level 0 UP becomes DOWN)."
+      "description": "Permanent transponder suite spoofing Defense Base locks and military sweep sensors.",
+      "tacticalHint": "Permanent: shifts opponent effective Defense Base level down by 1 during detection (Level 0 Up becomes Down), and grants +2 Hiding against military searches (no effect against operative searches)."
     },
     {
       "id": "pos_forged_transit_charter",
@@ -716,8 +745,18 @@
       "modes": [
         {
           "id": "mode_forged_charter_evade",
-          "label": "Cleared Manifest (+2 Evasion on Orbital Arrival)",
-          "trigger": "on_detection_check",
+          "label": "Cleared Credentials (+2 Hiding against One Search)",
+          "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "single_use",
             "returnToDeck": true
@@ -725,7 +764,7 @@
           "effects": [
             {
               "kind": "modify_stat",
-              "stat": "evasion",
+              "stat": "hiding",
               "delta": 2,
               "appliesTo": "owner",
               "duration": "phase"
@@ -733,8 +772,8 @@
           ]
         }
       ],
-      "description": "Single-use falsified cargo manifest easing orbital customs checks.",
-      "tacticalHint": "+2 Evasion on one detection check; returns to pool."
+      "description": "Single-use falsified transit credentials helping an operative slip past a Directorate sweep.",
+      "tacticalHint": "+2 Hiding against one enemy search; returns to the pool after use."
     },
     {
       "id": "pos_cipher_key_matrix",
@@ -761,31 +800,69 @@
       },
       "modes": [
         {
-          "id": "mode_cipher_matrix_intel",
-          "label": "Decryption Suite (+1 Intelligence)",
-          "trigger": "passive",
+          "id": "mode_cipher_matrix_search",
+          "label": "Decryption Suite (+1 Hiding against Enemy Searches)",
+          "trigger": "on_search_attempt",
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "permanent"
           },
           "effects": [
             {
               "kind": "modify_stat",
-              "stat": "intelligence",
+              "stat": "hiding",
               "delta": 1,
               "appliesTo": "owner",
-              "duration": "passive"
+              "duration": "phase"
+            }
+          ]
+        },
+        {
+          "id": "mode_cipher_matrix_mission",
+          "label": "Decryption Suite (+1 Bonus Draw on A/I Missions)",
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "A",
+              "I"
+            ]
+          },
+          "durability": {
+            "kind": "permanent"
+          },
+          "effects": [
+            {
+              "kind": "modify_stat",
+              "stat": "mission_bonus_draws",
+              "delta": 1,
+              "missionCodeFilter": [
+                "A",
+                "I"
+              ],
+              "appliesTo": "owner",
+              "duration": "phase"
             }
           ]
         }
       ],
-      "description": "Hardware decryption suite accelerating intelligence synthesis.",
-      "tacticalHint": "Permanent +1 Intelligence."
+      "description": "Hardware decryption suite masking operatives from enemy sweeps while accelerating field intelligence synthesis.",
+      "tacticalHint": "Permanent +1 Hiding against enemy searches, and +1 bonus draw on Field Reconnaissance (I) and Targeted Elimination (A)."
     },
     {
       "id": "pos_med_nanokit",
       "name": "Med-Nanokit",
-      "lifecycleMode": "expended_to_pool",
-      "canBeDamaged": false,
+      "lifecycleMode": "repairable",
+      "canBeDamaged": true,
       "nonRepairable": false,
       "assetRefs": {
         "icon": "assets/icons/pos_med_nanokit.svg"
@@ -807,24 +884,15 @@
       "modes": [
         {
           "id": "mode_med_nanokit_heal",
-          "label": "Emergency Stabilization (Heal Same Stack)",
-          "trigger": "on_activated_use",
-          "activationWindows": [
-            {
-              "turn": "any",
-              "phase": "movement"
-            },
-            {
-              "turn": "any",
-              "phase": "search"
-            },
-            {
-              "turn": "any",
-              "phase": "mission"
-            }
-          ],
+          "label": "Field Stabilization (Heal Same Stack at Turn Start)",
+          "trigger": "turn_start",
           "durability": {
-            "kind": "single_use",
+            "kind": "breakdown",
+            "failOn": [
+              6
+            ],
+            "rollCadence": "per_use",
+            "effectStillApplies": true,
             "returnToDeck": true
           },
           "effects": [
@@ -836,8 +904,9 @@
           ]
         }
       ],
-      "description": "Emergency trauma injector restoring an entire operative stack immediately.",
-      "tacticalHint": "Single-use instant full heal; returns to pool."
+      "description": "Field trauma injector restoring every wounded operative in the owner's stack at turn start.",
+      "tacticalHint": "Heals all wounds in the owner's stack at the start of your turn (breaks on 6 and returns to the pool).",
+      "repairCost": 1
     },
     {
       "id": "pos_field_rig_toolkit",
@@ -865,13 +934,12 @@
       "modes": [
         {
           "id": "mode_field_rig_tech",
-          "label": "Precision Patch (+1 Sabotage & Tech Mission Draw)",
+          "label": "Precision Patch (+1 Sabotage Draw)",
           "trigger": "on_declare_mission",
           "when": {
             "kind": "mission_code_in",
             "codes": [
-              "S",
-              "H"
+              "S"
             ]
           },
           "durability": {
@@ -883,8 +951,7 @@
               "stat": "mission_bonus_draws",
               "delta": 1,
               "missionCodeFilter": [
-                "S",
-                "H"
+                "S"
               ],
               "appliesTo": "owner",
               "duration": "phase"
@@ -892,8 +959,8 @@
           ]
         }
       ],
-      "description": "Compact diagnostic patch kit for industrial and relay sabotage.",
-      "tacticalHint": "Permanent +1 Sabotage / Tech mission bonus draw."
+      "description": "Portable diagnostic patch kit for industrial and relay sabotage.",
+      "tacticalHint": "Permanent +1 bonus draw on Cell Sabotage (S) missions."
     },
     {
       "id": "pos_chameleon_cloak",
@@ -921,15 +988,18 @@
       "modes": [
         {
           "id": "mode_chameleon_wild_hide",
-          "label": "Adaptive Camouflage (+2 Hiding in Wild Environs)",
+          "label": "Adaptive Camouflage (+1 Hiding)",
           "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "wild",
-              "fire"
-            ]
-          },
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "permanent"
           },
@@ -937,15 +1007,15 @@
             {
               "kind": "modify_stat",
               "stat": "hiding",
-              "delta": 2,
+              "delta": 1,
               "appliesTo": "owner",
               "duration": "phase"
             }
           ]
         }
       ],
-      "description": "Thermal-adaptive weave blending seamlessly into jungle and cinder terrain.",
-      "tacticalHint": "Permanent +2 Hiding in Wild and Fire environs."
+      "description": "Thermal-adaptive weave masking an operative's signature across every terrain.",
+      "tacticalHint": "Permanent +1 Hiding against enemy searches in any environ."
     },
     {
       "id": "pos_holo_signet",
@@ -973,8 +1043,14 @@
       "modes": [
         {
           "id": "mode_holo_signet_diplomacy",
-          "label": "Charter Credentials (+1 Diplomacy)",
-          "trigger": "passive",
+          "label": "Charter Credentials (+1 Diplomacy on D Missions)",
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "D"
+            ]
+          },
           "durability": {
             "kind": "permanent"
           },
@@ -983,19 +1059,22 @@
               "kind": "modify_stat",
               "stat": "diplomacy",
               "delta": 1,
+              "missionCodeFilter": [
+                "D"
+              ],
               "appliesTo": "owner",
-              "duration": "passive"
+              "duration": "phase"
             }
           ]
         }
       ],
       "description": "Forged charter signet carrying diplomatic authority in rimward assemblies.",
-      "tacticalHint": "Permanent +1 Diplomacy — ideal on Talia Voss."
+      "tacticalHint": "Permanent +1 Diplomacy on Charter Diplomacy (D) missions — ideal on Talia Voss."
     },
     {
       "id": "pos_flash_charge",
-      "name": "Flash Charge",
-      "lifecycleMode": "expended_to_pool",
+      "name": "Flash-Screen Emitter",
+      "lifecycleMode": "reusable",
       "canBeDamaged": false,
       "nonRepairable": false,
       "assetRefs": {
@@ -1018,17 +1097,16 @@
       "modes": [
         {
           "id": "mode_flash_charge_screen",
-          "label": "Blinding Detonation (-2 Wounds for 1 Combat Round)",
+          "label": "Kinetic Screen (−1 Wound per Combat Round)",
           "trigger": "on_character_combat",
           "durability": {
-            "kind": "single_use",
-            "returnToDeck": true
+            "kind": "permanent"
           },
           "effects": [
             {
               "kind": "modify_stat",
               "stat": "wound_reduction",
-              "delta": 2,
+              "delta": 1,
               "combatSide": "any",
               "appliesTo": "owner_force",
               "stage": "before_firefight_multiplier",
@@ -1037,8 +1115,8 @@
           ]
         }
       ],
-      "description": "Blinding concussive charge dampening enemy fire before multipliers.",
-      "tacticalHint": "Single-use -2 wounds BEFORE Firefight 2× doubling!"
+      "description": "Reusable defensive field emitter dampening incoming operative wounds before Firefight multipliers.",
+      "tacticalHint": "Permanent −1 wound per combat round for the owner's force, applied before Firefight 2× doubling."
     },
     {
       "id": "pos_archive_decryptor",
@@ -1067,7 +1145,7 @@
       "modes": [
         {
           "id": "mode_archive_decryptor_trap",
-          "label": "Bypass Countermeasures (Ignore First Security Drone Event)",
+          "label": "Bypass Countermeasures (Ignore First Creature or Drone Event)",
           "trigger": "on_action_card_drawn",
           "durability": {
             "kind": "breakdown",
@@ -1082,15 +1160,15 @@
             {
               "kind": "ignore_event",
               "eventTags": [
-                "security_drones"
+                "creature"
               ],
               "uses": "first"
             }
           ]
         }
       ],
-      "description": "Countermeasure decoder negating automated security drone traps.",
-      "tacticalHint": "Ignores the first Security Drones action card event."
+      "description": "Countermeasure decoder that scrambles automated sentries and deters predatory ambushes.",
+      "tacticalHint": "Ignores the first creature or sentry drone event against the team (breaks on 6 and returns to the pool)."
     },
     {
       "id": "pos_kestrel_hound",
@@ -1117,30 +1195,6 @@
       },
       "modes": [
         {
-          "id": "mode_hound_track",
-          "label": "Scent Tracker (+1 Search in Wild Environs)",
-          "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "wild",
-              "fire"
-            ]
-          },
-          "durability": {
-            "kind": "permanent"
-          },
-          "effects": [
-            {
-              "kind": "modify_stat",
-              "stat": "search",
-              "delta": 1,
-              "appliesTo": "owner",
-              "duration": "phase"
-            }
-          ]
-        },
-        {
           "id": "mode_hound_guard",
           "label": "Pack Instinct (+1 Combat)",
           "trigger": "on_character_combat",
@@ -1158,8 +1212,8 @@
           ]
         }
       ],
-      "description": "Domesticated frontier tracker hound (Companion: passenger only, NOT hiding penalty).",
-      "tacticalHint": "+1 Search in Wild/Fire environs and +1 Combat."
+      "description": "Frontier tracking hound raised among ore barges and loyal to a single handler.",
+      "tacticalHint": "+1 Combat in operative encounters. Uses one transport passenger seat; adds no hiding penalty."
     },
     {
       "id": "pos_clockwork_courier",
@@ -1221,16 +1275,15 @@
           ]
         }
       ],
-      "description": "Autonomous mechanical dead-drop runner (Companion).",
-      "tacticalHint": "+1 Intel and Diplomacy bonus draw (breakdown on 6)."
+      "description": "Wind-up dead-drop runner that carries a message past any signal tap.",
+      "tacticalHint": "+1 bonus draw on Field Reconnaissance (I) and Charter Diplomacy (D) (breaks on 6 and returns to the pool). Uses a transport passenger seat; adds no hiding penalty."
     },
     {
       "id": "pos_velari_wayfinder_drone",
       "name": "Velari Wayfinder Drone",
-      "lifecycleMode": "repairable",
-      "canBeDamaged": true,
+      "lifecycleMode": "reusable",
+      "canBeDamaged": false,
       "nonRepairable": false,
-      "repairCost": 1,
       "assetRefs": {
         "icon": "assets/icons/pos_velari_wayfinder_drone.svg"
       },
@@ -1250,31 +1303,34 @@
       },
       "modes": [
         {
-          "id": "mode_wayfinder_nav",
-          "label": "Chart Assist (+1 Navigation)",
-          "trigger": "passive",
+          "id": "mode_wayfinder_recon",
+          "label": "Telemetry Sweep (+1 Field Reconnaissance Draw)",
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "I"
+            ]
+          },
           "durability": {
-            "kind": "breakdown",
-            "failOn": [
-              6
-            ],
-            "rollCadence": "per_use",
-            "effectStillApplies": true,
-            "returnToDeck": true
+            "kind": "permanent"
           },
           "effects": [
             {
               "kind": "modify_stat",
-              "stat": "navigation",
+              "stat": "mission_bonus_draws",
               "delta": 1,
+              "missionCodeFilter": [
+                "I"
+              ],
               "appliesTo": "owner",
-              "duration": "passive"
+              "duration": "phase"
             }
           ]
         }
       ],
-      "description": "Miniature astrogation companion aiding hyperjump and piloting precision.",
-      "tacticalHint": "Counts as ship passenger, zero hiding penalty."
+      "description": "Miniature telemetry companion aiding planetary reconnaissance sweeps.",
+      "tacticalHint": "Permanent +1 bonus draw on Field Reconnaissance (I). Uses a transport passenger seat; does not increase hiding group size."
     },
     {
       "id": "pos_syrani_scribe_automaton",
@@ -1303,8 +1359,14 @@
       "modes": [
         {
           "id": "mode_scribe_protocol",
-          "label": "Archive Verification (+1 Diplomacy)",
-          "trigger": "passive",
+          "label": "Archive Verification (+1 Diplomacy on D Missions)",
+          "trigger": "on_declare_mission",
+          "when": {
+            "kind": "mission_code_in",
+            "codes": [
+              "D"
+            ]
+          },
           "durability": {
             "kind": "breakdown",
             "failOn": [
@@ -1319,14 +1381,17 @@
               "kind": "modify_stat",
               "stat": "diplomacy",
               "delta": 1,
+              "missionCodeFilter": [
+                "D"
+              ],
               "appliesTo": "owner",
-              "duration": "passive"
+              "duration": "phase"
             }
           ]
         }
       ],
       "description": "Archive verification automaton boosting diplomatic credibility.",
-      "tacticalHint": "Counts as ship passenger, zero hiding penalty."
+      "tacticalHint": "+1 Diplomacy on Charter Diplomacy (D) missions (breaks on 6 and returns to the pool). Uses a passenger seat; no hiding penalty."
     },
     {
       "id": "pos_pelagic_scout_probe",
@@ -1355,14 +1420,18 @@
       "modes": [
         {
           "id": "mode_pelagic_probe_hide",
-          "label": "Sonar Masking (+2 Hiding in Liquid Environs)",
+          "label": "Sensor Masking (+2 Hiding, Breaks on 6)",
           "trigger": "on_search_attempt",
-          "when": {
-            "kind": "environ_type_in",
-            "types": [
-              "liquid"
-            ]
-          },
+          "activationWindows": [
+            {
+              "turn": "actor",
+              "phase": "search"
+            },
+            {
+              "turn": "actor",
+              "phase": "mission"
+            }
+          ],
           "durability": {
             "kind": "breakdown",
             "failOn": [
@@ -1383,8 +1452,8 @@
           ]
         }
       ],
-      "description": "Hydro-stealth aquatic probe tuned for submerged trenches.",
-      "tacticalHint": "+2 Hiding in Liquid environs (breakdown on 6)."
+      "description": "Miniature recon probe spoofing local sweep sensors across every terrain.",
+      "tacticalHint": "+2 Hiding against enemy searches in any environ (breaks on 6 and returns to the pool). Uses a transport passenger seat; adds no hiding penalty."
     }
   ],
   "transports": [
@@ -1403,7 +1472,7 @@
       "assetRefs": {
         "icon": "assets/icons/trp_glass_wren.svg"
       },
-      "description": "Fast diplomatic courier yacht owned by Talia Voss.",
+      "description": "Fast diplomatic courier yacht assigned to Talia Voss when deployed together.",
       "tacticalHint": "Maneuver 4, 6 passengers — dependable insertion craft."
     },
     {
@@ -1421,8 +1490,8 @@
       "assetRefs": {
         "icon": "assets/icons/trp_cinder_dart.svg"
       },
-      "description": "Twin-burn recon interceptor built for crisp evasion runs.",
-      "tacticalHint": "Highest standard Maneuver (5), 4 passengers."
+      "description": "Twin-burn recon interceptor assigned to Bren Kalloway when deployed together, built for crisp evasion runs.",
+      "tacticalHint": "Maneuver 5, 4 passengers — effective Maneuver is capped at pilot Navigation + 1, so Bren (Nav 2) flies it at Evasion 5 (column 5–6), while a Navigation 4 pilot reaches Evasion 9 (column 9+)."
     },
     {
       "id": "trp_salt_needle",
@@ -1442,8 +1511,8 @@
       "assetRefs": {
         "icon": "assets/icons/trp_salt_needle.svg"
       },
-      "description": "Rugged hydro-capable smuggling skiff favored across Thalassa IV.",
-      "tacticalHint": "Shields 2 helps survive detection damage hits."
+      "description": "Rugged hydro-capable smuggling skiff, signature vessel owned by Mira Solen, favored across Thalassa IV.",
+      "tacticalHint": "Maneuver 3, 6 passengers — amphibious smuggling skiff."
     },
     {
       "id": "trp_velar_kite",
@@ -1463,94 +1532,8 @@
       "assetRefs": {
         "icon": "assets/icons/trp_velar_kite.svg"
       },
-      "description": "Long-range navigator yacht with balanced speed and capacity.",
-      "tacticalHint": "Maneuver 4, 5 passengers, Shields 2."
-    },
-    {
-      "id": "trp_amber_lark",
-      "name": "Amber Lark",
-      "role": "insurgent",
-      "maneuver": 3,
-      "passengers": 10,
-      "shields": 2,
-      "offense": 2,
-      "factionRestricted": false,
-      "nonRepairable": false,
-      "genericHegemonyPool": false,
-      "ownerOperativeId": "op_joren_vel",
-      "tags": [
-        "blockade_runner"
-      ],
-      "assetRefs": {
-        "icon": "assets/icons/trp_amber_lark.svg"
-      },
-      "description": "Armed blockade-runner carrying full operative strike teams.",
-      "tacticalHint": "High 10-passenger capacity for Tier 2–3 transfers."
-    },
-    {
-      "id": "trp_ghost_skiff",
-      "name": "Ghost Skiff",
-      "role": "insurgent",
-      "maneuver": 6,
-      "passengers": 4,
-      "shields": 1,
-      "offense": 1,
-      "ignorePilotNavCap": true,
-      "factionRestricted": false,
-      "nonRepairable": true,
-      "genericHegemonyPool": false,
-      "ownerOperativeId": "op_orla_venn",
-      "tags": [
-        "prototype",
-        "non_repairable"
-      ],
-      "assetRefs": {
-        "icon": "assets/icons/trp_ghost_skiff.svg"
-      },
-      "description": "Experimental stealth prototype ignoring pilot navigation caps.",
-      "tacticalHint": "Maneuver 6, non-repairable if damaged!"
-    },
-    {
-      "id": "trp_iron_sparrow",
-      "name": "Iron Sparrow",
-      "role": "insurgent",
-      "maneuver": 2,
-      "passengers": 8,
-      "shields": 3,
-      "offense": 1,
-      "factionRestricted": false,
-      "nonRepairable": false,
-      "genericHegemonyPool": false,
-      "ownerOperativeId": "op_nyla_korr",
-      "tags": [
-        "freighter"
-      ],
-      "assetRefs": {
-        "icon": "assets/icons/trp_iron_sparrow.svg"
-      },
-      "description": "Heavily shielded Korran utility freighter.",
-      "tacticalHint": "Shields 3, 8 passengers — slow but durable."
-    },
-    {
-      "id": "trp_drifter_crow",
-      "name": "Drifter Crow",
-      "role": "insurgent",
-      "maneuver": 4,
-      "passengers": 6,
-      "shields": 2,
-      "offense": 2,
-      "factionRestricted": false,
-      "nonRepairable": false,
-      "genericHegemonyPool": false,
-      "ownerOperativeId": "op_soren_krell",
-      "tags": [
-        "sloop"
-      ],
-      "assetRefs": {
-        "icon": "assets/icons/trp_drifter_crow.svg"
-      },
-      "description": "Defected Directorate picket sloop with balanced military avionics.",
-      "tacticalHint": "Maneuver 4, Shields 2, Offense 2."
+      "description": "Long-range navigator yacht assigned to Corin Hale when deployed together, with balanced speed and capacity.",
+      "tacticalHint": "Maneuver 4, 5 passengers — paired with Corin (Nav 4), delivers Evasion 8 (column 7–8)."
     },
     {
       "id": "trp_dir_courier_alpha",
@@ -1585,8 +1568,8 @@
       "assetRefs": {
         "icon": "assets/icons/trp_dir_inquisitor_yacht.svg"
       },
-      "description": "Armored ISD command yacht assigned to Inquisitor Kess.",
-      "tacticalHint": "Shields 3, exclusive pilot lock."
+      "description": "Armored Internal Security Directorate (ISD) command yacht assigned to Inquisitor Kess.",
+      "tacticalHint": "Maneuver 3, 5 passengers; exclusive pilot lock to Kess."
     },
     {
       "id": "trp_dir_pool_cutter",
@@ -1604,7 +1587,8 @@
         "icon": "assets/icons/trp_dir_pool_cutter.svg"
       },
       "description": "Reusable Directorate fleet pool cutter for rapid officer transport.",
-      "tacticalHint": "Can be replaced via end-of-turn officer transport replacement."
+      "tacticalHint": "When this cutter is issued at setup, Captain Drake commands it; can also be drawn from the reusable replacement pool by an eligible elite officer.",
+      "ownerOperativeId": "cmd_helena_drake"
     },
     {
       "id": "trp_dir_pool_shuttle",
@@ -1621,7 +1605,7 @@
       "assetRefs": {
         "icon": "assets/icons/trp_dir_pool_shuttle.svg"
       },
-      "description": "Standard Directorate orbital shuttle carrying full squads.",
+      "description": "Standard Directorate shuttle carrying officers and Internal Security teams between installations.",
       "tacticalHint": "6 passengers, reusable replacement pool."
     }
   ]

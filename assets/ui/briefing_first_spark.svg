@@ -1,64 +1,84 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" preserveAspectRatio="xMidYMid meet" role="img" aria-label="First Spark Briefing Panorama">
   <title>First Spark — Kestrel Prime Briefing</title>
+  <desc>Scenario briefing panorama depicting Dockyard Nine's gantry skyline and signal tower beacon on Kestrel Prime beneath an orbital Defense Base ring.</desc>
   <defs>
     <linearGradient id="fs-sky" x1="0" y1="0" x2="0.4" y2="1">
       <stop offset="0%" stop-color="#090E16"/>
       <stop offset="55%" stop-color="#192434"/>
       <stop offset="100%" stop-color="#3A261C"/>
     </linearGradient>
-    <radialGradient id="fs-glow" cx="72%" cy="68%" r="48%">
-      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0.42"/>
-      <stop offset="55%" stop-color="#D9822B" stop-opacity="0.14"/>
+    <radialGradient id="fs-glow" cx="28%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#D9822B" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
     </radialGradient>
+    <!-- Brightest at signal tower lamp (bottom), fading upward -->
     <linearGradient id="fs-beam" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#F2B94B" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#F2B94B" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F2B94B" stop-opacity="0.55"/>
     </linearGradient>
+    <clipPath id="fs-canvas">
+      <rect x="0" y="0" width="960" height="420"/>
+    </clipPath>
   </defs>
+  <g clip-path="url(#fs-canvas)">
   <rect width="960" height="420" fill="url(#fs-sky)"/>
   <rect width="960" height="420" fill="url(#fs-glow)"/>
   <g fill="#EDF2F5" opacity="0.55">
     <circle cx="80" cy="48" r="1.2"/><circle cx="192" cy="86" r="1"/><circle cx="324" cy="40" r="1.5"/>
     <circle cx="480" cy="64" r="1.1"/><circle cx="612" cy="36" r="1.4"/><circle cx="814" cy="78" r="1.3"/>
   </g>
-  <!-- Distant orbital defense ring -->
-  <ellipse cx="700" cy="110" rx="180" ry="38" fill="none" stroke="#74B4FF" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 6"/>
-  <circle cx="700" cy="110" r="32" fill="#18212A" stroke="#74B4FF" stroke-width="1.5"/>
-  <!-- Amber clandestine signal pulse -->
-  <g fill="none" stroke="#F2B94B" stroke-opacity="0.5">
-    <circle cx="256" cy="212" r="24" stroke-width="1.5"/>
-    <circle cx="256" cy="212" r="52" stroke-width="1.2" stroke-dasharray="6 5"/>
-    <circle cx="256" cy="212" r="88" stroke-width="1" stroke-dasharray="4 8"/>
+  <!-- Distant orbital defense ring (Level 1 Up) -->
+  <ellipse cx="708" cy="186" rx="164" ry="34" fill="none" stroke="#74B4FF" stroke-opacity="0.48" stroke-width="1.6" stroke-dasharray="10 6"/>
+  <circle cx="708" cy="186" r="24" fill="#18212A" stroke="#74B4FF" stroke-width="1.6"/>
+  <circle cx="708" cy="186" r="7" fill="#74B4FF" fill-opacity="0.35"/>
+  <!-- Signal tower beam anchored at lamp (256, 178) -->
+  <polygon points="256,178 214,32 298,32" fill="url(#fs-beam)"/>
+  <!-- Amber clandestine signal pulse centered directly on tower lamp (256, 178) -->
+  <g fill="none" stroke="#F2B94B" stroke-opacity="0.58">
+    <circle cx="256" cy="178" r="20" stroke-width="1.6"/>
+    <circle cx="256" cy="178" r="46" stroke-width="1.2" stroke-dasharray="6 5"/>
+    <circle cx="256" cy="178" r="78" stroke-width="1" stroke-dasharray="4 8"/>
   </g>
-  <!-- Skyline Arcology Spires & Dockyard Nine -->
+  <!-- Skyline Arcology Spires, Dockyard Nine gantry & idle unlit freighter -->
   <g fill="#0E151E" stroke="#334658" stroke-width="1.5">
-    <rect x="0" y="330" width="960" height="90"/>
-    <polygon points="40,330 62,188 112,188 134,330"/>
+    <rect x="-2" y="330" width="964" height="92"/>
+    <polygon points="40,330 62,202 112,202 134,330"/>
     <polygon points="158,330 168,248 216,248 226,330"/>
-    <polygon points="242,330 252,146 260,146 270,330"/>
-    <polygon points="296,330 318,214 396,214 416,330"/>
-    <polygon points="454,330 478,128 534,128 558,330"/>
-    <polygon points="580,330 598,200 662,200 680,330"/>
-    <polygon points="712,330 740,162 818,162 844,330"/>
+    <polygon points="242,330 251,178 261,178 270,330"/>
+    <polygon points="296,330 318,220 396,220 416,330"/>
+    <polygon points="454,330 478,158 534,158 558,330"/>
+    <polygon points="580,330 598,214 662,214 680,330"/>
+    <!-- Dockyard Nine idle crane gantry -->
+    <polyline points="718,330 718,216 838,216 838,330" fill="none" stroke="#4D6278" stroke-width="3"/>
+    <line x1="718" y1="242" x2="838" y2="216" stroke="#334658" stroke-width="1.5"/>
+    <line x1="718" y1="216" x2="838" y2="242" stroke="#334658" stroke-width="1.5"/>
+    <line x1="778" y1="216" x2="778" y2="288" stroke="#B8C2CC" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="774" y="286" width="8" height="4" fill="#B8C2CC" stroke="#0B0F14" stroke-width="0.8"/>
+    <!-- Unlit Directorate freighter seated on the Dockyard Nine deck beneath gantry -->
+    <polygon points="734,310 746,288 812,288 824,310 814,324 744,324" fill="#111822" stroke="#4D6278" stroke-width="1.5"/>
+    <rect x="748" y="324" width="8" height="6" fill="#2E3A46" stroke="#4D6278" stroke-width="1"/>
+    <rect x="802" y="324" width="8" height="6" fill="#2E3A46" stroke="#4D6278" stroke-width="1"/>
+    <rect x="758" y="296" width="42" height="12" fill="#0B0F14" stroke="#334658" stroke-width="1"/>
     <polygon points="866,330 886,238 948,238 960,330"/>
   </g>
-  <!-- Signal tower beam -->
-  <polygon points="256,146 226,20 286,20" fill="url(#fs-beam)"/>
-  <circle cx="256" cy="146" r="5" fill="#F2B94B"/>
+  <!-- Signal lamp -->
+  <circle cx="256" cy="178" r="6" fill="#FFF7E2" stroke="#F2B94B" stroke-width="2"/>
   <!-- Lit civic windows -->
   <g fill="#F2B94B" opacity="0.72">
-    <rect x="78" y="218" width="22" height="3"/><rect x="74" y="236" width="28" height="3"/>
-    <rect x="334" y="238" width="44" height="3"/><rect x="492" y="158" width="28" height="3"/>
-    <rect x="488" y="182" width="38" height="3"/><rect x="758" y="192" width="42" height="3"/>
+    <rect x="78" y="228" width="22" height="3"/><rect x="74" y="246" width="28" height="3"/>
+    <rect x="334" y="242" width="44" height="3"/><rect x="492" y="182" width="28" height="3"/>
+    <rect x="488" y="206" width="38" height="3"/>
   </g>
   <g fill="#74B4FF" opacity="0.58">
-    <rect x="614" y="226" width="32" height="3"/><rect x="754" y="216" width="48" height="3"/>
-    <rect x="180" y="274" width="24" height="3"/><rect x="900" y="264" width="34" height="3"/>
+    <rect x="614" y="236" width="32" height="3"/><rect x="180" y="274" width="24" height="3"/>
+    <rect x="900" y="264" width="34" height="3"/>
   </g>
-  <!-- Survey-Plate framing -->
+  <!-- Clean Survey-Plate frame (no tiny baked caption text) -->
   <rect x="14" y="14" width="932" height="392" fill="none" stroke="#F0A43A" stroke-opacity="0.45" stroke-width="1.5"/>
-  <rect x="28" y="28" width="256" height="44" fill="#0B0F14" fill-opacity="0.82" stroke="#F0A43A" stroke-width="1.2"/>
-  <text x="42" y="47" fill="#F2B94B" font-family="monospace" font-size="11" font-weight="bold">OPERATION // FIRST SPARK</text>
-  <text x="42" y="63" fill="#B8C2CC" font-family="monospace" font-size="10">KESTREL REACH · EARLY UPRISING</text>
+  <g fill="none" stroke="#F2B94B" stroke-width="2">
+    <path d="M14,40 V14 H40"/><path d="M920,14 H946 V40"/>
+    <path d="M14,380 V406 H40"/><path d="M920,406 H946 V380"/>
+  </g>
+  </g>
 </svg>

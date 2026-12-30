@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Drift Hazard Badge">
-  <title>Badge: Hyperjump Drift Hazard</title>
-  <!-- Hazard chevron with #7A4E9D fill and mandatory >=1.5px #B78FE0 border -->
-  <polygon points="16,3 29,12.5 29,19.5 16,10 3,19.5 3,12.5" fill="#7A4E9D" stroke="#B78FE0" stroke-width="2" stroke-linejoin="miter"/>
-  <polygon points="16,14 29,23.5 29,29 16,19.5 3,29 3,23.5" fill="#7A4E9D" stroke="#B78FE0" stroke-width="2" stroke-linejoin="miter"/>
-</svg>

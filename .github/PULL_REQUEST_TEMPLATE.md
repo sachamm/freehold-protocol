@@ -5,7 +5,7 @@ Describe the campaign data, lore, or asset changes in this PR.
 Closes #
 
 ## Originality & Provenance Checklist
-- [ ] All text, names, and data entries are 100% original (see `docs/CLEAN_ROOM_AND_LEGAL.md`).
+- [ ] All names, prose, briefings, and artwork are 100% original (see `docs/CLEAN_ROOM_AND_LEGAL.md`).
 - [ ] Every added or updated asset under `assets/` is logged in `assets/SOURCES.md`.
 - [ ] Campaign files validate against `starcell-engine` schemas.
 
