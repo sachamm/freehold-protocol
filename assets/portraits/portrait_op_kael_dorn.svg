@@ -1,18 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Kael Dorn">
-  <title>Kael Dorn — Freehold Compact Shock Captain</title>
-  <!-- Notched bevel octagon dossier frame -->
+  <title>Kael Dorn — Freehold Compact Uprising Captain</title>
+  <defs>
+    <linearGradient id="bg-kdn" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2E2219"/><stop offset="100%" stop-color="#120D0A"/></linearGradient>
+    <radialGradient id="rim-kdn" cx="72%" cy="26%" r="58%"><stop offset="0%" stop-color="#F2B94B" stop-opacity="0.32"/><stop offset="100%" stop-color="#120D0A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skin-kdn" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8E6245"/><stop offset="70%" stop-color="#6E4830"/><stop offset="100%" stop-color="#4A2E1D"/></linearGradient>
+    <linearGradient id="coat-kdn" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3E362E"/><stop offset="100%" stop-color="#1B1714"/></linearGradient>
+    <clipPath id="clip-kdn"><polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28"/></clipPath>
+  </defs>
   <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
-  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
-  <circle cx="64" cy="54" r="36" fill="none" stroke="#D9822B" stroke-width="1.25" stroke-opacity="0.4"/>
-  <path d="M16,116 L26,82 L48,75 L80,75 L102,82 L112,116 Z" fill="#2E3A46" stroke="#E8E4DA" stroke-width="2"/>
-  <polygon points="22,86 44,76 46,94 26,102" fill="#D9822B" stroke="#EDF2F5" stroke-width="1.5"/>
-  <polygon points="106,86 84,76 82,94 102,102" fill="#D9822B" stroke="#EDF2F5" stroke-width="1.5"/>
-  <rect x="56" y="66" width="16" height="13" fill="#E8E4DA" stroke="#0B0F14" stroke-width="1.5"/>
-  <polygon points="64,26 83,35 81,59 71,70 57,70 47,59 45,35" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
-  <polygon points="46,37 50,22 78,22 82,37 74,31 54,31" fill="#10161B" stroke="#B8C2CC" stroke-width="1.5"/>
-  <line x1="72" y1="50" x2="77" y2="58" stroke="#F16A6F" stroke-width="1.75"/>
-  <line x1="52" y1="46" x2="60" y2="47" stroke="#0B0F14" stroke-width="2.75" stroke-linecap="round"/>
-  <line x1="68" y1="47" x2="76" y2="46" stroke="#0B0F14" stroke-width="2.75" stroke-linecap="round"/>
-  <line x1="57" y1="60" x2="71" y2="60" stroke="#0B0F14" stroke-width="2.25" stroke-linecap="round"/>
-  <polygon points="64,86 73,95 73,101 64,92 55,101 55,95" fill="#F2B94B" stroke="#0B0F14" stroke-width="1.25"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#bg-kdn)"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#rim-kdn)"/>
+  <g clip-path="url(#clip-kdn)">
+    <circle cx="64" cy="54" r="36" fill="none" stroke="#F0A43A" stroke-width="1.2" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+    <path d="M15,124 L26,81 L48,73 L64,86 L80,73 L102,81 L113,124 Z" fill="url(#coat-kdn)" stroke="#F0A43A" stroke-width="1.6"/>
+    <line x1="28" y1="84" x2="100" y2="112" stroke="#D9822B" stroke-width="3.5"/>
+    <rect x="42" y="88" width="10" height="8" fill="#0B0F14" stroke="#F2B94B" stroke-width="1.2"/>
+    <path d="M54,64 L74,64 L75,78 L64,83 L53,78 Z" fill="#4A2E1D" stroke="#0B0F14" stroke-width="1.2"/>
+    <path d="M45,42 Q45,28 64,27 Q83,28 83,42 L81,61 L64,72 L47,61 Z" fill="url(#skin-kdn)" stroke="#0B0F14" stroke-width="1.7"/>
+    <path d="M64,27 Q83,28 83,42 L81,61 L64,72" fill="none" stroke="#F2B94B" stroke-width="1.15" stroke-opacity="0.62"/>
+    <path d="M46,38 Q48,22 64,21 Q80,22 82,38 Q75,30 64,30 Q53,30 46,38 Z" fill="#181412" stroke="#0B0F14" stroke-width="1"/>
+    <rect x="46" y="31" width="36" height="4.5" fill="#D9822B" stroke="#0B0F14" stroke-width="0.8"/>
+    <line x1="52" y1="44" x2="60" y2="42" stroke="#10161B" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="68" y1="42" x2="76" y2="44" stroke="#10161B" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="56" cy="48" r="1.8" fill="#10161B"/><circle cx="72" cy="48" r="1.8" fill="#10161B"/>
+    <path d="M64,47 L62,54 L66,55" fill="none" stroke="#6B4D38" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M57,61 Q64,63 71,61" fill="none" stroke="#2D1B12" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="none" stroke="#F2B94B" stroke-width="1.2" stroke-dasharray="7 4"/>
 </svg>

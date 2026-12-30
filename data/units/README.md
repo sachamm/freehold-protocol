@@ -1,3 +1,3 @@
 # data/units
 
-Original unit templates: patrol fleets, battle groups, planetary garrisons, insurgent detachments, and hidden command bases.
+24 original unit templates (9 Sovereign Directorate + 15 Freehold Compact): patrol fleets, battle groups, planetary garrisons, and insurgent detachments.

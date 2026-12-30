@@ -9,4 +9,4 @@ All campaign verification and testing CLIs are owned by **[starcell-engine](http
 - `check-provenance` — `assets/SOURCES.md` bijection & SPDX license verification
 - `sanitize-svg` — Static SVG security sanitization
 - `check-deck-balance` — Action Deck & Galactic Event balance checks
-- `run-arena` — Headless AI balance & smoke benchmark runner
+- `smoke-tiers` — Headless deterministic AI smoke benchmark runner

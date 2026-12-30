@@ -6,15 +6,15 @@
 
 **Freehold Protocol** is a **100% original science-fiction campaign** built for **Starcell Engine** under **Approach #3** (clean-room engine + separate original campaign pack).
 
-While the underlying strategy mechanics are inspired by classic asymmetric galactic-rebellion tabletop wargames, **zero copyrighted creative expression** from *Freedom in the Galaxy*, *Star Wars*, or any other third-party work may enter this repository.
+While the underlying strategy mechanics are inspired by classic asymmetric galactic-rebellion tabletop wargames, **zero copyrighted creative expression** from any third-party tabletop wargame, film, novel, or franchise may enter this repository. Deck frequencies, result odds, and the Classic presets' setup values may follow established genre mechanics; names, text, briefings, card layouts, and artwork are original.
 
 ## 2. Hard Rules for Campaign Content
 
 1. **Original Worldbuilding & Names:** Every planet, star system, province, faction, species, creature, vessel class, operative, and event title must be newly invented. Do not reuse or thinly disguise proper nouns from existing board games, films, or novels.
-2. **Original Prose Only:** All briefings, event cards, mission descriptions, Galactic/Sector Guide entries, and tooltips must be written from scratch. Never copy, transcribe, or lightly reword published rulebooks, card decks, or encounter tables.
+2. **Original Prose Only:** All briefings, event cards, mission descriptions, Galactic/Sector Guide entries, and tooltips must be written from scratch. Never copy, transcribe, or lightly reword published rulebooks, third-party card text or layouts, or encounter prose.
 3. **Original & Documented Assets:** Every map, portrait, icon, font, or audio file added under `assets/` must be either newly created (by a contributor or authorized tool) or sourced under an explicitly MIT-compatible / CC0 / CC-BY license, and **must be recorded in `assets/SOURCES.md`** before merging.
-4. **No Scanned or Ripped Material:** Never commit scans of physical board-game components, extracted VASSAL/Tabletop Simulator assets, or commercial illustrations.
-5. **No Implied Affiliation:** Do not use third-party trademarks (such as Hasbro, Avalon Hill, SPI, or Lucasfilm/Disney marks) in campaign titles, banners, or store/repo branding.
+4. **No Scanned or Ripped Material:** Never commit scans of physical board-game components, extracted virtual-tabletop mod assets, or commercial illustrations.
+5. **No Implied Affiliation:** Do not use third-party publisher, studio, or franchise trademarks in campaign titles, banners, or store/repo branding.
 
 ## 3. Clean-Room Separation From the Engine
 

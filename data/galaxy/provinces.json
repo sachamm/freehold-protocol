@@ -5,148 +5,298 @@
       "name": "Core Meridian",
       "capitalPlanetId": "pln_aurelia_prime",
       "taxScheduleSlot": 1,
-      "adjacentProvinceIds": ["prov_rim_corridor", "prov_iron_veil", "prov_drift_expanse"]
+      "adjacentProvinceIds": [
+        "prov_rim_corridor",
+        "prov_iron_veil",
+        "prov_drift_expanse"
+      ],
+      "description": "Seat of Directorate authority containing Aurelia Prime, senior administrative archives, high-yield tax worlds, and Chancellor Orla’s court.",
+      "tacticalHint": "Tax slot 1 (capital: Aurelia Prime, also the Central Government Seat). Losing Aurelia Prime halts Directorate taxation across all four provinces."
     },
     {
       "id": "prov_rim_corridor",
       "name": "Rim Corridor",
       "capitalPlanetId": "pln_vanguard_station",
       "taxScheduleSlot": 2,
-      "adjacentProvinceIds": ["prov_core_meridian", "prov_iron_veil", "prov_drift_expanse"],
+      "adjacentProvinceIds": [
+        "prov_core_meridian",
+        "prov_iron_veil",
+        "prov_drift_expanse"
+      ],
       "assetRefs": {
         "provinceMap": "assets/maps/map_prov_rim_corridor.svg"
-      }
+      },
+      "description": "Twelve-system frontier transit spine linking Kestrel Reach to Vanguard Gate, Velar Crossing, Korra Belt, and two sovereign seats.",
+      "tacticalHint": "Tax slot 2 (capital: Vanguard Station). Links every other province and hosts both Velari and Korran star-faring homeworlds."
     },
     {
       "id": "prov_iron_veil",
       "name": "Iron Veil",
       "capitalPlanetId": "pln_khorvath_forge",
       "taxScheduleSlot": 3,
-      "adjacentProvinceIds": ["prov_core_meridian", "prov_rim_corridor"]
+      "adjacentProvinceIds": [
+        "prov_core_meridian",
+        "prov_rim_corridor"
+      ],
+      "description": "Heavy-industry foundry frontier forged around Khorvath Forge, Tethys Deep, deep-shaft shipyards, and two Korran-aligned sovereign seats.",
+      "tacticalHint": "Tax slot 3 (capital: Khorvath Forge). Connects to Core Meridian and Rim Corridor; home to the Tethyan star-faring homeworld."
     },
     {
       "id": "prov_drift_expanse",
       "name": "Drift Expanse",
       "capitalPlanetId": "pln_solis_haven",
       "taxScheduleSlot": 4,
-      "adjacentProvinceIds": ["prov_core_meridian", "prov_rim_corridor"]
+      "adjacentProvinceIds": [
+        "prov_core_meridian",
+        "prov_rim_corridor"
+      ],
+      "description": "Sparse archive and hazard-lane outer province anchored by Solis Haven, Syra Spire, deep-drift crossings, and Quiet Well.",
+      "tacticalHint": "Tax slot 4 (capital: Solis Haven). Links Core Meridian and Rim Corridor via drifting lanes; hosts Archivist-Oracle Nyx and the Syrani homeworld."
     }
   ],
   "provincePolygons": {
     "prov_core_meridian": [
-      { "x": 4, "y": -26 },
-      { "x": 36, "y": -26 },
-      { "x": 37, "y": -14 },
-      { "x": 36, "y": 4 },
-      { "x": 20, "y": 6 },
-      { "x": 4, "y": 4 },
-      { "x": 3, "y": -14 }
+      {
+        "x": 4,
+        "y": -26
+      },
+      {
+        "x": 36,
+        "y": -26
+      },
+      {
+        "x": 37,
+        "y": -14
+      },
+      {
+        "x": 36,
+        "y": 4
+      },
+      {
+        "x": 20,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": -14
+      }
     ],
     "prov_rim_corridor": [
-      { "x": 3, "y": 8 },
-      { "x": 37, "y": 8 },
-      { "x": 38, "y": 22 },
-      { "x": 34, "y": 36 },
-      { "x": 19, "y": 38 },
-      { "x": 5, "y": 34 },
-      { "x": 2, "y": 20 }
+      {
+        "x": 3,
+        "y": 8
+      },
+      {
+        "x": 37,
+        "y": 8
+      },
+      {
+        "x": 38,
+        "y": 22
+      },
+      {
+        "x": 34,
+        "y": 36
+      },
+      {
+        "x": 19,
+        "y": 38
+      },
+      {
+        "x": 5,
+        "y": 34
+      },
+      {
+        "x": 2,
+        "y": 20
+      }
     ],
     "prov_iron_veil": [
-      { "x": 43, "y": -10 },
-      { "x": 65, "y": -19 },
-      { "x": 77, "y": 12 },
-      { "x": 56, "y": 31 },
-      { "x": 42, "y": 18 },
-      { "x": 41, "y": 4 }
+      {
+        "x": 43,
+        "y": -10
+      },
+      {
+        "x": 65,
+        "y": -19
+      },
+      {
+        "x": 77,
+        "y": 12
+      },
+      {
+        "x": 56,
+        "y": 31
+      },
+      {
+        "x": 42,
+        "y": 18
+      },
+      {
+        "x": 41,
+        "y": 4
+      }
     ],
     "prov_drift_expanse": [
-      { "x": -37, "y": -10 },
-      { "x": -14, "y": -21 },
-      { "x": -2, "y": -4 },
-      { "x": -1, "y": 10 },
-      { "x": -8, "y": 27 },
-      { "x": -29, "y": 20 }
+      {
+        "x": -37,
+        "y": -10
+      },
+      {
+        "x": -14,
+        "y": -21
+      },
+      {
+        "x": -2,
+        "y": -4
+      },
+      {
+        "x": -1,
+        "y": 10
+      },
+      {
+        "x": -8,
+        "y": 27
+      },
+      {
+        "x": -29,
+        "y": 20
+      }
     ]
   },
   "populationHomeworlds": {
-    "pol_velari": ["pln_velar_prime"],
-    "pol_korran": ["pln_korra_forge"],
-    "pol_syrani": ["pln_syra_spire"],
-    "pol_tethyan": ["pln_tethys_deep"]
+    "pol_velari": [
+      "pln_velar_prime"
+    ],
+    "pol_korran": [
+      "pln_korra_forge"
+    ],
+    "pol_syrani": [
+      "pln_syra_spire"
+    ],
+    "pol_tethyan": [
+      "pln_tethys_deep"
+    ]
   },
   "strategicAssignments": [
     {
       "id": "sa_core_rim_trunk",
       "name": "Meridian-Rim Trunk Security",
-      "provinceIds": ["prov_core_meridian", "prov_rim_corridor"]
+      "provinceIds": [
+        "prov_core_meridian",
+        "prov_rim_corridor"
+      ]
     },
     {
       "id": "sa_core_rim_cordon",
       "name": "Rimward Transit Cordon",
-      "provinceIds": ["prov_core_meridian", "prov_rim_corridor"]
+      "provinceIds": [
+        "prov_core_meridian",
+        "prov_rim_corridor"
+      ]
     },
     {
       "id": "sa_core_veil_foundry",
       "name": "Core-Veil Foundry Escort",
-      "provinceIds": ["prov_core_meridian", "prov_iron_veil"]
+      "provinceIds": [
+        "prov_core_meridian",
+        "prov_iron_veil"
+      ]
     },
     {
       "id": "sa_core_veil_armada",
       "name": "Admiralty Foundry Reinforcement",
-      "provinceIds": ["prov_core_meridian", "prov_iron_veil"]
+      "provinceIds": [
+        "prov_core_meridian",
+        "prov_iron_veil"
+      ]
     },
     {
       "id": "sa_core_drift_watch",
       "name": "Meridian-Drift Frontier Watch",
-      "provinceIds": ["prov_core_meridian", "prov_drift_expanse"]
+      "provinceIds": [
+        "prov_core_meridian",
+        "prov_drift_expanse"
+      ]
     },
     {
       "id": "sa_core_drift_sweep",
       "name": "Expanse Courier Interdiction",
-      "provinceIds": ["prov_core_meridian", "prov_drift_expanse"]
+      "provinceIds": [
+        "prov_core_meridian",
+        "prov_drift_expanse"
+      ]
     },
     {
       "id": "sa_rim_veil_gate",
       "name": "Anvil Gate Frontier Patrol",
-      "provinceIds": ["prov_rim_corridor", "prov_iron_veil"]
+      "provinceIds": [
+        "prov_rim_corridor",
+        "prov_iron_veil"
+      ]
     },
     {
       "id": "sa_rim_veil_excise",
       "name": "Korran-Tethyan Excise Sweep",
-      "provinceIds": ["prov_rim_corridor", "prov_iron_veil"]
+      "provinceIds": [
+        "prov_rim_corridor",
+        "prov_iron_veil"
+      ]
     },
     {
       "id": "sa_rim_drift_arch",
       "name": "Lumen-Syra Corridor Watch",
-      "provinceIds": ["prov_rim_corridor", "prov_drift_expanse"]
+      "provinceIds": [
+        "prov_rim_corridor",
+        "prov_drift_expanse"
+      ]
     },
     {
       "id": "sa_rim_drift_picket",
       "name": "Outer Drift Smuggler Picket",
-      "provinceIds": ["prov_rim_corridor", "prov_drift_expanse"]
+      "provinceIds": [
+        "prov_rim_corridor",
+        "prov_drift_expanse"
+      ]
     },
     {
       "id": "sa_core_consolidation",
       "name": "Central Seat Consolidation",
-      "provinceIds": ["prov_core_meridian"],
+      "provinceIds": [
+        "prov_core_meridian",
+        "prov_iron_veil"
+      ],
       "specialRule": "central_seat_garrison_priority"
     },
     {
       "id": "sa_rim_pacification",
       "name": "Rim Corridor Pacification",
-      "provinceIds": ["prov_rim_corridor"],
+      "provinceIds": [
+        "prov_rim_corridor",
+        "prov_drift_expanse"
+      ],
       "specialRule": "provincial_counter_insurgency_surge"
     },
     {
       "id": "sa_veil_lockdown",
       "name": "Iron Veil Foundry Lockdown",
-      "provinceIds": ["prov_iron_veil"],
+      "provinceIds": [
+        "prov_iron_veil",
+        "prov_rim_corridor"
+      ],
       "specialRule": "foundry_excise_enforcement"
     },
     {
       "id": "sa_drift_containment",
       "name": "Drift Expanse Containment",
-      "provinceIds": ["prov_drift_expanse"],
+      "provinceIds": [
+        "prov_drift_expanse",
+        "prov_core_meridian"
+      ],
       "specialRule": "deep_drift_recon_sweep"
     }
   ],
@@ -157,7 +307,10 @@
       "combat": 3,
       "endurance": 3,
       "combatMode": "firefight",
-      "environTypes": ["urban", "fire"]
+      "environTypes": [
+        "urban",
+        "fire"
+      ]
     },
     {
       "id": "pop_nomad_clans",
@@ -165,7 +318,10 @@
       "combat": 4,
       "endurance": 2,
       "combatMode": "hand_to_hand",
-      "environTypes": ["fire", "wild"]
+      "environTypes": [
+        "fire",
+        "wild"
+      ]
     },
     {
       "id": "pop_archive_wardens",
@@ -173,7 +329,10 @@
       "combat": 3,
       "endurance": 4,
       "combatMode": "firefight",
-      "environTypes": ["subterranean", "air"]
+      "environTypes": [
+        "subterranean",
+        "air"
+      ]
     }
   ],
   "creatures": [

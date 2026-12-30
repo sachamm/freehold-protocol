@@ -4,12 +4,27 @@
       "id": "sys_cinder_ford",
       "name": "Cinder Ford",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 18, "y": 28 },
+      "coordinates": {
+        "x": 18,
+        "y": 28
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_kestrel_reach", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_vanguard_gate", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_red_anchorage", "jumpDistance": 1, "hazardModifier": 1 }
+        {
+          "toSystemId": "sys_kestrel_reach",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_vanguard_gate",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_red_anchorage",
+          "jumpDistance": 1,
+          "hazardModifier": 1
+        }
       ],
       "planets": [
         {
@@ -21,7 +36,9 @@
           "orbitBoxId": "orb_cinder_ford",
           "taxValue": 2,
           "forcePointValue": 2,
-          "starFaringPopulations": ["pol_korran"],
+          "starFaringPopulations": [
+            "pol_korran"
+          ],
           "secretEligible": true,
           "environs": [
             {
@@ -32,39 +49,62 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Slag Fuel Depot on Cinder Ford.",
+              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Foundry Unions."
             },
             {
               "id": "env_cinder_rift",
               "name": "Ashpan Rift",
               "environType": "fire",
-              "actionSection": "wild",
+              "actionSection": "special",
               "size": 3,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_nomad_clans"],
+              "speciesTags": [
+                "pop_nomad_clans"
+              ],
               "creatureId": "cr_cinder_wyrm",
               "hidingCapacity": 5,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_nomad_clans"
+              "localPopulaceProfileId": "pop_nomad_clans",
+              "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Ashpan Rift on Cinder Ford. Haunted by Cinder Wyrm.",
+              "tacticalHint": "fire (special section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Cinder Nomads, creature: Cinder Wyrm."
             }
-          ]
+          ],
+          "description": "Cinder Ford anchors the Cinder Ford system in Rim Corridor, serving as home to Korran Guilds.",
+          "tacticalHint": "Defense Base Level 0 default; tax 2; FP 2."
         }
-      ]
+      ],
+      "description": "Cinder Ford is an arid fuel-depot junction on the southern Kestrel Marches approach in Rim Corridor.",
+      "tacticalHint": "3 jump lanes (1 hazard)."
     },
     {
       "id": "sys_brine_gate",
       "name": "Brine Gate",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 8, "y": 29 },
+      "coordinates": {
+        "x": 8,
+        "y": 29
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_kestrel_reach", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_marrow_bend", "jumpDistance": 1, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_kestrel_reach",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_marrow_bend",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -76,7 +116,9 @@
           "orbitBoxId": "orb_brine_gate",
           "taxValue": 2,
           "forcePointValue": 1,
-          "starFaringPopulations": ["pol_tethyan"],
+          "starFaringPopulations": [
+            "pol_tethyan"
+          ],
           "secretEligible": true,
           "environs": [
             {
@@ -87,11 +129,15 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_pelagic_divers"],
+              "speciesTags": [
+                "pop_pelagic_divers"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_pelagic_divers"
+              "localPopulaceProfileId": "pop_pelagic_divers",
+              "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Tidal Relay Causeway on Brine Gate.",
+              "tacticalHint": "liquid (special section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Pelagic Divers."
             },
             {
               "id": "env_brine_shoals",
@@ -101,26 +147,49 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_pelagic_divers"],
+              "speciesTags": [
+                "pop_pelagic_divers"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_pelagic_divers"
+              "localPopulaceProfileId": "pop_pelagic_divers",
+              "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Saltglass Shoals on Brine Gate.",
+              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Pelagic Divers."
             }
-          ]
+          ],
+          "description": "Brine Gate anchors the Brine Gate system in Rim Corridor, serving as home to Tethyan Mariners.",
+          "tacticalHint": "Defense Base Level 0 default; tax 2; FP 1."
         }
-      ]
+      ],
+      "description": "Brine Gate is an oceanic relay waypoint watching the outer salt-lane crossings in Rim Corridor.",
+      "tacticalHint": "2 jump lanes."
     },
     {
       "id": "sys_talon_drift",
       "name": "Talon Drift",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 15, "y": 18 },
+      "coordinates": {
+        "x": 15,
+        "y": 18
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_kestrel_reach", "jumpDistance": 1, "hazardModifier": 1 },
-        { "toSystemId": "sys_velar_crossing", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_vanguard_gate", "jumpDistance": 2, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_kestrel_reach",
+          "jumpDistance": 1,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_velar_crossing",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_vanguard_gate",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -132,7 +201,9 @@
           "orbitBoxId": "orb_talon_drift",
           "taxValue": 2,
           "forcePointValue": 1,
-          "starFaringPopulations": ["pol_velari"],
+          "starFaringPopulations": [
+            "pol_velari"
+          ],
           "secretEligible": true,
           "environs": [
             {
@@ -143,11 +214,15 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Listening Array Talon on Talon Drift.",
+              "tacticalHint": "subterranean (special section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Archive Wardens."
             },
             {
               "id": "env_talon_crags",
@@ -157,27 +232,54 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Hollow Spire Crags on Talon Drift.",
+              "tacticalHint": "air (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Archive Wardens."
             }
-          ]
+          ],
+          "description": "Talon Drift anchors the Talon Drift system in Rim Corridor, serving as home to Velari Navigators.",
+          "tacticalHint": "Defense Base Level 1 default; tax 2; FP 1."
         }
-      ]
+      ],
+      "description": "Talon Drift is an asteroid listening outpost guarding the approaches north of Kestrel Reach in Rim Corridor.",
+      "tacticalHint": "3 jump lanes (1 hazard)."
     },
     {
       "id": "sys_marrow_bend",
       "name": "Marrow Bend",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 6, "y": 20 },
+      "coordinates": {
+        "x": 6,
+        "y": 20
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_kestrel_reach", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_brine_gate", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_lumen_cross", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_shatter_belt", "jumpDistance": 2, "hazardModifier": 2 }
+        {
+          "toSystemId": "sys_kestrel_reach",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_brine_gate",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_lumen_cross",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_shatter_belt",
+          "jumpDistance": 2,
+          "hazardModifier": 2
+        }
       ],
       "planets": [
         {
@@ -199,11 +301,15 @@
               "size": 3,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_canopy_foragers"],
+              "speciesTags": [
+                "pop_canopy_foragers"
+              ],
               "creatureId": null,
               "hidingCapacity": 5,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_canopy_foragers"
+              "localPopulaceProfileId": "pop_canopy_foragers",
+              "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Sporewood Canopy on Marrow Bend.",
+              "tacticalHint": "wild (wild section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Canopy Foragers."
             },
             {
               "id": "env_marrow_landing",
@@ -213,28 +319,59 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": 1,
-              "speciesTags": ["pop_canopy_foragers"],
+              "speciesTags": [
+                "pop_canopy_foragers"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_canopy_foragers"
+              "localPopulaceProfileId": "pop_canopy_foragers",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Marrow Trade Pad on Marrow Bend.",
+              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Canopy Foragers."
             }
-          ]
+          ],
+          "description": "Marrow Bend anchors the Marrow Bend system in Rim Corridor.",
+          "tacticalHint": "Defense Base Level 0 default; tax 1; FP 1."
         }
-      ]
+      ],
+      "description": "Marrow Bend is an remote spore-world crossroads linking Rim Corridor to the Drift Expanse in Rim Corridor.",
+      "tacticalHint": "4 jump lanes (3 hazard)."
     },
     {
       "id": "sys_vanguard_gate",
       "name": "Vanguard Gate",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 26, "y": 22 },
+      "coordinates": {
+        "x": 26,
+        "y": 22
+      },
       "hqForbidden": true,
       "spaceRoutes": [
-        { "toSystemId": "sys_talon_drift", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_cinder_ford", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_velar_crossing", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_korra_belt", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_ashen_shoal", "jumpDistance": 1, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_talon_drift",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_cinder_ford",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_velar_crossing",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_korra_belt",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_ashen_shoal",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -247,7 +384,10 @@
           "isProvincialCapital": true,
           "taxValue": 4,
           "forcePointValue": 3,
-          "starFaringPopulations": ["pol_velari", "pol_korran"],
+          "starFaringPopulations": [
+            "pol_velari",
+            "pol_korran"
+          ],
           "secretEligible": false,
           "environs": [
             {
@@ -258,11 +398,15 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Prefecture Concourse on Vanguard Station.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Free Stevedores."
             },
             {
               "id": "env_vanguard_bastion",
@@ -272,28 +416,59 @@
               "size": 2,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 2,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Fleet Bastion Spire on Vanguard Station.",
+              "tacticalHint": "air (special section), Size 2, Hide 2, Search undefined, Coup 2, populace: Archive Wardens."
             }
-          ]
+          ],
+          "description": "Vanguard Station anchors the Vanguard Gate system in Rim Corridor, serving as Provincial Capital, home to Velari Navigators and Korran Guilds.",
+          "tacticalHint": "Defense Base Level 2 default; tax 4; FP 3; provincial capital; no secrets or HQ."
         }
-      ]
+      ],
+      "description": "Vanguard Gate is an fortified provincial capital staging Directorate reserve fleets for Rim Corridor in Rim Corridor.",
+      "tacticalHint": "5 jump lanes; Command Cell forbidden here."
     },
     {
       "id": "sys_velar_crossing",
       "name": "Velar Crossing",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 22, "y": 14 },
+      "coordinates": {
+        "x": 22,
+        "y": 14
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_talon_drift", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_vanguard_gate", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_sable_watch", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_lumen_cross", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_vectis", "jumpDistance": 1, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_talon_drift",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_vanguard_gate",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_sable_watch",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_lumen_cross",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_vectis",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -305,7 +480,9 @@
           "orbitBoxId": "orb_velar_prime",
           "taxValue": 3,
           "forcePointValue": 3,
-          "starFaringPopulations": ["pol_velari"],
+          "starFaringPopulations": [
+            "pol_velari"
+          ],
           "secretEligible": false,
           "assetRefs": {
             "mapIcon": "assets/icons/pol_velari.svg"
@@ -319,11 +496,15 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Navigator Astrolabe on Velar Prime.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, populace: Free Stevedores."
             },
             {
               "id": "env_velar_heights",
@@ -333,27 +514,54 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Beacon Ridge on Velar Prime.",
+              "tacticalHint": "air (special section), Size 2, Hide 3, Search undefined, Coup 1, populace: Archive Wardens."
             }
-          ]
+          ],
+          "description": "Velar Prime anchors the Velar Crossing system in Rim Corridor, serving as home to Velari Navigators.",
+          "tacticalHint": "Defense Base Level 1 default; tax 3; FP 3; no secrets or HQ."
         }
-      ]
+      ],
+      "description": "Velar Crossing is an navigation nexus and star-faring homeworld of the Velari Navigators in Rim Corridor.",
+      "tacticalHint": "5 jump lanes."
     },
     {
       "id": "sys_korra_belt",
       "name": "Korra Belt",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 30, "y": 30 },
+      "coordinates": {
+        "x": 30,
+        "y": 30
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_vanguard_gate", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_red_anchorage", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_ashen_shoal", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_tethys", "jumpDistance": 2, "hazardModifier": 1 }
+        {
+          "toSystemId": "sys_vanguard_gate",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_red_anchorage",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_ashen_shoal",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_tethys",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        }
       ],
       "planets": [
         {
@@ -365,7 +573,9 @@
           "orbitBoxId": "orb_korra_forge",
           "taxValue": 3,
           "forcePointValue": 3,
-          "starFaringPopulations": ["pol_korran"],
+          "starFaringPopulations": [
+            "pol_korran"
+          ],
           "secretEligible": false,
           "assetRefs": {
             "mapIcon": "assets/icons/pol_korran.svg"
@@ -379,41 +589,72 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Foundry Ringworks on Korra Forge.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, populace: Foundry Unions."
             },
             {
               "id": "env_korra_caldera",
               "name": "Smelter Caldera",
               "environType": "fire",
-              "actionSection": "wild",
+              "actionSection": "special",
               "size": 2,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Smelter Caldera on Korra Forge.",
+              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, populace: Foundry Unions."
             }
-          ]
+          ],
+          "description": "Korra Forge anchors the Korra Belt system in Rim Corridor, serving as home to Korran Guilds.",
+          "tacticalHint": "Defense Base Level 1 default; tax 3; FP 3; no secrets or HQ."
         }
-      ]
+      ],
+      "description": "Korra Belt is an industrial asteroid belt and homeworld of the Korran Guilds in Rim Corridor.",
+      "tacticalHint": "4 jump lanes (2 hazard)."
     },
     {
       "id": "sys_ashen_shoal",
       "name": "Ashen Shoal",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 34, "y": 18 },
+      "coordinates": {
+        "x": 34,
+        "y": 18
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_vanguard_gate", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_korra_belt", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_sable_watch", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_anvil_pass", "jumpDistance": 1, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_vanguard_gate",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_korra_belt",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_sable_watch",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_anvil_pass",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -425,7 +666,9 @@
           "orbitBoxId": "orb_ashen_shoal",
           "taxValue": 2,
           "forcePointValue": 2,
-          "starFaringPopulations": ["pol_korran"],
+          "starFaringPopulations": [
+            "pol_korran"
+          ],
           "secretEligible": true,
           "environs": [
             {
@@ -436,39 +679,62 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Border Customs Port on Ashen Shoal.",
+              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores."
             },
             {
               "id": "env_ashen_wastes",
               "name": "Pumice Flats",
               "environType": "fire",
-              "actionSection": "wild",
+              "actionSection": "special",
               "size": 2,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_nomad_clans"],
+              "speciesTags": [
+                "pop_nomad_clans"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_nomad_clans"
+              "localPopulaceProfileId": "pop_nomad_clans",
+              "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Pumice Flats on Ashen Shoal.",
+              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads."
             }
-          ]
+          ],
+          "description": "Ashen Shoal anchors the Ashen Shoal system in Rim Corridor, serving as home to Korran Guilds.",
+          "tacticalHint": "Defense Base Level 1 default; tax 2; FP 2."
         }
-      ]
+      ],
+      "description": "Ashen Shoal is an mineral refining junction facing Iron Veil through Anvil Pass in Rim Corridor.",
+      "tacticalHint": "4 jump lanes (1 hazard)."
     },
     {
       "id": "sys_red_anchorage",
       "name": "Red Anchorage",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 20, "y": 34 },
+      "coordinates": {
+        "x": 20,
+        "y": 34
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_cinder_ford", "jumpDistance": 1, "hazardModifier": 1 },
-        { "toSystemId": "sys_korra_belt", "jumpDistance": 2, "hazardModifier": 1 }
+        {
+          "toSystemId": "sys_cinder_ford",
+          "jumpDistance": 1,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_korra_belt",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        }
       ],
       "planets": [
         {
@@ -480,7 +746,9 @@
           "orbitBoxId": "orb_red_anchorage",
           "taxValue": 2,
           "forcePointValue": 2,
-          "starFaringPopulations": ["pol_velari"],
+          "starFaringPopulations": [
+            "pol_velari"
+          ],
           "secretEligible": true,
           "environs": [
             {
@@ -491,11 +759,15 @@
               "size": 3,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Hidden Drydocks on Red Anchorage.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores."
             },
             {
               "id": "env_red_caverns",
@@ -505,26 +777,49 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 5,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Rust Cavern Berths on Red Anchorage.",
+              "tacticalHint": "subterranean (special section), Size 2, Hide 5, Search undefined, HQ-eligible, populace: Free Stevedores."
             }
-          ]
+          ],
+          "description": "Red Anchorage anchors the Red Anchorage system in Rim Corridor, serving as home to Velari Navigators.",
+          "tacticalHint": "Defense Base Level 0 default; tax 2; FP 2."
         }
-      ]
+      ],
+      "description": "Red Anchorage is an shadowy drydock haven favored by independent blockade runners in Rim Corridor.",
+      "tacticalHint": "2 jump lanes (2 hazard)."
     },
     {
       "id": "sys_sable_watch",
       "name": "Sable Watch",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 28, "y": 10 },
+      "coordinates": {
+        "x": 28,
+        "y": 10
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_velar_crossing", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_ashen_shoal", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_calder_bank", "jumpDistance": 2, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_velar_crossing",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_ashen_shoal",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_calder_bank",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -547,11 +842,15 @@
               "size": 3,
               "resourceRating": 2,
               "coupRating": 2,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Archon's Keep on Sable Citadel.",
+              "tacticalHint": "air (special section), Size 3, Hide 3, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens."
             },
             {
               "id": "env_sable_steppe",
@@ -561,26 +860,49 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_nomad_clans"],
+              "speciesTags": [
+                "pop_nomad_clans"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_nomad_clans"
+              "localPopulaceProfileId": "pop_nomad_clans",
+              "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Basalt Marches on Sable Citadel.",
+              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads."
             }
-          ]
+          ],
+          "description": "Sable Citadel anchors the Sable Watch system in Rim Corridor, serving as seat of Archon Verek.",
+          "tacticalHint": "Defense Base Level 1 default; tax 2; FP 2; sovereign seat."
         }
-      ]
+      ],
+      "description": "Sable Watch is an fortified highland bastion governed by Archon Verek in Rim Corridor.",
+      "tacticalHint": "3 jump lanes (1 hazard)."
     },
     {
       "id": "sys_lumen_cross",
       "name": "Lumen Cross",
       "provinceId": "prov_rim_corridor",
-      "coordinates": { "x": 10, "y": 12 },
+      "coordinates": {
+        "x": 10,
+        "y": 12
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_marrow_bend", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_velar_crossing", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_syra_reach", "jumpDistance": 2, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_marrow_bend",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_velar_crossing",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_syra_reach",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -592,7 +914,9 @@
           "orbitBoxId": "orb_lumen_prime",
           "taxValue": 2,
           "forcePointValue": 2,
-          "starFaringPopulations": ["pol_syrani"],
+          "starFaringPopulations": [
+            "pol_syrani"
+          ],
           "sovereignId": "sov_matriarch_sela",
           "secretEligible": true,
           "environs": [
@@ -604,11 +928,15 @@
               "size": 3,
               "resourceRating": 2,
               "coupRating": 2,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Charter Hall on Lumen Prime.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Free Stevedores."
             },
             {
               "id": "env_lumen_groves",
@@ -618,15 +946,23 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_canopy_foragers"],
+              "speciesTags": [
+                "pop_canopy_foragers"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_canopy_foragers"
+              "localPopulaceProfileId": "pop_canopy_foragers",
+              "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Lantern Groves on Lumen Prime.",
+              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Canopy Foragers."
             }
-          ]
+          ],
+          "description": "Lumen Prime anchors the Lumen Cross system in Rim Corridor, serving as seat of Matriarch Sela, home to Syrani Archivists.",
+          "tacticalHint": "Defense Base Level 0 default; tax 2; FP 2; sovereign seat."
         }
-      ]
+      ],
+      "description": "Lumen Cross is an bright free-port trade gateway overseen by Matriarch Sela in Rim Corridor.",
+      "tacticalHint": "3 jump lanes (1 hazard)."
     }
   ]
 }

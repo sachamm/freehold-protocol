@@ -1,17 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Chancellor Orla">
   <title>Chancellor Orla — Regional Sovereign of Valen Court</title>
-  <!-- Royal double-bevel crest frame (Authority Brass & Survey White) -->
+  <defs>
+    <linearGradient id="bg-co" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2A1F2D"/><stop offset="100%" stop-color="#0E0A12"/></linearGradient>
+    <radialGradient id="rim-co" cx="28%" cy="26%" r="58%"><stop offset="0%" stop-color="#C29B57" stop-opacity="0.32"/><stop offset="100%" stop-color="#0E0A12" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skin-co" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F0DAC2"/><stop offset="70%" stop-color="#CEAB8E"/><stop offset="100%" stop-color="#9A755B"/></linearGradient>
+    <linearGradient id="coat-co" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3A2C40"/><stop offset="100%" stop-color="#19121C"/></linearGradient>
+    <clipPath id="clip-co"><polygon points="35,10 93,10 118,35 118,93 93,118 35,118 10,93 10,35"/></clipPath>
+  </defs>
   <polygon points="32,4 96,4 124,32 124,96 96,124 32,124 4,96 4,32" fill="#0B0F14" stroke="#C29B57" stroke-width="3"/>
-  <polygon points="35,10 93,10 118,35 118,93 93,118 35,118 10,93 10,35" fill="#18212A" stroke="#EDF2F5" stroke-width="1.5"/>
-  <polygon points="56,10 64,4 72,10 64,16" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.25"/>
-  <circle cx="64" cy="56" r="35" fill="none" stroke="#C29B57" stroke-width="1.25" stroke-opacity="0.45"/>
-  <path d="M18,114 L28,84 L46,72 L64,84 L82,72 L100,84 L110,114 Z" fill="#18212A" stroke="#C29B57" stroke-width="2"/>
-  <polygon points="46,74 64,98 82,74" fill="#EDF2F5" stroke="#C29B57" stroke-width="1.5"/>
-  <polygon points="64,92 69,100 64,108 59,100" fill="#C29B57" stroke="#0B0F14" stroke-width="1.25"/>
-  <rect x="57" y="66" width="14" height="12" fill="#EDF2F5" stroke="#0B0F14" stroke-width="1.5"/>
-  <polygon points="64,31 80,39 78,59 64,69 50,59 48,39" fill="#EDF2F5" stroke="#0B0F14" stroke-width="2"/>
-  <polygon points="47,39 51,21 64,25 77,21 81,39" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.5" stroke-linejoin="miter"/>
-  <line x1="53" y1="48" x2="60" y2="48" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="68" y1="48" x2="75" y2="48" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="58" y1="59" x2="70" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="35,10 93,10 118,35 118,93 93,118 35,118 10,93 10,35" fill="url(#bg-co)"/>
+  <polygon points="35,10 93,10 118,35 118,93 93,118 35,118 10,93 10,35" fill="url(#rim-co)"/>
+  <g clip-path="url(#clip-co)">
+    <circle cx="64" cy="56" r="35" fill="none" stroke="#C29B57" stroke-width="1.2" stroke-opacity="0.34" stroke-dasharray="5 4"/>
+    <circle cx="64" cy="24" r="9" fill="#6F6B75" stroke="#C29B57" stroke-width="1.2"/>
+    <path d="M18,124 L28,84 L48,76 L80,76 L100,84 L110,124 Z" fill="url(#coat-co)" stroke="#C29B57" stroke-width="1.6"/>
+    <path d="M36,80 Q64,108 92,80" fill="none" stroke="#C29B57" stroke-width="3.6"/>
+    <circle cx="64" cy="95" r="4" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.2"/>
+    <path d="M57,64 L71,64 L72,78 L64,82 L56,78 Z" fill="#9A755B" stroke="#0B0F14" stroke-width="1.2"/>
+    <path d="M46,44 Q46,27 64,26 Q82,27 82,44 Q81,62 64,71 Q47,62 46,44 Z" fill="url(#skin-co)" stroke="#0B0F14" stroke-width="1.7"/>
+    <path d="M64,26 Q82,27 82,44 Q81,62 64,71" fill="none" stroke="#C29B57" stroke-width="1.15" stroke-opacity="0.62"/>
+    <path d="M44,46 Q45,25 64,23 Q83,25 84,46 Q74,34 64,34 Q54,34 44,46 Z" fill="#6F6B75" stroke="#EDF2F5" stroke-width="1"/>
+    <path d="M48,29 L64,21 L80,29" fill="none" stroke="#C29B57" stroke-width="2.2"/>
+    <line x1="52" y1="42.6" x2="60" y2="43.4" stroke="#10161B" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="68" y1="43.4" x2="76" y2="42.6" stroke="#10161B" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="56" cy="48" r="1.8" fill="#10161B"/><circle cx="72" cy="48" r="1.8" fill="#10161B"/>
+    <path d="M64,47 L62,54 L66,55" fill="none" stroke="#6B4D38" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M58,61 Q64,63 70,61" fill="none" stroke="#7A4448" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <polygon points="35,10 93,10 118,35 118,93 93,118 35,118 10,93 10,35" fill="none" stroke="#EDF2F5" stroke-width="1.4"/>
+  <polygon points="56,10 64,4 72,10 64,16" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.2"/>
 </svg>

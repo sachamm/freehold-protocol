@@ -1,16 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Torin Ash">
-  <title>Torin Ash — Freehold Compact Royal Envoy</title>
-  <!-- Notched bevel octagon dossier frame -->
+  <title>Torin Ash — Freehold Compact Sable Charter Envoy</title>
+  <defs>
+    <linearGradient id="bg-ta" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2A231E"/><stop offset="100%" stop-color="#100E0C"/></linearGradient>
+    <radialGradient id="rim-ta" cx="72%" cy="26%" r="58%"><stop offset="0%" stop-color="#C29B57" stop-opacity="0.32"/><stop offset="100%" stop-color="#100E0C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skin-ta" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E4C29F"/><stop offset="70%" stop-color="#BD906B"/><stop offset="100%" stop-color="#886042"/></linearGradient>
+    <linearGradient id="coat-ta" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3A322A"/><stop offset="100%" stop-color="#1A1612"/></linearGradient>
+    <clipPath id="clip-ta"><polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28"/></clipPath>
+  </defs>
   <polygon points="24,4 104,4 124,24 124,104 104,124 24,124 4,104 4,24" fill="#0B0F14" stroke="#F0A43A" stroke-width="3"/>
-  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="#1B2430" stroke="#F2B94B" stroke-width="1.25" stroke-dasharray="8 4"/>
-  <circle cx="64" cy="54" r="36" fill="none" stroke="#D9822B" stroke-width="1.25" stroke-opacity="0.4"/>
-  <path d="M20,116 L30,84 L50,76 L78,76 L98,84 L108,116 Z" fill="#2E3A46" stroke="#E8E4DA" stroke-width="2"/>
-  <polygon points="30,84 64,104 64,116 20,116" fill="#D9822B" stroke="#F2B94B" stroke-width="1.5"/>
-  <rect x="57" y="66" width="14" height="13" fill="#E8E4DA" stroke="#0B0F14" stroke-width="1.5"/>
-  <polygon points="64,26 80,35 79,58 64,69 49,58 48,35" fill="#E8E4DA" stroke="#0B0F14" stroke-width="2"/>
-  <polygon points="45,44 46,24 66,18 84,28 82,42 72,30 52,32" fill="#10161B" stroke="#C29B57" stroke-width="1.5"/>
-  <line x1="53" y1="46" x2="60" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="68" y1="46" x2="75" y2="46" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="59" y1="59" x2="69" y2="59" stroke="#0B0F14" stroke-width="2" stroke-linecap="round"/>
-  <polygon points="44,86 50,80 56,86 50,92" fill="#C29B57" stroke="#EDF2F5" stroke-width="1.5"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#bg-ta)"/>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="url(#rim-ta)"/>
+  <g clip-path="url(#clip-ta)">
+    <circle cx="64" cy="54" r="36" fill="none" stroke="#F0A43A" stroke-width="1.2" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+    <path d="M18,124 L29,83 L49,75 L64,84 L79,75 L99,83 L110,124 Z" fill="url(#coat-ta)" stroke="#C29B57" stroke-width="1.6"/>
+    <polygon points="48,78 64,98 80,78" fill="#C29B57" fill-opacity="0.32" stroke="#C29B57" stroke-width="1.3"/>
+    <polygon points="64,92 69,98 64,104 59,98" fill="#F2B94B" stroke="#0B0F14" stroke-width="1"/>
+    <path d="M56,64 L72,64 L73,78 L64,83 L55,78 Z" fill="#886042" stroke="#0B0F14" stroke-width="1.2"/>
+    <path d="M46,44 Q46,27 64,26 Q82,27 82,44 Q81,62 64,71 Q47,62 46,44 Z" fill="url(#skin-ta)" stroke="#0B0F14" stroke-width="1.7"/>
+    <path d="M64,26 Q82,27 82,44 Q81,62 64,71" fill="none" stroke="#C29B57" stroke-width="1.15" stroke-opacity="0.62"/>
+    <path d="M45,43 Q46,20 66,20 Q83,22 83,43 Q74,32 61,32 Q51,33 45,43 Z" fill="#3D2A20" stroke="#C29B57" stroke-width="1"/>
+    <line x1="52" y1="43.7" x2="60" y2="44.3" stroke="#10161B" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="68" y1="44.3" x2="76" y2="43.7" stroke="#10161B" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="56" cy="49" r="1.8" fill="#10161B"/><circle cx="72" cy="49" r="1.8" fill="#10161B"/>
+    <path d="M64,48 L62,55 L66,56" fill="none" stroke="#6B4D38" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M58,61 Q64,63 70,61" fill="none" stroke="#5C3B2B" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <polygon points="28,10 100,10 118,28 118,100 100,118 28,118 10,100 10,28" fill="none" stroke="#F2B94B" stroke-width="1.2" stroke-dasharray="7 4"/>
 </svg>

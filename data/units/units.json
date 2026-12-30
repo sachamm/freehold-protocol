@@ -35,7 +35,7 @@
         "counterIcon": "assets/icons/unit_heg_militia.svg"
       },
       "description": "Static local Directorate garrison policing civic towers and customs yards.",
-      "tacticalHint": "Non-mobile (1 SP). Always revealed and cheapest target for Insurgent Sabotage (1 S)."
+      "tacticalHint": "Non-mobile (1 SP). Always revealed; 1 S on Cell Sabotage can eliminate it."
     },
     {
       "id": "unit_heg_patrol_corvette",
@@ -51,7 +51,7 @@
       "recruitmentCategory": "space",
       "navigationRating": 3,
       "resourceCost": 2,
-      "upkeepCost": 1,
+      "upkeepCost": 0,
       "unpaidUpkeepBehavior": "remove",
       "transportCapacity": 1,
       "canInterceptInOrbit": true,
@@ -88,7 +88,7 @@
       "recruitmentCategory": "any",
       "navigationRating": 2,
       "resourceCost": 3,
-      "upkeepCost": 1,
+      "upkeepCost": 0,
       "unpaidUpkeepBehavior": "remove",
       "transportCapacity": 0,
       "canInterceptInOrbit": false,
@@ -109,7 +109,7 @@
         "counterIcon": "assets/icons/unit_heg_line_regiment.svg"
       },
       "description": "Armored Directorate regular infantry forming the backbone of sector counter-insurgency.",
-      "tacticalHint": "Strong 3 SP mobile unit. Remember whole-unit loss rule: 2 SP loss leaves a 3-SP unit intact!"
+      "tacticalHint": "Strong 3 SP mobile unit. Under whole-unit loss rules, 2 SP of combat losses leaves a 3 SP regiment intact."
     },
     {
       "id": "unit_heg_isd_hunters",
@@ -126,7 +126,7 @@
       "navigationRating": 3,
       "searchRating": 2,
       "resourceCost": 3,
-      "upkeepCost": 1,
+      "upkeepCost": 0,
       "unpaidUpkeepBehavior": "remove",
       "transportCapacity": 0,
       "canInterceptInOrbit": false,
@@ -139,15 +139,14 @@
         "off_map_reinforcement"
       ],
       "availableTiers": [
-        "star_system",
         "province",
         "galactic"
       ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_isd_hunters.svg"
       },
-      "description": "Internal Security counter-insurgency detachment trained to ambush operative searchers.",
-      "tacticalHint": "Triggers specialist ambush during enemy character searches."
+      "description": "Internal Security Directorate (ISD) counter-insurgency detachment trained to ambush operative searchers (Tier 2–3).",
+      "tacticalHint": "Triggers specialist ambush during enemy character searches (Tier 2–3)."
     },
     {
       "id": "unit_heg_iron_vanguard",
@@ -163,7 +162,7 @@
       "recruitmentCategory": "any",
       "navigationRating": 2,
       "resourceCost": 5,
-      "upkeepCost": 2,
+      "upkeepCost": 1,
       "unpaidUpkeepBehavior": "replace_or_remove",
       "replacementUnitId": "unit_heg_line_regiment",
       "transportCapacity": 0,
@@ -184,7 +183,7 @@
         "counterIcon": "assets/icons/unit_heg_iron_vanguard.svg"
       },
       "description": "Elite Directorate shock troops deployed in major provincial and galactic campaigns.",
-      "tacticalHint": "4 SP heavy assault unit (Tier 2–3)."
+      "tacticalHint": "4 SP heavy assault unit (Tier 2–3). Upkeep 1 in Tier 3 (downgrades to Line Regiment if unpaid and stock remains, otherwise removed)."
     },
     {
       "id": "unit_heg_carrier_wing",
@@ -200,7 +199,7 @@
       "recruitmentCategory": "space",
       "navigationRating": 3,
       "resourceCost": 4,
-      "upkeepCost": 1,
+      "upkeepCost": 0,
       "unpaidUpkeepBehavior": "remove",
       "transportCapacity": 4,
       "canInterceptInOrbit": true,
@@ -219,7 +218,8 @@
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_carrier_wing.svg"
       },
-      "description": "Heavy Directorate fleet asset deployed in Tier 2–3 provincial and galactic campaigns."
+      "description": "Heavy orbital assault carrier equipped for interplanetary Directorate troop landings (Tier 2–3).",
+      "tacticalHint": "High transport capacity for provincial and galactic deployments (Tier 2–3)."
     },
     {
       "id": "unit_heg_dreadnought_group",
@@ -235,7 +235,7 @@
       "recruitmentCategory": "space",
       "navigationRating": 2,
       "resourceCost": 6,
-      "upkeepCost": 2,
+      "upkeepCost": 1,
       "unpaidUpkeepBehavior": "replace_or_remove",
       "replacementUnitId": "unit_heg_patrol_corvette",
       "transportCapacity": 2,
@@ -255,7 +255,8 @@
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_dreadnought_group.svg"
       },
-      "description": "Heavy Directorate fleet asset deployed in Tier 2–3 provincial and galactic campaigns."
+      "description": "Heavy orbital capital battle group armed for raking fire and orbital assault (Tier 2–3).",
+      "tacticalHint": "Supports raking fire and orbital assault actions (Tier 2–3). Upkeep 1 in Tier 3 (downgrades to Patrol Corvette if unpaid and stock remains, otherwise removed)."
     },
     {
       "id": "unit_heg_siege_barrage",
@@ -271,7 +272,7 @@
       "recruitmentCategory": "space",
       "navigationRating": 2,
       "resourceCost": 7,
-      "upkeepCost": 2,
+      "upkeepCost": 0,
       "unpaidUpkeepBehavior": "remove",
       "transportCapacity": 0,
       "canInterceptInOrbit": false,
@@ -291,7 +292,8 @@
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_siege_barrage.svg"
       },
-      "description": "Heavy Directorate fleet asset deployed in Tier 2–3 provincial and galactic campaigns."
+      "description": "Orbital bombardment wing deployed in Tier 3 galactic campaigns.",
+      "tacticalHint": "Supports environ devastation actions (Tier 3)."
     },
     {
       "id": "unit_heg_worldbreaker_array",
@@ -307,7 +309,7 @@
       "recruitmentCategory": "space",
       "navigationRating": 1,
       "resourceCost": 12,
-      "upkeepCost": 3,
+      "upkeepCost": 0,
       "unpaidUpkeepBehavior": "remove",
       "transportCapacity": 0,
       "canInterceptInOrbit": false,
@@ -328,7 +330,8 @@
       "assetRefs": {
         "counterIcon": "assets/icons/unit_heg_worldbreaker_array.svg"
       },
-      "description": "Heavy Directorate fleet asset deployed in Tier 2–3 provincial and galactic campaigns."
+      "description": "Strategic planet-killer platform deployed in Tier 3 galactic campaigns.",
+      "tacticalHint": "Supports strategic planet-destruction actions (Tier 3)."
     },
     {
       "id": "unit_ins_uprising_militia",
@@ -551,7 +554,7 @@
       "mobile": true,
       "hiddenStrength": false,
       "environAffinity": "urban",
-      "forcePointCost": 2,
+      "forcePointCost": 3,
       "recruitmentCategory": "urban",
       "navigationRating": 2,
       "resourceCost": 2,
@@ -574,7 +577,7 @@
         "counterIcon": "assets/icons/unit_ins_civic_cell.svg"
       },
       "description": "Mobile urban guerrilla squad equipped for hit-and-run street engagements.",
-      "tacticalHint": "Mobile Insurgent detachment ideal for contesting Kestrel Prime."
+      "tacticalHint": "Mobile Urban detachment (2 SP ground, 1 SP space; 3 FP) ideal for contesting Kestrel Prime."
     },
     {
       "id": "unit_ins_frontier_rangers",
@@ -587,7 +590,7 @@
       "mobile": true,
       "hiddenStrength": false,
       "environAffinity": "wild",
-      "forcePointCost": 2,
+      "forcePointCost": 3,
       "recruitmentCategory": "wild",
       "navigationRating": 2,
       "resourceCost": 2,
@@ -610,7 +613,115 @@
         "counterIcon": "assets/icons/unit_ins_frontier_rangers.svg"
       },
       "description": "Mobile wilderness scouts slipping effortlessly between frontier landing pads.",
-      "tacticalHint": "Mobile Insurgent detachment; shields Mission-Ready operatives if re-stacked."
+      "tacticalHint": "Mobile Wild detachment (2 SP ground, 1 SP space; 3 FP). Operatives stacked with Rangers avoid operative searches, cannot run missions, and remain exposed to Sanction Target."
+    },
+    {
+      "id": "unit_ins_underlevel_runners",
+      "name": "Underlevel Runners",
+      "role": "insurgent",
+      "category": "insurgent_mobile",
+      "unitClass": "detachment",
+      "environCombat": 2,
+      "spaceCombat": 1,
+      "mobile": true,
+      "hiddenStrength": false,
+      "environAffinity": "subterranean",
+      "forcePointCost": 3,
+      "recruitmentCategory": "urban",
+      "navigationRating": 2,
+      "resourceCost": 2,
+      "upkeepCost": 0,
+      "transportCapacity": 0,
+      "canInterceptInOrbit": false,
+      "canRakeFire": false,
+      "canOrbitalAssault": false,
+      "ambushOnCharacterSearch": false,
+      "recruitmentSources": [
+        "resource_track",
+        "force_points"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "assetRefs": {
+        "counterIcon": "assets/icons/unit_ins_underlevel_runners.svg"
+      },
+      "description": "Compact tunnel-runners trained for close-quarters strikes inside subterranean vaults.",
+      "tacticalHint": "Mobile Subterranean detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in subterranean environs."
+    },
+    {
+      "id": "unit_ins_tidebreak_crew",
+      "name": "Tidebreak Crew",
+      "role": "insurgent",
+      "category": "insurgent_mobile",
+      "unitClass": "detachment",
+      "environCombat": 2,
+      "spaceCombat": 1,
+      "mobile": true,
+      "hiddenStrength": false,
+      "environAffinity": "liquid",
+      "forcePointCost": 3,
+      "recruitmentCategory": "wild",
+      "navigationRating": 2,
+      "resourceCost": 2,
+      "upkeepCost": 0,
+      "transportCapacity": 0,
+      "canInterceptInOrbit": false,
+      "canRakeFire": false,
+      "canOrbitalAssault": false,
+      "ambushOnCharacterSearch": false,
+      "recruitmentSources": [
+        "resource_track",
+        "force_points"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "assetRefs": {
+        "counterIcon": "assets/icons/unit_ins_tidebreak_crew.svg"
+      },
+      "description": "Hydro-skiff partisan detachment specializing in pelagic platform seizures.",
+      "tacticalHint": "Mobile Liquid detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in liquid environs."
+    },
+    {
+      "id": "unit_ins_ridgewind_detachment",
+      "name": "Ridgewind Detachment",
+      "role": "insurgent",
+      "category": "insurgent_mobile",
+      "unitClass": "detachment",
+      "environCombat": 2,
+      "spaceCombat": 1,
+      "mobile": true,
+      "hiddenStrength": false,
+      "environAffinity": "air",
+      "forcePointCost": 3,
+      "recruitmentCategory": "wild",
+      "navigationRating": 2,
+      "resourceCost": 2,
+      "upkeepCost": 0,
+      "transportCapacity": 0,
+      "canInterceptInOrbit": false,
+      "canRakeFire": false,
+      "canOrbitalAssault": false,
+      "ambushOnCharacterSearch": false,
+      "recruitmentSources": [
+        "resource_track",
+        "force_points"
+      ],
+      "availableTiers": [
+        "star_system",
+        "province",
+        "galactic"
+      ],
+      "assetRefs": {
+        "counterIcon": "assets/icons/unit_ins_ridgewind_detachment.svg"
+      },
+      "description": "High-altitude sky-hook raiders operating across exposed air-crag outposts.",
+      "tacticalHint": "Mobile Air detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in air environs."
     },
     {
       "id": "unit_ins_raider_corvette",
@@ -639,7 +750,6 @@
         "force_points"
       ],
       "availableTiers": [
-        "star_system",
         "province",
         "galactic"
       ],
@@ -647,7 +757,7 @@
         "counterIcon": "assets/icons/unit_ins_raider_corvette.svg"
       },
       "description": "High-evasion Compact skirmish craft harassing Directorate orbital pickets.",
-      "tacticalHint": "Space-capable raider (Air/Orbital affinity)."
+      "tacticalHint": "Space-capable orbital interceptor raider (Tier 2–3)."
     },
     {
       "id": "unit_ins_blockade_runner",
@@ -676,7 +786,6 @@
         "force_points"
       ],
       "availableTiers": [
-        "star_system",
         "province",
         "galactic"
       ],
@@ -684,7 +793,7 @@
         "counterIcon": "assets/icons/unit_ins_blockade_runner.svg"
       },
       "description": "Light stealth carrier built to slip personnel past orbital cordons.",
-      "tacticalHint": "Space-capable transport runner."
+      "tacticalHint": "Space-capable stealth transport runner (Tier 2–3)."
     },
     {
       "id": "unit_ins_compact_commandos",
@@ -711,15 +820,14 @@
         "hq_only"
       ],
       "availableTiers": [
-        "star_system",
         "province",
         "galactic"
       ],
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_compact_commandos.svg"
       },
-      "description": "Elite covert battalion recruited exclusively through the hidden Command Cell.",
-      "tacticalHint": "Tier 2–3 HQ-only elite strike force."
+      "description": "Elite covert battalion recruited exclusively through the Hidden Command Cell.",
+      "tacticalHint": "Tier 2–3 Command Cell-only elite strike force. In Classic Fixed HQ, deploying purchased units at the fixed Command Cell immediately reveals it (causing instant defeat if you control zero worlds)."
     },
     {
       "id": "unit_ins_badlands_raiders",
@@ -732,7 +840,7 @@
       "mobile": true,
       "hiddenStrength": false,
       "environAffinity": "fire",
-      "forcePointCost": 2,
+      "forcePointCost": 3,
       "recruitmentCategory": "wild",
       "navigationRating": 2,
       "resourceCost": 2,
@@ -755,7 +863,7 @@
         "counterIcon": "assets/icons/unit_ins_badlands_raiders.svg"
       },
       "description": "Fast desert-equipped strike column built for arid basin raids.",
-      "tacticalHint": "Mobile Wild/Fire detachment."
+      "tacticalHint": "Mobile Fire/Badlands detachment (2 SP ground, 1 SP space; 3 FP)."
     }
   ]
 }

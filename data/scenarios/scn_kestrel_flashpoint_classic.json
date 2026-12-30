@@ -1,0 +1,168 @@
+{
+  "scenarios": [
+    {
+      "id": "scn_kestrel_flashpoint_classic",
+      "name": "Kestrel Flashpoint (Classic)",
+      "description": "Very hard asymmetric escalation for the Compact: Verdigris holds out with three mobile detachments and zero starting gear against heavy Directorate regiments and Level 2/1 bases on Kestrel Prime and Thalassa IV.",
+      "difficultyLabel": "Very Hard for the Compact · Classic-Format Challenge",
+      "recommendedTutorial": false,
+      "estimatedMinutes": "45–70 min",
+      "briefing": {
+        "summary": "Across Kestrel Reach, Verdigris flies the Freehold banner behind a Level 1 Up Defense Base, held by two Frontier Rangers detachments and one Badlands Raider Column. Four Compact operatives—Talia Voss, Vesper Tarn, Dax Morr, and field medic Sera Kade—deploy aboard Glass Wren with zero starting contraband. Kestrel Prime stands in Dissent (−1) under a Level 2 Up base and Thalassa IV sits Neutral (0) behind a Level 1 Up grid. Sector Marshal Halden aboard Directorate Courier Alpha and Commissar Vorn command three Line Regiments and three Militia, with Line Regiments landing on turns 2, 4, and 6—or a Patrol Corvette on any even turn a base is repaired.",
+        "insurgentObjective": "Very hard challenge: hold Verdigris plus at least one other world simultaneously for an instant victory, your primary winning path—pressing Thalassa IV's weaker Defense Base (and garrison when under-defended) is often the cleanest opening. Finishing turn 7 with at least 20 VP also wins, though it is a steep long shot. Controlled worlds yield +9 VP, rebellions +6 VP, and non-rebellion Unrest (−2) worlds +3 VP, while Patriotic (+2) worlds subtract 2 VP each. Directorate officers killed/captured (+1/+2 VP), Compact operatives lost (−1/−2 VP), and the Intelligence objective (±1 VP) also score.",
+        "hegemonyObjective": "Hold the Compact below 20 VP through turn 7, or win immediately by retaking Verdigris to control all three worlds while capturing or eliminating at least three Compact operatives. A shipless elite officer (Sector Marshal Halden) on a Directorate-controlled planet may receive a standard-pool replacement transport at Directorate turn end if active transport count falls below starting strength. Repairing a Defense Base on an even turn swaps that turn's Line Regiment reinforcement for a Patrol Corvette.",
+        "historicalNote": "Archival Dossier 02-C — During the Verdigris standoff, unequipped partisan columns held the inner canyons against rotating Directorate line regiments."
+      },
+      "setupMode": "late_uprising",
+      "ruleset": {
+        "schemaVersion": 1,
+        "tier": "star_system",
+        "baseline": "official_2e",
+        "corrections": {
+          "officialErrata": true,
+          "officialFaq": true,
+          "scannerVsLevel0Mode": "faq_down",
+          "possessionClassification": "faq",
+          "detectionDeclineMode": "mandatory_when_eligible",
+          "sameCardLoyaltyAndRebellion": "strictly_subsequent_draw"
+        },
+        "visibility": {
+          "undetectedOperativeVisibility": "public_untargetable",
+          "possessionCountsVisible": false,
+          "missionAssignmentsVisible": true
+        },
+        "variantFlags": {
+          "keepMobileRevealed": false,
+          "rebellionControlIgnoresPdb": false,
+          "actionResolutionMode": "card_deck"
+        }
+      },
+      "turnLimit": 7,
+      "activeSystemIds": [
+        "sys_kestrel_reach"
+      ],
+      "planetOverrides": {
+        "pln_kestrel_prime": {
+          "pdbLevel": 2,
+          "pdbStatus": "up"
+        },
+        "pln_verdigris": {
+          "controlState": "insurgent_controlled",
+          "pdbLevel": 1,
+          "pdbStatus": "up"
+        },
+        "pln_thalassa_iv": {
+          "pdbLevel": 1,
+          "pdbStatus": "up"
+        }
+      },
+      "reserveOperativeIds": [
+        "op_bren_kalloway",
+        "op_mira_solen",
+        "op_corin_hale",
+        "cmd_veronica_kess",
+        "cmd_helena_drake",
+        "cmd_cassian_ruth"
+      ],
+      "startingForces": {
+        "hegemony": {
+          "units": [
+            {
+              "unitTemplateId": "unit_heg_line_regiment",
+              "count": 3
+            },
+            {
+              "unitTemplateId": "unit_heg_militia",
+              "count": 3
+            }
+          ],
+          "operativeIds": [
+            "cmd_marcus_halden",
+            "cmd_aldrich_vorn"
+          ],
+          "transportIds": [
+            "trp_dir_courier_alpha"
+          ]
+        },
+        "insurgent": {
+          "units": [
+            {
+              "unitTemplateId": "unit_ins_frontier_rangers",
+              "count": 2
+            },
+            {
+              "unitTemplateId": "unit_ins_badlands_raiders",
+              "count": 1
+            }
+          ],
+          "operativeIds": [
+            "op_talia_voss",
+            "op_vesper_lin",
+            "op_dax_morr",
+            "op_sera_kade"
+          ],
+          "transportIds": [
+            "trp_glass_wren"
+          ],
+          "possessionIds": []
+        }
+      },
+      "reinforcements": [
+        {
+          "id": "reinf_heg_even_turn_regiment",
+          "role": "hegemony",
+          "trigger": {
+            "kind": "on_turns",
+            "turns": [
+              2,
+              4,
+              6
+            ]
+          },
+          "unitTemplateId": "unit_heg_line_regiment",
+          "count": 1,
+          "alternateIfPdbRepairedUnitTemplateId": "unit_heg_patrol_corvette"
+        }
+      ],
+      "victorySchedule": {
+        "vpThreshold": 20,
+        "insurgentControlledPlanet": 9,
+        "rebellionPlanet": 6,
+        "unrestNonRebellionPlanet": 3,
+        "patrioticPlanet": -2,
+        "killedEnemyOperative": 1,
+        "killedFriendlyOperative": -1,
+        "capturedEnemyOperative": 2,
+        "capturedFriendlyOperative": -2,
+        "insurgentIntelObjective": 1,
+        "hegemonyIntelObjective": -1
+      },
+      "instantVictory": {
+        "insurgent": {
+          "kind": "specific_planet_plus_others_controlled",
+          "role": "insurgent",
+          "planetId": "pln_verdigris",
+          "otherCount": 1
+        },
+        "hegemony": {
+          "kind": "all_of",
+          "predicates": [
+            {
+              "kind": "all_planets_controlled",
+              "role": "hegemony"
+            },
+            {
+              "kind": "min_operatives_neutralized",
+              "targetRole": "insurgent",
+              "count": 3
+            }
+          ]
+        }
+      },
+      "assetRefs": {
+        "scenarioMap": "assets/maps/map_sys_kestrel_reach.svg",
+        "briefingArt": "assets/ui/briefing_kestrel_flashpoint.svg"
+      }
+    }
+  ]
+}

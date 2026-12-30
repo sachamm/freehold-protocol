@@ -4,13 +4,32 @@
       "id": "sys_solis",
       "name": "Solis",
       "provinceId": "prov_drift_expanse",
-      "coordinates": { "x": -18, "y": -2 },
+      "coordinates": {
+        "x": -18,
+        "y": -2
+      },
       "hqForbidden": true,
       "spaceRoutes": [
-        { "toSystemId": "sys_syra_reach", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_quiet_well", "jumpDistance": 1, "hazardModifier": 1 },
-        { "toSystemId": "sys_ember_wake", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_far_cairn", "jumpDistance": 2, "hazardModifier": 2 }
+        {
+          "toSystemId": "sys_syra_reach",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_quiet_well",
+          "jumpDistance": 1,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_ember_wake",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_far_cairn",
+          "jumpDistance": 2,
+          "hazardModifier": 2
+        }
       ],
       "planets": [
         {
@@ -21,9 +40,11 @@
           "defaultPdbLevel": 2,
           "orbitBoxId": "orb_solis_haven",
           "isProvincialCapital": true,
-          "taxValue": 4,
+          "taxValue": 5,
           "forcePointValue": 3,
-          "starFaringPopulations": ["pol_syrani"],
+          "starFaringPopulations": [
+            "pol_syrani"
+          ],
           "secretEligible": false,
           "environs": [
             {
@@ -34,11 +55,15 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Expanse Governor Spire on Solis Haven.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Free Stevedores."
             },
             {
               "id": "env_solis_harbor",
@@ -48,27 +73,54 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_pelagic_divers"],
+              "speciesTags": [
+                "pop_pelagic_divers"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_pelagic_divers"
+              "localPopulaceProfileId": "pop_pelagic_divers",
+              "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Orbital Breakwater on Solis Haven.",
+              "tacticalHint": "liquid (special section), Size 2, Hide 3, Search undefined, Coup 1, populace: Pelagic Divers."
             }
-          ]
+          ],
+          "description": "Solis Haven anchors the Solis system in Drift Expanse, serving as Provincial Capital, home to Syrani Archivists.",
+          "tacticalHint": "Defense Base Level 2 default; tax 5; FP 3; provincial capital; no secrets or HQ."
         }
-      ]
+      ],
+      "description": "Solis is a frontier beacon capital coordinating Drift Expanse garrisons and convoys in Drift Expanse.",
+      "tacticalHint": "4 jump lanes (3 hazard); Command Cell forbidden here."
     },
     {
       "id": "sys_syra_reach",
       "name": "Syra Reach",
       "provinceId": "prov_drift_expanse",
-      "coordinates": { "x": -6, "y": 4 },
+      "coordinates": {
+        "x": -6,
+        "y": 4
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_solis", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_shatter_belt", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_halcyon_ring", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_lumen_cross", "jumpDistance": 2, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_solis",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_shatter_belt",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_halcyon_ring",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_lumen_cross",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -78,9 +130,11 @@
           "lateStart": -1,
           "defaultPdbLevel": 1,
           "orbitBoxId": "orb_syra_spire",
-          "taxValue": 3,
+          "taxValue": 4,
           "forcePointValue": 3,
-          "starFaringPopulations": ["pol_syrani"],
+          "starFaringPopulations": [
+            "pol_syrani"
+          ],
           "secretEligible": false,
           "assetRefs": {
             "mapIcon": "assets/icons/pol_syrani.svg"
@@ -94,11 +148,15 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Grand Archive Spire on Syra Spire.",
+              "tacticalHint": "air (special section), Size 3, Hide 4, Search undefined, Coup 2, populace: Archive Wardens."
             },
             {
               "id": "env_syra_scriptorium",
@@ -108,26 +166,49 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Lower Scriptorium on Syra Spire.",
+              "tacticalHint": "subterranean (special section), Size 2, Hide 4, Search undefined, Coup 1, populace: Archive Wardens."
             }
-          ]
+          ],
+          "description": "Syra Spire anchors the Syra Reach system in Drift Expanse, serving as home to Syrani Archivists.",
+          "tacticalHint": "Defense Base Level 1 default; tax 4; FP 3; no secrets or HQ."
         }
-      ]
+      ],
+      "description": "Syra Reach is an archival sanctuary system and homeworld of the Syrani Archivists in Drift Expanse.",
+      "tacticalHint": "4 jump lanes (1 hazard)."
     },
     {
       "id": "sys_shatter_belt",
       "name": "Shatter Belt",
       "provinceId": "prov_drift_expanse",
-      "coordinates": { "x": -10, "y": 22 },
+      "coordinates": {
+        "x": -10,
+        "y": 22
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_syra_reach", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_ember_wake", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_marrow_bend", "jumpDistance": 2, "hazardModifier": 2 }
+        {
+          "toSystemId": "sys_syra_reach",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_ember_wake",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_marrow_bend",
+          "jumpDistance": 2,
+          "hazardModifier": 2
+        }
       ],
       "planets": [
         {
@@ -137,9 +218,11 @@
           "lateStart": -2,
           "defaultPdbLevel": 0,
           "orbitBoxId": "orb_shatter_belt",
-          "taxValue": 2,
+          "taxValue": 3,
           "forcePointValue": 2,
-          "starFaringPopulations": ["pol_velari"],
+          "starFaringPopulations": [
+            "pol_velari"
+          ],
           "secretEligible": true,
           "environs": [
             {
@@ -150,11 +233,15 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": 1,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Refit Archipelago on Shatter Belt.",
+              "tacticalHint": "urban (urban section), Size 2, Hide 4, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores."
             },
             {
               "id": "env_shatter_caves",
@@ -164,26 +251,49 @@
               "size": 3,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_free_stevedores"],
+              "speciesTags": [
+                "pop_free_stevedores"
+              ],
               "creatureId": null,
               "hidingCapacity": 5,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Smuggler Hollows on Shatter Belt.",
+              "tacticalHint": "subterranean (special section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Free Stevedores."
             }
-          ]
+          ],
+          "description": "Shatter Belt anchors the Shatter Belt system in Drift Expanse, serving as home to Velari Navigators.",
+          "tacticalHint": "Defense Base Level 0 default; tax 3; FP 2."
         }
-      ]
+      ],
+      "description": "Shatter Belt is an fractured drift-debris crossing linking outer lanes to Marrow Bend in Drift Expanse.",
+      "tacticalHint": "3 jump lanes (3 hazard)."
     },
     {
       "id": "sys_quiet_well",
       "name": "Quiet Well",
       "provinceId": "prov_drift_expanse",
-      "coordinates": { "x": -14, "y": -16 },
+      "coordinates": {
+        "x": -14,
+        "y": -16
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_solis", "jumpDistance": 1, "hazardModifier": 1 },
-        { "toSystemId": "sys_far_cairn", "jumpDistance": 2, "hazardModifier": 2 },
-        { "toSystemId": "sys_valen_court", "jumpDistance": 2, "hazardModifier": 1 }
+        {
+          "toSystemId": "sys_solis",
+          "jumpDistance": 1,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_far_cairn",
+          "jumpDistance": 2,
+          "hazardModifier": 2
+        },
+        {
+          "toSystemId": "sys_valen_court",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        }
       ],
       "planets": [
         {
@@ -193,9 +303,11 @@
           "lateStart": -1,
           "defaultPdbLevel": 0,
           "orbitBoxId": "orb_quiet_well",
-          "taxValue": 2,
+          "taxValue": 3,
           "forcePointValue": 2,
-          "starFaringPopulations": ["pol_syrani"],
+          "starFaringPopulations": [
+            "pol_syrani"
+          ],
           "sovereignId": "sov_oracle_nyx",
           "secretEligible": true,
           "environs": [
@@ -207,11 +319,15 @@
               "size": 3,
               "resourceRating": 2,
               "coupRating": 2,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Oracle Sanctum on Quiet Well.",
+              "tacticalHint": "subterranean (special section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens."
             },
             {
               "id": "env_quiet_mist",
@@ -221,26 +337,49 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_canopy_foragers"],
+              "speciesTags": [
+                "pop_canopy_foragers"
+              ],
               "creatureId": null,
               "hidingCapacity": 5,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_canopy_foragers"
+              "localPopulaceProfileId": "pop_canopy_foragers",
+              "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Whispering Fen on Quiet Well.",
+              "tacticalHint": "wild (wild section), Size 2, Hide 5, Search undefined, HQ-eligible, populace: Canopy Foragers."
             }
-          ]
+          ],
+          "description": "Quiet Well anchors the Quiet Well system in Drift Expanse, serving as seat of Archivist-Oracle Nyx, home to Syrani Archivists.",
+          "tacticalHint": "Defense Base Level 0 default; tax 3; FP 2; sovereign seat."
         }
-      ]
+      ],
+      "description": "Quiet Well is an secluded archival refuge sheltering Archivist-Oracle Nyx in Drift Expanse.",
+      "tacticalHint": "3 jump lanes (3 hazard)."
     },
     {
       "id": "sys_ember_wake",
       "name": "Ember Wake",
       "provinceId": "prov_drift_expanse",
-      "coordinates": { "x": -26, "y": 14 },
+      "coordinates": {
+        "x": -26,
+        "y": 14
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_solis", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_shatter_belt", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_far_cairn", "jumpDistance": 2, "hazardModifier": 2 }
+        {
+          "toSystemId": "sys_solis",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_shatter_belt",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_far_cairn",
+          "jumpDistance": 2,
+          "hazardModifier": 2
+        }
       ],
       "planets": [
         {
@@ -258,15 +397,19 @@
               "id": "env_ember_caldera",
               "name": "Geothermal Frontier",
               "environType": "fire",
-              "actionSection": "wild",
+              "actionSection": "special",
               "size": 3,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_nomad_clans"],
+              "speciesTags": [
+                "pop_nomad_clans"
+              ],
               "creatureId": null,
               "hidingCapacity": 5,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_nomad_clans"
+              "localPopulaceProfileId": "pop_nomad_clans",
+              "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Geothermal Frontier on Ember Wake.",
+              "tacticalHint": "fire (special section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Cinder Nomads."
             },
             {
               "id": "env_ember_outpost",
@@ -276,26 +419,49 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": 1,
-              "speciesTags": ["pop_nomad_clans"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_nomad_clans"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Ashfall Outpost on Ember Wake.",
+              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Foundry Unions."
             }
-          ]
+          ],
+          "description": "Ember Wake anchors the Ember Wake system in Drift Expanse.",
+          "tacticalHint": "Defense Base Level 0 default; tax 1; FP 2."
         }
-      ]
+      ],
+      "description": "Ember Wake is an geothermal fuel outpost perched along Drift Expanse’s inner rim in Drift Expanse.",
+      "tacticalHint": "3 jump lanes (3 hazard)."
     },
     {
       "id": "sys_far_cairn",
       "name": "Far Cairn",
       "provinceId": "prov_drift_expanse",
-      "coordinates": { "x": -32, "y": -8 },
+      "coordinates": {
+        "x": -32,
+        "y": -8
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_solis", "jumpDistance": 2, "hazardModifier": 2 },
-        { "toSystemId": "sys_quiet_well", "jumpDistance": 2, "hazardModifier": 2 },
-        { "toSystemId": "sys_ember_wake", "jumpDistance": 2, "hazardModifier": 2 }
+        {
+          "toSystemId": "sys_solis",
+          "jumpDistance": 2,
+          "hazardModifier": 2
+        },
+        {
+          "toSystemId": "sys_quiet_well",
+          "jumpDistance": 2,
+          "hazardModifier": 2
+        },
+        {
+          "toSystemId": "sys_ember_wake",
+          "jumpDistance": 2,
+          "hazardModifier": 2
+        }
       ],
       "planets": [
         {
@@ -317,11 +483,15 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Precursor Monoliths on Far Cairn.",
+              "tacticalHint": "air (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Archive Wardens."
             },
             {
               "id": "env_far_steppe",
@@ -331,15 +501,23 @@
               "size": 3,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_canopy_foragers"],
+              "speciesTags": [
+                "pop_canopy_foragers"
+              ],
               "creatureId": null,
               "hidingCapacity": 5,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_canopy_foragers"
+              "localPopulaceProfileId": "pop_canopy_foragers",
+              "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Outer Cairn Barrens on Far Cairn.",
+              "tacticalHint": "wild (wild section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Canopy Foragers."
             }
-          ]
+          ],
+          "description": "Far Cairn anchors the Far Cairn system in Drift Expanse.",
+          "tacticalHint": "Defense Base Level 0 default; tax 1; FP 1."
         }
-      ]
+      ],
+      "description": "Far Cairn is an distant desert listening post guarding the uncharted frontier edge in Drift Expanse.",
+      "tacticalHint": "3 jump lanes (3 hazard)."
     }
   ]
 }

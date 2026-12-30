@@ -3,7 +3,7 @@
   <rect x="3" y="3" width="42" height="42" fill="#0B0F14" stroke="#74B4FF" stroke-width="2"/>
   <rect x="7" y="7" width="34" height="34" fill="#18212A" stroke="#C29B57" stroke-width="1.5"/>
   <!-- Heavy terraced capital dreadnought hull -->
-  <polygon points="24,9 37,26 35,38 28,35 24,39 20,35 13,38 11,26" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.75" stroke-linejoin="miter"/>
+  <polygon points="24,10.5 36.5,26 34.8,37.5 28,34.8 24,38 20,34.8 13.2,37.5 11.5,26" fill="#2E3A46" stroke="#EDF2F5" stroke-width="1.75" stroke-linejoin="round"/>
   <!-- Armored dorsal spine & crimson citadel bridge -->
   <polygon points="24,13 30,27 24,33 18,27" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5" stroke-linejoin="miter"/>
   <rect x="21" y="24" width="6" height="5" fill="#C29B57" stroke="#0B0F14" stroke-width="1"/>

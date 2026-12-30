@@ -1,6 +1,6 @@
 # Lore Bible — Freehold Protocol
 
-> **Canonical Source of Truth:** Every name, faction, star system, planet, environ, operative, commander, sovereign, unit, possession, transport, creature, and prose convention in this document is **100% original** and serves as the shared ID registry for all `data/` JSON files. See [CLEAN_ROOM_AND_LEGAL.md](CLEAN_ROOM_AND_LEGAL.md) before adding or modifying entries.
+> **Canonical Source of Truth:** Every name, faction, star system, planet, environ, operative, commander, sovereign, unit, possession, transport, creature, and prose convention in this document is **100% original** and serves as the naming, lore, and Tier 1–3 catalog overview for *Freehold Protocol*; authoritative entity schemas and all 71 environ definitions live in `data/`. See [CLEAN_ROOM_AND_LEGAL.md](CLEAN_ROOM_AND_LEGAL.md) before adding or modifying entries.
 
 ---
 
@@ -32,7 +32,7 @@
 > **UI Contrast Reconciliation:** Per [UI_UX_SPEC.md](UI_UX_SPEC.md) §7.1, `#D9822B` (Freehold Amber) and `#9E2A2B` (Directorate Crimson) remain canonical solid crest/badge fills (`6.57:1` / `6.60:1` with badge text), while dark-surface chip strokes and text pair with Survey-Plate high-contrast tokens (`#F0A43A` Freehold Amber Stroke for `insurgent`, `#74B4FF` Directorate Sky Stroke for `hegemony`, `#B78FE0` Hazard Lavender Stroke for drift lanes, and `#F16A6F` Rebellion Coral superseding `#D64045` on dark surfaces).
 
 ### 1.3 Naming & Canonical ID Conventions
-- **Canonical IDs:** Strictly lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across the entire campaign, with domain prefixes (`faction_`, `crest_`, `prov_`, `sys_`, `pln_`, `env_`, `terr_`, `pol_`, `op_`, `cmd_`, `sov_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `sec_`).
+- **Canonical IDs:** Strictly lowercase ASCII `snake_case` (`^[a-z][a-z0-9_]*$`), unique across the entire campaign, with domain prefixes (`faction_`, `crest_`, `prov_`, `sys_`, `pln_`, `env_`, `terr_`, `pol_`, `op_`, `cmd_`, `sov_`, `unit_`, `pos_`, `trp_`, `cr_`, `pop_`, `sec_`, `mis_`, `scn_`, `gev_`, `sa_`, `fp_act_`, `fp_ev_`).
 - **Display Names:** Short, counter-readable proper nouns (1–2 words where possible for map labels; longer titles use short counter abbreviations on tokens).
 - **Strict Originality:** Zero third-party franchise titles, trademarked terms, legacy dynastic-regime clichés, or thinly disguised homages. Refer to the factions exclusively as **The Freehold Compact** (`insurgent`) and **The Sovereign Directorate** (`hegemony`).
 
@@ -44,7 +44,7 @@
 - **Identity:** A decentralized coalition of rimward charter worlds, free-port syndicates, defected naval officers, archivists, and frontier scouts bound by the clandestine **Freehold Protocol** charter.
 - **Political Structure:** No fixed capital. Strategic coordination flows through a concealed **Command Cell (Hidden HQ)** that rotates between sympathetic frontier environs whenever Directorate sweep nets close in.
 - **Military Doctrine:** Asymmetric denial, surgical sabotage, diplomatic cascades across star-faring polities, blockade-running, and localized popular uprisings backed by mobile raider wings.
-- **Galactic Resource Cap:** `199` (exempt from regular unit upkeep; stored reserves are wiped if the Hidden HQ is destroyed).
+- **Galactic Resource Cap:** `199` (exempt from elite unit and Level 2 Defense Base upkeep; stored reserves are wiped if the Command Cell (Hidden HQ) is destroyed).
 
 ### 2.2 The Sovereign Directorate (`faction_sovereign_directorate` — `role: "hegemony"`)
 - **Identity:** An entrenched core-world administrative autocracy that imposes interstellar order through Provincial Governors, the Directorate Navy, Planetary Defense Bases (PDBs), and the Internal Security Directorate (ISD).
@@ -69,16 +69,16 @@
 
 ## 3. Six Terrain Specializations
 
-Every planetary environ declares one of six canonical terrain specializations, mapped cleanly to `starcell-engine`'s three action-resolution categories (`urban` | `wild` | `special`):
+The six setting terrain labels below are lore archetypes mapped to `starcell-engine`'s six mechanical `environType` values (`urban`, `wild`, `subterranean`, `liquid`, `air`, `fire`) and three action-resolution categories (`urban` | `wild` | `special`). Campaign JSON declares `environType` and `actionSection` directly (no separate setting terrain ID field); `environType` governs mechanical terrain rules.
 
-| Terrain ID | Display Name | Action Category | Setting Description |
-|---|---|---|---|
-| `terr_arcology` | Arcology Sprawl | `urban` | Dense stacked civic towers, transit concourses, and crowded market decks. |
-| `terr_foundry` | Industrial Foundry | `urban` | Orbital-fed refineries, cargo drydocks, reactor yards, and heavy assembly rings. |
-| `terr_badlands` | Cinder Badlands | `wild` | Dust-scoured canyons, basalt flats, and geothermal rifts with sparse shelter. |
-| `terr_canopy` | Deep Canopy | `wild` | Bioluminescent jungle tiers, fungal wetlands, and tangled highland hollows. |
-| `terr_submerged` | Abyssal Trench | `special` | Pressure-sealed benthic rigs, pelagic domes, and dark oceanic canyons. |
-| `terr_citadel` | Highland Citadel | `special` | Fortified alpine vaults, sky-tether anchors, and ancient archive spires. |
+| Terrain ID | Display Name | Mechanical `environType` | Action Category | Setting Description |
+|---|---|---|---|---|
+| `terr_arcology` | Arcology Sprawl | `urban` | `urban` | Dense stacked civic towers, transit concourses, and crowded market decks. |
+| `terr_foundry` | Industrial Foundry | `urban` | `urban` | Orbital-fed refineries, cargo drydocks, reactor yards, and heavy assembly rings. |
+| `terr_badlands` | Cinder Badlands | `fire` | `special` | Dust-scoured canyons, basalt flats, and geothermal rifts with sparse shelter. |
+| `terr_canopy` | Deep Canopy | `wild` | `wild` | Bioluminescent jungle tiers, fungal wetlands, and tangled highland hollows. |
+| `terr_submerged` | Abyssal Trench | `liquid` | `special` | Pressure-sealed benthic rigs, pelagic domes, and dark oceanic canyons. |
+| `terr_citadel` | Highland Citadel | `subterranean` or `air` | `special` | Fortified alpine vaults, sky-tether anchors, and ancient archive spires. |
 
 ---
 
@@ -95,18 +95,19 @@ Every planetary environ declares one of six canonical terrain specializations, m
 
 ---
 
-### 4.2 Scenario 1 — "First Spark" (`star_system`, Tier 1, `hqMode: "disabled"`)
+### 4.2 Tier 1 Star System Operations — `sys_kestrel_reach` (`star_system`, Tier 1, `hqMode` disabled)
 
-- **Lore Sector Background (Non-Active in Scenario 1):** Located within the **Kestrel Marches**, a 5-system border sector on the inner edge of `prov_rim_corridor` comprising `sys_kestrel_reach` (active in Scenario 1) and four background neighbor systems (`sys_cinder_ford`, `sys_brine_gate`, `sys_talon_drift`, `sys_marrow_bend`) that become playable in Scenario 2.
+- **Playable Presets:** `scn_first_spark` (*First Spark*, early uprising, PDBs 1/0/0 Up, 6 VP), `scn_kestrel_flashpoint` (*Kestrel Flashpoint*, late uprising with Verdigris under Compact control, PDBs 2/1/0 Up, 17 VP), plus Hard / Very Hard Classic-Format Challenge presets `scn_first_spark_classic` (PDBs 2/1/0 Up, 12 VP) and `scn_kestrel_flashpoint_classic` (PDBs 2/1/1 Up, 20 VP).
+- **Lore Sector Background (Non-Active in Tier 1):** Located within the **Kestrel Marches**, a 5-system border sector on the inner edge of `prov_rim_corridor` comprising `sys_kestrel_reach` (active in Tier 1) and four background neighbor systems (`sys_cinder_ford`, `sys_brine_gate`, `sys_talon_drift`, `sys_marrow_bend`) that become playable in Tier 2.
 - **Active Geography:** Exactly **1 active star system (`sys_kestrel_reach`)** with **3 active planets**, 9 environs (covering all 6 terrain specializations and all 3 action-resolution categories `urban` | `wild` | `special`), initial PDB postures, loyalty presets, populace profiles, unique fauna, and sentry fallbacks.
 
 #### Active System: `sys_kestrel_reach` — Kestrel Reach
 
-| Planet ID | Display Name | Initial PDB | Loyalty (Min/Max/Init) | Political State / Controller | Star-Faring Polities | Local Populace |
+| Planet ID | Display Name | Initial PDB (First Spark) | Loyalty (Min/Max/Init) | Political State / Controller | Star-Faring Polities | Local Populace |
 |---|---|---|---|---|---|---|
 | `pln_kestrel_prime` | Kestrel Prime | Level 1 `up` | `-2 / +2 / 0` | `hegemony_state` / `hegemony` | `pol_velari`, `pol_korran` | `pop_free_stevedores` |
 | `pln_verdigris` | Verdigris | Level 0 `up` | `-2 / +2 / -1` | `hegemony_state` / `hegemony` | `pol_korran` | `pop_canopy_foragers` |
-| `pln_thalassa_iv` | Thalassa IV | Level 0 `down` | `-2 / +2 / +1` | `hegemony_state` / `hegemony` | `pol_tethyan` | `pop_pelagic_divers` |
+| `pln_thalassa_iv` | Thalassa IV | Level 0 `up` | `-2 / +2 / +1` | `hegemony_state` / `hegemony` | `pol_tethyan` | `pop_pelagic_divers` |
 
 #### Active Environs in `sys_kestrel_reach`
 
@@ -114,29 +115,29 @@ Every planetary environ declares one of six canonical terrain specializations, m
 |---|---|---|---|---|---|---|
 | `env_kestrel_spire` | `pln_kestrel_prime` | Kestrel Spire | `terr_arcology` (`urban`) | 3 | 4 | Civic governor's quarter and transit hub |
 | `env_kestrel_yard` | `pln_kestrel_prime` | Dockyard Nine | `terr_foundry` (`urban`) | 2 | 3 | Freight transfer gantry and smugglers' berths |
-| `env_kestrel_vault` | `pln_kestrel_prime` | High Meridian Vault | `terr_citadel` (`special`) | 2 | 2 | Fortified Directorate customs citadel |
+| `env_kestrel_vault` | `pln_kestrel_prime` | High Meridian Vault | `terr_citadel` (`special`) | 2 | 2 | Subterranean Directorate customs vault |
 | `env_verdigris_dock` | `pln_verdigris` | Timberline Pad | `terr_foundry` (`urban`) | 2 | 3 | Ore-barge staging apron |
 | `env_verdigris_fen` | `pln_verdigris` | Thornmaw Fen | `terr_canopy` (`wild`) | 3 | 5 | Home to unique creature `cr_thornmaw_matriarch` (`combat: 6, endurance: 4`) |
-| `env_verdigris_basin` | `pln_verdigris` | Rustwater Basin | `terr_badlands` (`wild`) | 2 | 4 | Abandoned strip-mine canyons |
+| `env_verdigris_basin` | `pln_verdigris` | Rustwater Basin | `terr_badlands` (`special`) | 2 | 4 | Abandoned strip-mine canyons (`fire` terrain, `special` deck section) |
 | `env_thalassa_rig` | `pln_thalassa_iv` | Rig Pelagos | `terr_submerged` (`special`) | 3 | 3 | Deep-sea listening array and hydro-refinery |
 | `env_thalassa_reef` | `pln_thalassa_iv` | Glasskelp Atoll | `terr_canopy` (`wild`) | 2 | 4 | Floating kelp-barrens and tidal caverns |
-| `env_thalassa_citadel` | `pln_thalassa_iv` | Watchtower Crag | `terr_citadel` (`special`) | 2 | 2 | Sea-stack garrison beacon |
+| `env_thalassa_citadel` | `pln_thalassa_iv` | Watchtower Crag | `terr_citadel` (`special`) | 2 | 2 | Sea-stack garrison beacon (`air` terrain) |
 
 #### Unique Fauna, Local Populace & Sentry Fallback Profiles
 
 | Profile ID | Type | Display Name | Combat | Endurance | Terrain / Environ Affinity & Notes |
 |---|---|---|---|---|---|
-| `cr_thornmaw_matriarch` | Unique Creature | Thornmaw Matriarch | `6` | `4` | `env_verdigris_fen` (`terr_canopy` / `wild`); `uniqueNonRecurring: true`; apex ambush predator of Verdigris |
-| `cr_cinder_wyrm` | Unique Creature | Cinder Wyrm | `5` | `5` | `terr_badlands` (`wild`); `uniqueNonRecurring: true`; Tier 2–3 geothermal burrower |
-| `cr_abyssal_leviathan` | Unique Creature | Abyssal Leviathan | `7` | `4` | `terr_submerged` (`special`); `uniqueNonRecurring: true`; Tier 2–3 benthic terror |
-| `pop_sentry_single` | Sentry Fallback | Single Auto-Sentry (`1`-drone) | `2` | `1` | Fallback encounter when unique creature is eliminated or absent |
-| `pop_sentry_pair` | Sentry Fallback | Paired Patrol Drones (`2`-drone) | `4` | `2` | Escalated fallback encounter in fortified or high-alert environs |
-| `pop_free_stevedores` | Local Populace | Free Stevedores | `2` | `2` | `terr_arcology` / `terr_foundry`; sympathetic to unrest |
-| `pop_canopy_foragers` | Local Populace | Canopy Foragers | `3` | `2` | `terr_canopy`; territorial guides in wild environs |
-| `pop_pelagic_divers` | Local Populace | Pelagic Divers | `2` | `3` | `terr_submerged`; hardy pressure-suit riggers |
-| `pop_foundry_unions` | Local Populace | Foundry Unions | `3` | `3` | `terr_foundry`; militant labor collectives (Tier 2–3) |
-| `pop_nomad_clans` | Local Populace | Cinder Nomads | `4` | `2` | `terr_badlands`; mobile desert scouts (Tier 2–3) |
-| `pop_archive_wardens` | Local Populace | Archive Wardens | `3` | `4` | `terr_citadel`; defensive monastic custodians (Tier 2–3) |
+| `cr_thornmaw_matriarch` | Unique Creature | Thornmaw Matriarch | `6` | `4` | `env_verdigris_fen` (`terr_canopy` / `wild`); `oncePerGame: true`; apex ambush predator of Verdigris (appears at most once per game even if it survives) |
+| `cr_cinder_wyrm` | Unique Creature | Cinder Wyrm | `5` | `5` | `terr_badlands` (`special`); `oncePerGame: true`; Tier 2–3 geothermal burrower |
+| `cr_abyssal_leviathan` | Unique Creature | Abyssal Leviathan | `7` | `4` | `terr_submerged` (`special`); `oncePerGame: true`; Tier 2–3 benthic terror |
+| `pop_sentry_single` | Sentry Fallback | Single Auto-Sentry (`1`-drone) | `4` | `2` | `hand_to_hand`; `woundsReduceStrength: true`; fallback in environs lacking a unique creature on opponent-controlled worlds |
+| `pop_sentry_pair` | Sentry Fallback | Paired Patrol Drones (`2`-drone) | `7` | `4` | `hand_to_hand`; `woundsReduceStrength: true`; escalated fallback in environs lacking a unique creature on opponent-controlled worlds |
+| `pop_free_stevedores` | Local Populace | Free Stevedores | `4` | `2` | `firefight`; `urban` / `subterranean` (Kestrel Prime) |
+| `pop_canopy_foragers` | Local Populace | Canopy Foragers | `5` | `3` | `hand_to_hand`; `urban` / `wild` / `fire` (Verdigris) |
+| `pop_pelagic_divers` | Local Populace | Pelagic Divers | `4` | `4` | `hand_to_hand`; `liquid` / `wild` / `air` (Thalassa IV) |
+| `pop_foundry_unions` | Local Populace | Foundry Unions | `3` | `3` | `firefight`; `urban` / `fire`; militant labor collectives (Tier 2–3) |
+| `pop_nomad_clans` | Local Populace | Cinder Nomads | `4` | `2` | `hand_to_hand`; `fire` / `wild`; mobile desert scouts (Tier 2–3) |
+| `pop_archive_wardens` | Local Populace | Archive Wardens | `3` | `4` | `firefight`; `subterranean` / `air`; defensive monastic custodians (Tier 2–3) |
 
 ---
 
@@ -306,15 +307,15 @@ Matches the Provincial Summary adjacency graph 1:1 across all 5 adjacent provinc
 | Secret ID | Display Name | `secretType` | `removableByArchive` | `rebellionResourceExempt` | Narrative & Mechanical Hook |
 |---|---|---|---|---|---|
 | `sec_dormant_minefield` | Dormant Minefield | `trap` | `true` | `false` | Pre-war orbital-surface snares wounding unwarned searchers |
-| `sec_isd_listening_trap` | ISD Listening Trap | `trap` | `true` | `false` | Covert Directorate beacon exposing operatives on entry |
+| `sec_isd_listening_trap` | ISD Listening Trap | `trap` | `true` | `false` | Triggers at Insurgent Opposing Search start, exposing phasing operatives in the environ |
 | `sec_smuggler_armory` | Smuggler Armory | `cache` | `false` | `false` | Concealed weapon and possession cache for the discoverer |
-| `sec_precursor_fuel_vault` | Precursor Fuel Vault | `cache` | `false` | `false` | Hidden resource reserve granting immediate supplies |
-| `sec_mariner_covenant` | Mariner Covenant | `native_ally` | `false` | `false` | Local clandestine guild providing free militia on uprising |
-| `sec_canopy_wardens` | Canopy Wardens | `native_ally` | `false` | `false` | Frontier trackers granting stealth and local combat aid |
-| `sec_syrani_cipher_vault` | Syrani Cipher Vault | `archive_intel` | `false` | `false` | Encrypted Directorate transit ledger granting strategic intel |
+| `sec_precursor_fuel_vault` | Precursor Fuel Vault | `cache` | `false` | `false` | Grants +1 extra mission bonus draw in the environ |
+| `sec_mariner_covenant` | Mariner Covenant | `native_ally` | `false` | `false` | Triggers a popular surge |
+| `sec_canopy_wardens` | Canopy Wardens | `native_ally` | `false` | `false` | Blocks enemy searches in the environ |
+| `sec_syrani_cipher_vault` | Syrani Cipher Vault | `archive_intel` | `false` | `false` | Encrypted Directorate transit ledger yielding +2 Compact resources |
 | `sec_directorate_black_file` | Directorate Black File | `archive_intel` | `false` | `false` | Compromised governor dossiers shifting loyalty toward unrest |
-| `sec_spore_bloom_hazard` | Spore Bloom Hazard | `hazard` | `false` | `true` | Periodic bio-storm penalizing movement and suppressing extraction |
-| `sec_beacon_sanctuary` | Beacon Sanctuary | `special_site` | `false` | `true` | Sacred neutral ground blocking atrocities and sheltering fugitives |
+| `sec_spore_bloom_hazard` | Spore Bloom Hazard | `hazard` | `false` | `true` | Blocks mission bonus draws in the environ |
+| `sec_beacon_sanctuary` | Beacon Sanctuary | `special_site` | `false` | `true` | Heals all wounded operatives in the discoverer's stack |
 
 ---
 
@@ -322,121 +323,124 @@ Matches the Provincial Summary adjacency graph 1:1 across all 5 adjacent provinc
 
 ### 5.1 Freehold Compact Operatives (`insurgent` — 20 Canonical Operatives)
 
-*Scenario Tier availability: `S1` = Scenario 1–3 (7 operatives), `S2` = Scenario 2–3 (+6 operatives), `S3` = Scenario 3 (+7 operatives).*
+*Template `startsInReserve` is `false` for every Compact operative except the four Tier 3 reserves (`op_garrett_voss`, `op_selene_teth`, `op_riven_cairn`, `op_ines_valen`), which are `true`; scenario files (`reserveOperativeIds`) govern which operatives start in reserve per operation. Scenario Tier availability: `S1` = Tier 1–3 (7 operatives), `S2` = Tier 2–3 (+6 operatives), `S3` = Tier 3 (+7 operatives).*
 
-| Operative ID | Display Name | Tier | Primary Specialty | Key Trait Hook | Homeworld(s) | Signature Transport |
-|---|---|---|---|---|---|---|
-| `op_talia_voss` | Talia Voss | `S1` | Diplomacy / Leadership | Mission-category bonus (`diplomacy`) | `pln_kestrel_prime` | `trp_glass_wren` |
-| `op_bren_kalloway` | Bren Kalloway | `S1` | Intelligence / Sabotage | Orbital secret detection (with relay) | `pln_verdigris` | `trp_cinder_dart` |
-| `op_mira_solen` | Mira Solen | `S1` | Combat / Ground Leader | Exceptional ground combat endurance | `pln_thalassa_iv` | `trp_salt_needle` |
-| `op_corin_hale` | Corin Hale | `S1` | Navigation / Piloting | Exceptional movement / drift recovery | `pln_kestrel_prime` | `trp_velar_kite` |
-| `op_vesper_lin` | Vesper Lin | `S1` | Stealth / Sabotage | Stealth/evasion modifier | `pln_kestrel_prime` | — |
-| `op_dax_morr` | Dax Morr | `S1` | Combat / Extraction | Rescue & prison-break specialist | `pln_verdigris` | — |
-| `op_sera_kade` | Sera Kade | `S1` | Medical / Diplomacy | Medical healing timing hook | `pln_thalassa_iv` | — |
-| `op_joren_vel` | Joren Vel | `S2` | Space Leadership / Nav | Naval blockade-runner & fleet tactician | `pln_velar_prime` | `trp_amber_lark` |
-| `op_nyla_korr` | Nyla Korr | `S2` | Repair / Sabotage | Field repair bonus (`repair`) | `pln_korra_forge` | `trp_iron_sparrow` |
-| `op_kael_dorn` | Kael Dorn | `S2` | Ground Leadership / Combat | Uprising organizer & shock captain | `pln_cinder_ford` | — |
-| `op_orla_venn` | Orla Venn | `S2` | Intelligence / Stealth | Counter-sweep decoy specialist | `pln_red_anchorage` | `trp_ghost_skiff` |
-| `op_torin_ash` | Torin Ash | `S2` | Diplomacy / Royalty | Royal affiliation (`sov_archon_verek`) | `pln_sable_citadel` | — |
-| `op_lyra_chen` | Lyra Chen | `S2` | Intelligence / Comms | Archive decryption & intel bonus | `pln_lumen_prime` | — |
-| `op_soren_krell` | Soren Krell | `S3` | Space Leadership | Defected Directorate fleet commodore | `pln_aurelia_prime` | `trp_drifter_crow` |
-| `op_amara_syra` | Amara Syra | `S3` | Diplomacy / Archive | Orbital secret detection & Syrani envoy | `pln_syra_spire` | — |
-| `op_garrett_voss` | Garrett Voss | `S3` | Combat / Assassination | High-risk strike operative | `pln_khorvath_forge` | — |
-| `op_selene_teth` | Selene Teth | `S3` | Navigation / Special | Submerged-environ & pelagic specialist | `pln_tethys_deep` | — |
-| `op_riven_cairn` | Riven Cairn | `S3` | Stealth / Survival | Wild-environ evasion & tracker | `pln_far_cairn` | — |
-| `op_ines_valen` | Ines Valen | `S3` | Diplomacy / Royalty | Royal affiliation (`sov_chancellor_orla`) | `pln_valen_court` | — |
-| `op_malik_orv` | Malik Orv | `S3` | Medical / Repair | Dual field medic & transport mechanic | `pln_solis_haven` | — |
+| Operative ID | Display Name | Tier | Primary Specialty | Key Trait Identity | Homeworld(s) | Assigned / Signature Transport | Starts in Reserve |
+|---|---|---|---|---|---|---|---|
+| `op_talia_voss` | Talia Voss | `S1` | Diplomacy / Leadership | Charter Envoy | `pln_kestrel_prime` | `trp_glass_wren` *(assigned)* | `false` |
+| `op_bren_kalloway` | Bren Kalloway | `S1` | Intelligence / Sabotage | Signal Intuition | `pln_verdigris` | `trp_cinder_dart` *(assigned)* | `false` |
+| `op_mira_solen` | Mira Solen | `S1` | Combat / Ground Leader | Iron Resolve | `pln_thalassa_iv` | `trp_salt_needle` *(signature)* | `false` |
+| `op_corin_hale` | Corin Hale | `S1` | Navigation / Piloting | Slipstream Pilot | `pln_kestrel_prime` | `trp_velar_kite` *(assigned)* | `false` |
+| `op_vesper_lin` | Vesper Tarn | `S1` | Stealth / Intelligence | Ghost Step | `pln_kestrel_prime` | — | `false` |
+| `op_dax_morr` | Dax Morr | `S1` | Combat / Extraction | Jailbreak Specialist | `pln_verdigris` | — | `false` |
+| `op_sera_kade` | Sera Kade | `S1` | Medical / Diplomacy | Field Triage (turn-start stack heal) | `pln_thalassa_iv` | — | `false` |
+| `op_joren_vel` | Joren Vel | `S2` | Space Leadership / Nav | Naval blockade-runner & fleet tactician | `pln_velar_prime` | `trp_amber_lark` *(signature)* | `false` |
+| `op_nyla_korr` | Nyla Korr | `S2` | Repair / Sabotage | Foundry Rigger (Sabotage & Excise Raid specialist) | `pln_korra_forge` | `trp_iron_sparrow` *(signature)* | `false` |
+| `op_kael_dorn` | Kael Dorn | `S2` | Ground Leadership / Combat | Uprising organizer & shock captain | `pln_cinder_ford` | — | `false` |
+| `op_orla_venn` | Orla Venn | `S2` | Intelligence / Stealth | Counter-sweep decoy specialist | `pln_red_anchorage` | `trp_ghost_skiff` *(assigned)* | `false` |
+| `op_torin_ash` | Torin Ash | `S2` | Diplomacy / Royalty | Royal affiliation (`sov_archon_verek`) | `pln_sable_citadel` | — | `false` |
+| `op_lyra_chen` | Lyra Chen | `S2` | Intelligence / Comms | Archive Cipher (Field Reconnaissance & Charter Expedition specialist) | `pln_lumen_prime` | — | `false` |
+| `op_soren_krell` | Soren Krell | `S3` | Space Leadership | Defector Commodore (Military Combat tactician) | `pln_aurelia_prime` | `trp_drifter_crow` *(assigned)* | `false` |
+| `op_amara_syra` | Amara Syra | `S3` | Diplomacy / Archive | Syrani Mediator (Diplomacy specialist) | `pln_syra_spire` | — | `false` |
+| `op_garrett_voss` | Garrett Voss | `S3` | Combat / Targeted Elimination | High-risk strike operative | `pln_khorvath_forge` | — | `true` |
+| `op_selene_teth` | Selene Teth | `S3` | Navigation / Special | Submerged-environ & pelagic specialist | `pln_tethys_deep` | — | `true` |
+| `op_riven_cairn` | Riven Cairn | `S3` | Stealth / Survival | Wild-environ evasion & tracker | `pln_far_cairn` | — | `true` |
+| `op_ines_valen` | Ines Valen | `S3` | Diplomacy / Royalty | Royal affiliation (`sov_chancellor_orla`) | `pln_valen_court` | — | `true` |
+| `op_malik_orv` | Malik Orv | `S3` | Medical / Repair | Dual field medic & transport mechanic | `pln_solis_haven` | — | `false` |
 
 ### 5.2 Sovereign Directorate Commanders & Agents (`hegemony` — 14 Canonical Characters)
 
-*Scenario Tier availability: `S1` = Scenario 1–3 (5), `S2` = Scenario 2–3 (+4), `S3` = Scenario 3 (+5).*
+*`Starts in Reserve` shows template defaults in `characters.json`; individual scenarios override starting reserves via `reserveOperativeIds`. Trait labels identify character roles and declarative hooks in `characters.json`; Sera Kade and Malik Orv execute turn-start stack healing directly in Tiers 1–3.*
 
-| Commander ID | Display Name | Tier | Role Archetype | Key Trait Hook / Notes | Starts in Reserve |
+| Commander ID | Display Name | Tier | Role Archetype | Key Trait Identity / Notes | Starts in Reserve |
 |---|---|---|---|---|---|
-| `cmd_marcus_halden` | Sector Marshal Halden | `S1` | Garrison General | Ground leadership & fortification commander | `false` |
-| `cmd_veronica_kess` | Inquisitor Kess | `S1` | Counter-Insurgency Hunter | Interrogation bonus & urban search lead | `false` |
-| `cmd_aldrich_vorn` | Commissar Vorn | `S1` | Political Commissar | Stop Rebellion & loyalty enforcement | `false` |
-| `cmd_helena_drake` | Captain Drake | `S1` | Orbital Patrol Commander | Space leadership & blockade interception | `false` |
-| `cmd_cassian_ruth` | Agent Ruth | `S1` | ISD Field Tracker | High intelligence & wild-environ pursuit | `false` |
-| `cmd_tiberius_varn` | High Admiral Varn | `S2` | Naval Admiral | Elite space leadership (`prov_rim_corridor`) | `false` |
-| `cmd_sylvia_marn` | Prefect Marn | `S2` | Provincial Governor | Diplomacy & tax-enforcement specialist | `false` |
-| `cmd_gideon_khor` | Colonel Khor | `S2` | Shock Assault Leader | Ground leadership & elite squad synergy | `false` |
-| `cmd_nadia_crane` | Hunter-Agent Crane | `S2` | Covert Assassin | Stealth tracking & operative combat | `true` |
-| `cmd_octavius_greene` | Grand Marshal Greene | `S3` | Supreme Commander | Central Seat defense & theater coordination | `false` |
-| `cmd_beatrice_lor` | Director Lor | `S3` | ISD Chief | Interrogation bonus & HQ-sweep coordinator | `false` |
-| `cmd_darius_kane` | Admiral Kane | `S3` | Dreadnought Commander | Orbital assault & raking fire specialist | `true` |
-| `cmd_valeria_sorn` | Envoy Sorn | `S3` | Sovereign Negotiator | Directorate royal diplomacy specialist | `true` |
-| `cmd_lorenz_falk` | Major Falk | `S3` | Frontier Enforcer | Reserve garrison & counter-uprising officer | `true` |
+| `cmd_marcus_halden` | Sector Marshal Halden | `S1` | Garrison General | Fortified Command | `false` |
+| `cmd_veronica_kess` | Inquisitor Kess | `S1` | Counter-Insurgency Hunter | Urban Sweep | `false` |
+| `cmd_aldrich_vorn` | Commissar Vorn | `S1` | Political Commissar | Loyalty Decree | `false` |
+| `cmd_helena_drake` | Captain Drake | `S1` | Orbital Patrol Commander | Orbital Cordon | `false` |
+| `cmd_cassian_ruth` | Agent Ruth | `S1` | ISD Field Tracker | Wild Pursuit | `false` |
+| `cmd_tiberius_varn` | High Admiral Breyer | `S2` | Naval Admiral | Fleet Supremacy (Military Combat tactician) | `false` |
+| `cmd_sylvia_marn` | Prefect Marn | `S2` | Provincial Governor | Provincial Mandate (Diplomacy specialist) | `false` |
+| `cmd_gideon_khor` | Colonel Khor | `S2` | Shock Assault Leader | Shock Assault (Military Combat tactician) | `false` |
+| `cmd_nadia_crane` | Hunter-Agent Crane | `S2` | Covert Assassin | Sanction Hunter (Sanction Target specialist) | `true` |
+| `cmd_octavius_greene` | Grand Marshal Greene | `S3` | Supreme Commander | Theater Coordination (Command Leadership specialist) | `false` |
+| `cmd_beatrice_lor` | Director Lor | `S3` | ISD Chief | ISD Dragnet (Surveillance & ISD Interrogation coordinator) | `false` |
+| `cmd_darius_kane` | Admiral Kane | `S3` | Dreadnought Commander | Orbital Barrage (Orbital Bombardment commander) | `true` |
+| `cmd_valeria_sorn` | Envoy Sorn | `S3` | Sovereign Negotiator | Sovereign Negotiator (Diplomacy & Directorate Mandate envoy; royal affiliation `sov_chancellor_orla`) | `true` |
+| `cmd_lorenz_falk` | Major Falk | `S3` | Frontier Enforcer | Frontier Enforcer (Counter-insurgency Search specialist) | `true` |
 
 ### 5.3 Regional Sovereigns (`sovereign` — 6 Canonical Sovereigns)
 
-| Sovereign ID | Display Name | Province | Homeworld | Alignment Eligibility | Activation Theme & Local Bonus |
+| Sovereign ID | Display Name | Province | Homeworld | Alignment Eligibility | Declared Threshold & Local Recruitment Bonus |
 |---|---|---|---|---|---|
-| `sov_archon_verek` | Archon Verek | `prov_rim_corridor` | `pln_sable_citadel` | `both` | Martial border lord; grants local militia recruitment bonus |
-| `sov_matriarch_sela` | Matriarch Sela | `prov_rim_corridor` | `pln_lumen_prime` | `both` | Free-port charter elder; boosts diplomacy and loyalty shifts |
-| `sov_chancellor_orla` | Chancellor Orla | `prov_core_meridian` | `pln_valen_court` | `both` | Core aristocratic house; high political sway in Core Meridian |
-| `sov_warden_torv` | Iron Warden Torv | `prov_iron_veil` | `pln_ferrum_deep` | `both` | Foundry syndicate sovereign; bolsters garrison defense |
-| `sov_guildmaster_tarik` | Guildmaster Tarik | `prov_iron_veil` | `pln_bellows_arc` | `both` | Korran smelter baron; strengthens industrial uprisings |
-| `sov_oracle_nyx` | Archivist-Oracle Nyx | `prov_drift_expanse` | `pln_quiet_well` | `insurgent` | Reclusive Syrani keeper; unlocks archive intelligence bonuses |
+| `sov_archon_verek` | Archon Verek | `prov_rim_corridor` | `pln_sable_citadel` | `both` | Martial border lord; threshold `2`, local recruitment bonus `+2`, immobile |
+| `sov_matriarch_sela` | Matriarch Sela | `prov_rim_corridor` | `pln_lumen_prime` | `both` | Free-port charter elder; threshold `2`, local recruitment bonus `+1`, immobile |
+| `sov_chancellor_orla` | Chancellor Orla | `prov_core_meridian` | `pln_valen_court` | `both` | Core aristocratic house; threshold `3`, local recruitment bonus `+2`, immobile |
+| `sov_warden_torv` | Iron Warden Torv | `prov_iron_veil` | `pln_ferrum_deep` | `both` | Foundry syndicate sovereign; threshold `2`, local recruitment bonus `+2`, immobile |
+| `sov_guildmaster_tarik` | Guildmaster Tarik | `prov_iron_veil` | `pln_bellows_arc` | `both` | Korran smelter baron; threshold `2`, local recruitment bonus `+2`, immobile |
+| `sov_oracle_nyx` | Archivist-Oracle Nyx | `prov_drift_expanse` | `pln_quiet_well` | `insurgent` | Reclusive Syrani keeper aligned exclusively with the Compact; threshold `2`, local recruitment bonus `+1`, immobile |
 
-### 5.4 Military Unit Templates (`units.json` — 21 Canonical Templates)
+### 5.4 Military Unit Templates (`units.json` — 24 Canonical Templates)
 
-*Includes all **17** templates shipped in `data/units/units.json` (5 Hegemony + 12 Insurgent covering all 6 `environAffinity` terrain types across garrison and mobile lines) plus **4** Tier 2–3 Hegemony heavy space templates (`unit_heg_carrier_wing`, `unit_heg_dreadnought_group`, `unit_heg_siege_barrage`, `unit_heg_worldbreaker_array`).*
+*All **24** templates shipped in `data/units/units.json` (9 Hegemony + 15 Insurgent covering all 6 `environAffinity` terrain types across both static garrison and mobile `2/1` 3-FP Tier 1 lines, plus Tier 2–3 heavy space and elite templates). The 3 Tier 1 specialized mobile detachments precede `unit_ins_raider_corvette`, `unit_ins_blockade_runner`, and `unit_ins_compact_commandos` so two-letter Turn Garrison matches them first.*
 
-| Unit ID | Role | Display Name | `unitClass` / S1 `category` | `recruitmentCategory` / `environAffinity` | Key Mechanical Profile |
+| Unit ID | Role | Display Name | `unitClass` / `category` | `recruitmentCategory` / `environAffinity` | Key Mechanical Profile |
 |---|---|---|---|---|---|
 | `unit_heg_militia` | `hegemony` | Directorate Militia | `garrison` / `militia` | `any` / `—` | Low-cost planetary police; non-mobile surface defense |
 | `unit_heg_line_regiment` | `hegemony` | Line Regiment | `ground` / `line` | `any` / `—` | Standard mobile infantry; urban/wild frontline backbone |
-| `unit_heg_iron_vanguard` | `hegemony` | Iron Vanguard | `elite` / `line` | `any` / `—` | High-endurance shock troops (T2–T3); unpaid upkeep downgrades to `unit_heg_line_regiment` |
-| `unit_heg_isd_hunters` | `hegemony` | ISD Hunter Squad | `specialist_ambush` / `patrol` | `any` / `—` | `ambushOnCharacterSearch: true`; counter-insurgency specialists |
+| `unit_heg_iron_vanguard` | `hegemony` | Iron Vanguard | `elite` / `line` | `any` / `—` | High-endurance shock troops (T2–T3); upkeep 1 (unpaid upkeep downgrades to `unit_heg_line_regiment` if available, otherwise removed) |
+| `unit_heg_isd_hunters` | `hegemony` | ISD Hunter Squad | `specialist_ambush` / `patrol` | `any` / `—` | `ambushOnCharacterSearch: true`; counter-insurgency specialists *(T2–T3)* |
 | `unit_heg_patrol_corvette` | `hegemony` | Patrol Corvette | `space` / `patrol` | `space` / `—` | Fast orbital interceptor (`canInterceptInOrbit: true`) |
-| `unit_heg_carrier_wing` | `hegemony` | Assault Carrier | `space` / `—` *(T2–T3)* | `space` / `—` | High `transportCapacity` for interplanetary landings |
-| `unit_heg_dreadnought_group` | `hegemony` | Dreadnought Group | `space` / `—` *(T2–T3)* | `space` / `—` | Heavy orbital battle group (`canRakeFire: true`, `canOrbitalAssault: true`) |
-| `unit_heg_siege_barrage` | `hegemony` | Siege Barrage Wing | `space` / `—` *(T3)* | `space` / `—` | Tier 3 `atrocityCapabilities: ["devastate_environ"]` |
-| `unit_heg_worldbreaker_array` | `hegemony` | Worldbreaker Array | `space` / `—` *(T3)* | `space` / `—` | Tier 3 `atrocityCapabilities: ["devastate_environ", "destroy_planet"]` |
+| `unit_heg_carrier_wing` | `hegemony` | Assault Carrier | `space` / `space` *(T2–T3)* | `space` / `—` | High `transportCapacity` for interplanetary landings |
+| `unit_heg_dreadnought_group` | `hegemony` | Dreadnought Group | `space` / `space` *(T2–T3)* | `space` / `—` | Heavy orbital battle group (`canRakeFire: true`, `canOrbitalAssault: true`); upkeep 1 (unpaid upkeep downgrades to `unit_heg_patrol_corvette` if available, otherwise removed) |
+| `unit_heg_siege_barrage` | `hegemony` | Siege Barrage Wing | `space` / `space` *(T3)* | `space` / `—` | Tier 3 `atrocityCapabilities: ["devastate_environ"]` |
+| `unit_heg_worldbreaker_array` | `hegemony` | Worldbreaker Array | `space` / `space` *(T3)* | `space` / `—` | Tier 3 `atrocityCapabilities: ["devastate_environ", "destroy_planet"]` |
 | `unit_ins_uprising_militia` | `insurgent` | Uprising Militia | `detachment` / `insurgent_garrison` | `urban` / `urban` | `recruitmentSources: ["uprising"]`; non-mobile `terr_arcology` / `terr_foundry` planetary defenders |
 | `unit_ins_canopy_militia` | `insurgent` | Canopy Uprising Militia | `detachment` / `insurgent_garrison` | `wild` / `wild` | `recruitmentSources: ["uprising"]`; non-mobile `terr_canopy` uprising defenders |
 | `unit_ins_pelagic_militia` | `insurgent` | Pelagic Uprising Militia | `detachment` / `insurgent_garrison` | `wild` / `liquid` | `recruitmentSources: ["uprising"]`; non-mobile `terr_submerged` uprising defenders |
 | `unit_ins_vault_militia` | `insurgent` | Citadel Uprising Militia | `detachment` / `insurgent_garrison` | `urban` / `subterranean` | `recruitmentSources: ["uprising"]`; non-mobile subterranean `terr_citadel` uprising defenders |
 | `unit_ins_badlands_militia` | `insurgent` | Badlands Uprising Militia | `detachment` / `insurgent_garrison` | `wild` / `fire` | `recruitmentSources: ["uprising"]`; non-mobile `terr_badlands` uprising defenders |
 | `unit_ins_crag_militia` | `insurgent` | Watchtower Uprising Militia | `detachment` / `insurgent_garrison` | `wild` / `air` | `recruitmentSources: ["uprising"]`; non-mobile high-altitude `terr_citadel` uprising defenders |
-| `unit_ins_civic_cell` | `insurgent` | Civic Insurgent Cell | `detachment` / `insurgent_mobile` | `urban` / `urban` | Purchased under `urban` category; mobile fighters strong in `terr_arcology` / `terr_foundry` |
-| `unit_ins_frontier_rangers` | `insurgent` | Frontier Rangers | `detachment` / `insurgent_mobile` | `wild` / `wild` | Purchased under `wild` category; mobile scouts strong in `terr_canopy` |
-| `unit_ins_badlands_raiders` | `insurgent` | Badlands Raider Column | `detachment` / `insurgent_mobile` | `wild` / `fire` | Purchased under `wild` category; mobile strike column strong in `terr_badlands` |
-| `unit_ins_raider_corvette` | `insurgent` | Raider Corvette | `space` / `insurgent_mobile` | `space` / `air` | High-evasion mobile raider (`canInterceptInOrbit: true`); atmospheric/orbital skirmisher |
-| `unit_ins_blockade_runner` | `insurgent` | Blockade Runner | `space` / `insurgent_mobile` | `space` / `liquid` | Light stealth transport carrier; hydro-capable blockade skimmer |
-| `unit_ins_compact_commandos` | `insurgent` | Compact Commandos | `elite` / `insurgent_mobile` | `any` / `subterranean` | `recruitmentSources: ["hq_only"]`; elite covert strike battalion |
+| `unit_ins_civic_cell` | `insurgent` | Civic Insurgent Cell | `detachment` / `insurgent_mobile` | `urban` / `urban` | Mobile `2/1`, `3 FP`; purchased under `urban` category |
+| `unit_ins_frontier_rangers` | `insurgent` | Frontier Rangers | `detachment` / `insurgent_mobile` | `wild` / `wild` | Mobile `2/1`, `3 FP`; purchased under `wild` category |
+| `unit_ins_badlands_raiders` | `insurgent` | Badlands Raider Column | `detachment` / `insurgent_mobile` | `wild` / `fire` | Mobile `2/1`, `3 FP`; purchased under `wild` category |
+| `unit_ins_underlevel_runners` | `insurgent` | Underlevel Runners | `detachment` / `insurgent_mobile` | `urban` / `subterranean` | Mobile `2/1`, `3 FP`; Tier 1–3 subterranean detachment |
+| `unit_ins_tidebreak_crew` | `insurgent` | Tidebreak Crew | `detachment` / `insurgent_mobile` | `wild` / `liquid` | Mobile `2/1`, `3 FP`; Tier 1–3 liquid detachment |
+| `unit_ins_ridgewind_detachment` | `insurgent` | Ridgewind Detachment | `detachment` / `insurgent_mobile` | `wild` / `air` | Mobile `2/1`, `3 FP`; Tier 1–3 air detachment |
+| `unit_ins_raider_corvette` | `insurgent` | Raider Corvette | `space` / `insurgent_mobile` | `space` / `air` | Tier 2–3 high-evasion mobile raider (`canInterceptInOrbit: true`) |
+| `unit_ins_blockade_runner` | `insurgent` | Blockade Runner | `space` / `insurgent_mobile` | `space` / `liquid` | Tier 2–3 stealth transport carrier; hydro-capable blockade skimmer |
+| `unit_ins_compact_commandos` | `insurgent` | Compact Commandos | `elite` / `insurgent_mobile` | `any` / `subterranean` | Tier 2–3 `recruitmentSources: ["hq_only"]`; elite covert strike battalion |
 
 ### 5.5 Original Possessions (`data/possessions/` — 24 Canonical Items)
 
-> **Schema Note:** `pos_orbital_relay_slate` is authoritatively classified as `category: "object"` (with `orbitalSecretDetection: true`), never as a `companion`. All `companion` items set `countsTowardHidingGroup: false` and `countsTowardPassengerCapacity: true`.
+> **Schema Note:** `pos_orbital_relay_slate` uses `classificationByProfile` (`faq`: `kind: "object"`; `as_printed`: `kind: "companion"`). All `companion` items set `countsAsPassenger: true` and `countsForHidingPenalty: false`. The 24-item Freehold Compact possession catalog comprises original campaign items shared across all scenarios.
 
 | Possession ID | Display Name | `category` | `lifecycleMode` | Key Mechanical Hook |
 |---|---|---|---|---|
 | `pos_arc_carbine` | Arc Carbine | `weapon` | `reusable` | `+1` operative combat rating |
 | `pos_pulse_sabre` | Pulse Sabre | `weapon` | `reusable` | `+2` operative combat rating in close assault |
-| `pos_monowire_garrote` | Monowire Garrote | `weapon` | `reusable` | Assassination mission & ambush bonus |
-| `pos_breach_charges` | Breach Charges | `weapon` | `expended_to_pool` | Sabotage & PDB damage bonus; returns to pool on use |
-| `pos_needle_pistol` | Needle Pistol | `weapon` | `reusable` | Concealable `+1` combat; stealth-friendly |
-| `pos_stasis_bolas` | Stasis Bolas | `weapon` | `expended_to_pool` | `activatedAbility` with `targetConstraint: "detected_enemy_character_same_planet"` (disables target; sole-combatant capture/elimination) |
-| `pos_thermal_lance` | Thermal Lance | `weapon` | `repairable` | `+3` combat vs. armored targets & creatures |
-| `pos_disruptor_rifle` | Disruptor Rifle | `weapon` | `repairable` | `+2` combat and bonus suppression during extraction |
-| `pos_orbital_relay_slate` | Orbital Relay Slate | `object` | `repairable` | **`category: "object"`**, `orbitalSecretDetection: true` (resolves strictly at opposing-search start) |
-| `pos_signal_scrambler` | Signal Scrambler | `object` | `repairable` | Passive flat `+4` stealth bonus even vs. multiple searchers |
-| `pos_pdb_spoof_beacon` | PDB Spoof Beacon | `object` | `repairable` | Passive `-1` PDB shift (including doubly suppressed Level 0 `down` → 10 orbital strength) |
-| `pos_forged_transit_charter` | Forged Transit Charter | `object` | `expended_to_pool` | Evasion boost on orbital arrival detection |
-| `pos_cipher_key_matrix` | Cipher Key Matrix | `object` | `reusable` | `+1` intelligence on intel & interrogation checks |
-| `pos_med_nanokit` | Med-Nanokit | `object` | `expended_to_pool` | Immediate field wound healing outside rest window |
-| `pos_field_rig_toolkit` | Field Rig Toolkit | `object` | `reusable` | `+1` repair check modifier for ships and gear |
-| `pos_chameleon_cloak` | Chameleon Cloak | `object` | `reusable` | `+2` evasion in `wild` environs |
-| `pos_holo_signet` | Holo-Signet | `object` | `reusable` | `+1` diplomacy on treaty and sovereign missions |
-| `pos_flash_charge` | Flash Charge | `object` | `expended_to_pool` | Guaranteed withdrawal assist in operative combat |
-| `pos_archive_decryptor` | Archive Decryptor | `object` | `repairable` | Removes `removableByArchive` Planetary Secret traps |
-| `pos_kestrel_hound` | Kestrel Hound | `companion` | `reusable` | Wild-environ tracker; `+1` search & `+1` combat |
-| `pos_clockwork_courier` | Clockwork Courier | `companion` | `repairable` | Message relay; `+1` intelligence on local missions |
-| `pos_velari_wayfinder_drone` | Velari Wayfinder Drone | `companion` | `repairable` | `+1` navigation & hyperjump drift mitigation |
-| `pos_syrani_scribe_automaton` | Syrani Scribe Automaton | `companion` | `repairable` | `+1` diplomacy & archive lore verification |
-| `pos_pelagic_scout_probe` | Pelagic Scout Probe | `companion` | `repairable` | `+2` evasion in `terr_submerged` environs |
+| `pos_monowire_garrote` | Monowire Garrote | `weapon` | `reusable` | `+2` Targeted Elimination (`A`) draws & `+1` attacking hand-to-hand |
+| `pos_breach_charges` | Breach Charges | `weapon` | `expended_to_pool` | `+2` Cell Sabotage (`S`) draws or flip an opponent Defense Base Down (Round 2+ mission-phase fight); returns to pool on use |
+| `pos_needle_pistol` | Needle Pistol | `weapon` | `reusable` | Permanent `+1` combat and `+1` hiding vs. searches |
+| `pos_stasis_bolas` | Stasis Bolas | `weapon` | `expended_to_pool` | `on_activated_use` with `targetFilter` (`detected: true, samePlanet: true`; disables target; sole-combatant capture/elimination) |
+| `pos_thermal_lance` | Thermal Lance | `weapon` | `repairable` | `+3` combat in operative encounters (breaks on 6) |
+| `pos_disruptor_rifle` | Disruptor Rifle | `weapon` | `repairable` | `+2` Firefight combat & `+1` Extract Detainees (`F`) draw (breaks on 6) |
+| `pos_orbital_relay_slate` | Orbital Relay Slate | `object` (`faq`) / `companion` (`as_printed`) | `repairable` | Reveals enemy military units on the planet when searched (breaks on 6) |
+| `pos_hushfield_emitter` | Hushfield Emitter | `object` | `repairable` | Flat `+4` hiding bonus even vs. multiple searchers (breaks on 3–6) |
+| `pos_pdb_spoof_beacon` | PDB Spoof Beacon | `object` | `reusable` | Permanent `−1` effective PDB level during detection (Level 0 `up` becomes `down`) & `+2` hiding vs. military search |
+| `pos_forged_transit_charter` | Forged Transit Charter | `object` | `expended_to_pool` | `+2` hiding against one enemy search; returns to pool |
+| `pos_cipher_key_matrix` | Cipher Key Matrix | `object` | `reusable` | Permanent `+1` intelligence |
+| `pos_med_nanokit` | Med-Nanokit | `object` | `repairable` | Full stack heal at turn start (breaks on 6; returns to pool) |
+| `pos_field_rig_toolkit` | Field Rig Toolkit | `object` | `reusable` | Permanent `+1` Cell Sabotage (`S`) and Excise Raid (`H`) draw |
+| `pos_chameleon_cloak` | Chameleon Cloak | `object` | `reusable` | Permanent `+1` hiding in any environ |
+| `pos_holo_signet` | Holo-Signet | `object` | `reusable` | `+1` diplomacy on Charter Diplomacy (`D`) and Tier 2–3 Charter Petition (`E`) missions |
+| `pos_flash_charge` | Flash-Screen Emitter | `object` | `reusable` | Permanent `−1` wound per combat round before Firefight 2× doubling |
+| `pos_archive_decryptor` | Archive Decryptor | `object` | `repairable` | Ignores the first `creature` or sentry drone event (breaks on 6) |
+| `pos_kestrel_hound` | Kestrel Hound | `companion` | `reusable` | `+1` combat in operative encounters; passenger seat only, no hiding penalty |
+| `pos_clockwork_courier` | Clockwork Courier | `companion` | `repairable` | `+1` Field Reconnaissance (`I`) and Charter Diplomacy (`D`) draw (breaks on 6) |
+| `pos_velari_wayfinder_drone` | Velari Wayfinder Drone | `companion` | `reusable` | Permanent `+1` Field Reconnaissance (`I`) draw in all tiers & `+1` navigation (Tier 2–3 hyperjumps); passenger seat only |
+| `pos_syrani_scribe_automaton` | Syrani Scribe Automaton | `companion` | `repairable` | `+1` diplomacy on Charter Diplomacy (`D`) and Tier 2–3 Charter Petition (`E`) missions (breaks on 6) |
+| `pos_pelagic_scout_probe` | Pelagic Scout Probe | `companion` | `repairable` | `+2` hiding in any environ (breaks on 6); passenger seat only, no hiding penalty |
 
 ### 5.6 Original Personal Transports (`data/possessions/` — 12 Canonical Transports)
 
@@ -450,9 +454,9 @@ Matches the Provincial Summary adjacency graph 1:1 across all 5 adjacent provinc
 | `trp_ghost_skiff` | *Ghost Skiff* | `insurgent` (named) | `false` | `true` | Prototype stealth hull; exceptional evasion, `nonRepairable: true` |
 | `trp_iron_sparrow` | *Iron Sparrow* | `insurgent` (named) | `false` | `false` | Heavy-shielded Korran utility freighter |
 | `trp_drifter_crow` | *Drifter Crow* | `insurgent` (named) | `false` | `false` | Ex-Directorate long-range picket sloop |
-| `trp_dir_courier_alpha` | *Directorate Courier Alpha* | `hegemony` (named) | `false` | `false` | High-speed ISD executive dispatch craft |
-| `trp_dir_inquisitor_yacht` | *Inquisitor's Yacht* | `hegemony` (named) | `false` | `false` | Armored command shuttle with sensor suite |
-| `trp_dir_pool_cutter` | Directorate Pool Cutter | `hegemony` (pool) | `true` | `false` | Standard fleet-pool patrol cutter for any eligible commander |
+| `trp_dir_courier_alpha` | *Directorate Courier Alpha* | `hegemony` (named) | `false` | `false` | Exclusive officer command courier assigned to Sector Marshal Halden |
+| `trp_dir_inquisitor_yacht` | *Inquisitor's Yacht* | `hegemony` (named) | `false` | `false` | Armored ISD command yacht assigned to Inquisitor Kess |
+| `trp_dir_pool_cutter` | Directorate Pool Cutter | `hegemony` (pool) | `true` | `false` | Fleet-pool patrol cutter commanded by Captain Drake when issued at setup; reusable replacement pool |
 | `trp_dir_pool_shuttle` | Directorate Pool Shuttle | `hegemony` (pool) | `true` | `false` | Standard administrative shuttle for garrison transfers |
 
 ---
@@ -460,7 +464,7 @@ Matches the Provincial Summary adjacency graph 1:1 across all 5 adjacent provinc
 ## 6. Prose & Card Style Guide
 
 1. **Briefings (80–140 words):** Open with the immediate strategic crisis in present tense, name the active star system or province, state the Freehold objective cleanly, and close with a single high-stakes warning.
-2. **Mission Cards (15–30 words):** Lead with an active verb ("Slip past the dockyard cordon…", "Broadcast the charter frequency…"). Never repeat mechanical numbers already rendered by the UI from JSON schema fields.
+2. **Mission Cards (10–25 words):** Lead with an active verb ("Slip past the dockyard cordon…", "Broadcast the charter frequency…"). Never repeat mechanical numbers already rendered by the UI from JSON schema fields.
 3. **Action & Galactic Event Cards (12–25 words):** Crisp, telegraphic flavor ("An unscheduled freighter audit locks down every gantry on the spire."). Keep titles to 2–4 words.
-4. **Tooltips & Glossary Entries (10–20 words):** Plain, unambiguous domain terminology matching `starcell-engine` rules specs (`PDB`, `Unrest`, `Rebellion`, `Command Cell`, `HQ Sweep`).
-5. **Clean-Room Check:** Before committing any text, verify zero third-party franchise terms, consistent Freehold Compact / Sovereign Directorate phrasing, and 100% alignment with the canonical `snake_case` IDs in Sections 2–5.
+4. **Tooltips & Tactical Hints:** Concise stat/glossary hints (one clause, `3–20 words`) and extended tactical rules hints (up to `55 words`) using plain domain terminology matching `starcell-engine` rules specs (`PDB`, `Unrest`, `Rebellion`, `Command Cell`, `HQ Sweep`).
+5. **Clean-Room Check:** Before committing any text, verify zero third-party franchise terms, consistent Freehold Compact / Sovereign Directorate phrasing, and 100% alignment with the canonical `snake_case` IDs in `data/` and Sections 2–5.

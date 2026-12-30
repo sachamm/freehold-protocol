@@ -4,14 +4,37 @@
       "id": "sys_khorvath",
       "name": "Khorvath",
       "provinceId": "prov_iron_veil",
-      "coordinates": { "x": 60, "y": 4 },
+      "coordinates": {
+        "x": 60,
+        "y": 4
+      },
       "hqForbidden": true,
       "spaceRoutes": [
-        { "toSystemId": "sys_anvil_pass", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_bellows_arc", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_slag_crown", "jumpDistance": 1, "hazardModifier": 1 },
-        { "toSystemId": "sys_ferrum_deep", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_tethys", "jumpDistance": 2, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_anvil_pass",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_bellows_arc",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_slag_crown",
+          "jumpDistance": 1,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_ferrum_deep",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_tethys",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -22,9 +45,11 @@
           "defaultPdbLevel": 2,
           "orbitBoxId": "orb_khorvath_forge",
           "isProvincialCapital": true,
-          "taxValue": 4,
+          "taxValue": 5,
           "forcePointValue": 3,
-          "starFaringPopulations": ["pol_korran"],
+          "starFaringPopulations": [
+            "pol_korran"
+          ],
           "secretEligible": false,
           "environs": [
             {
@@ -35,40 +60,67 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Governor's Smelter Citadel on Khorvath Forge.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Foundry Unions."
             },
             {
               "id": "env_khorvath_furnaces",
               "name": "Deep-Core Furnaces",
               "environType": "fire",
-              "actionSection": "wild",
+              "actionSection": "special",
               "size": 2,
               "resourceRating": 3,
               "coupRating": 1,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Deep-Core Furnaces on Khorvath Forge.",
+              "tacticalHint": "fire (special section), Size 2, Hide 3, Search undefined, Coup 1, populace: Foundry Unions."
             }
-          ]
+          ],
+          "description": "Khorvath Forge anchors the Khorvath system in Iron Veil, serving as Provincial Capital, home to Korran Guilds.",
+          "tacticalHint": "Defense Base Level 2 default; tax 5; FP 3; provincial capital; no secrets or HQ."
         }
-      ]
+      ],
+      "description": "Khorvath is a heavily fortified capital foundry world commanding Iron Veil production in Iron Veil.",
+      "tacticalHint": "5 jump lanes (1 hazard); Command Cell forbidden here."
     },
     {
       "id": "sys_tethys",
       "name": "Tethys",
       "provinceId": "prov_iron_veil",
-      "coordinates": { "x": 54, "y": 26 },
+      "coordinates": {
+        "x": 54,
+        "y": 26
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_khorvath", "jumpDistance": 2, "hazardModifier": 0 },
-        { "toSystemId": "sys_anvil_pass", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_korra_belt", "jumpDistance": 2, "hazardModifier": 1 }
+        {
+          "toSystemId": "sys_khorvath",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_anvil_pass",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_korra_belt",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        }
       ],
       "planets": [
         {
@@ -78,9 +130,11 @@
           "lateStart": -1,
           "defaultPdbLevel": 1,
           "orbitBoxId": "orb_tethys_deep",
-          "taxValue": 3,
+          "taxValue": 4,
           "forcePointValue": 3,
-          "starFaringPopulations": ["pol_tethyan"],
+          "starFaringPopulations": [
+            "pol_tethyan"
+          ],
           "secretEligible": false,
           "assetRefs": {
             "mapIcon": "assets/icons/pol_tethyan.svg"
@@ -94,11 +148,15 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_pelagic_divers"],
+              "speciesTags": [
+                "pop_pelagic_divers"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_pelagic_divers"
+              "localPopulaceProfileId": "pop_pelagic_divers",
+              "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Pelagic Grand Dome on Tethys Deep.",
+              "tacticalHint": "liquid (special section), Size 3, Hide 4, Search undefined, Coup 2, populace: Pelagic Divers."
             },
             {
               "id": "env_tethys_trench",
@@ -108,26 +166,49 @@
               "size": 2,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_pelagic_divers"],
+              "speciesTags": [
+                "pop_pelagic_divers"
+              ],
               "creatureId": "cr_abyssal_leviathan",
               "hidingCapacity": 5,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_pelagic_divers"
+              "localPopulaceProfileId": "pop_pelagic_divers",
+              "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Abyssal Rift Trench on Tethys Deep. Haunted by Abyssal Leviathan.",
+              "tacticalHint": "liquid (special section), Size 2, Hide 5, Search undefined, populace: Pelagic Divers, creature: Abyssal Leviathan."
             }
-          ]
+          ],
+          "description": "Tethys Deep anchors the Tethys system in Iron Veil, serving as home to Tethyan Mariners.",
+          "tacticalHint": "Defense Base Level 1 default; tax 4; FP 3; no secrets or HQ."
         }
-      ]
+      ],
+      "description": "Tethys is a deep-ocean refinery world and homeworld of the Tethyan Mariners in Iron Veil.",
+      "tacticalHint": "3 jump lanes (2 hazard)."
     },
     {
       "id": "sys_slag_crown",
       "name": "Slag Crown",
       "provinceId": "prov_iron_veil",
-      "coordinates": { "x": 64, "y": -14 },
+      "coordinates": {
+        "x": 64,
+        "y": -14
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_khorvath", "jumpDistance": 1, "hazardModifier": 1 },
-        { "toSystemId": "sys_ferrum_deep", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_meridian_arch", "jumpDistance": 2, "hazardModifier": 1 }
+        {
+          "toSystemId": "sys_khorvath",
+          "jumpDistance": 1,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_ferrum_deep",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_meridian_arch",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        }
       ],
       "planets": [
         {
@@ -137,9 +218,11 @@
           "lateStart": 0,
           "defaultPdbLevel": 1,
           "orbitBoxId": "orb_slag_crown",
-          "taxValue": 3,
+          "taxValue": 4,
           "forcePointValue": 2,
-          "starFaringPopulations": ["pol_korran"],
+          "starFaringPopulations": [
+            "pol_korran"
+          ],
           "secretEligible": true,
           "environs": [
             {
@@ -150,39 +233,62 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 1,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 3,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Armor-Plate Foundries on Slag Crown.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Foundry Unions."
             },
             {
               "id": "env_slag_fields",
               "name": "Cinder Slag Fields",
               "environType": "fire",
-              "actionSection": "wild",
+              "actionSection": "special",
               "size": 2,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_nomad_clans"],
+              "speciesTags": [
+                "pop_nomad_clans"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_nomad_clans"
+              "localPopulaceProfileId": "pop_nomad_clans",
+              "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Cinder Slag Fields on Slag Crown.",
+              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads."
             }
-          ]
+          ],
+          "description": "Slag Crown anchors the Slag Crown system in Iron Veil, serving as home to Korran Guilds.",
+          "tacticalHint": "Defense Base Level 1 default; tax 4; FP 2."
         }
-      ]
+      ],
+      "description": "Slag Crown is an smelting rim system feeding ore barges down to Iron Veil shipyards in Iron Veil.",
+      "tacticalHint": "3 jump lanes (3 hazard)."
     },
     {
       "id": "sys_ferrum_deep",
       "name": "Ferrum Deep",
       "provinceId": "prov_iron_veil",
-      "coordinates": { "x": 72, "y": 12 },
+      "coordinates": {
+        "x": 72,
+        "y": 12
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_khorvath", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_slag_crown", "jumpDistance": 2, "hazardModifier": 1 }
+        {
+          "toSystemId": "sys_khorvath",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_slag_crown",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        }
       ],
       "planets": [
         {
@@ -192,7 +298,7 @@
           "lateStart": 0,
           "defaultPdbLevel": 1,
           "orbitBoxId": "orb_ferrum_deep",
-          "taxValue": 2,
+          "taxValue": 3,
           "forcePointValue": 2,
           "sovereignId": "sov_warden_torv",
           "secretEligible": true,
@@ -205,11 +311,15 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Warden's Mine Shafts on Ferrum Deep.",
+              "tacticalHint": "subterranean (special section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens."
             },
             {
               "id": "env_ferrum_ridge",
@@ -219,27 +329,54 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_nomad_clans"],
+              "speciesTags": [
+                "pop_nomad_clans"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_nomad_clans"
+              "localPopulaceProfileId": "pop_nomad_clans",
+              "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Ironstone Ridge on Ferrum Deep.",
+              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads."
             }
-          ]
+          ],
+          "description": "Ferrum Deep anchors the Ferrum Deep system in Iron Veil, serving as seat of Iron Warden Torv.",
+          "tacticalHint": "Defense Base Level 1 default; tax 3; FP 2; sovereign seat."
         }
-      ]
+      ],
+      "description": "Ferrum Deep is an subterranean mining stronghold held by Iron Warden Torv in Iron Veil.",
+      "tacticalHint": "2 jump lanes (1 hazard)."
     },
     {
       "id": "sys_anvil_pass",
       "name": "Anvil Pass",
       "provinceId": "prov_iron_veil",
-      "coordinates": { "x": 46, "y": 12 },
+      "coordinates": {
+        "x": 46,
+        "y": 12
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_khorvath", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_bellows_arc", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_tethys", "jumpDistance": 2, "hazardModifier": 1 },
-        { "toSystemId": "sys_ashen_shoal", "jumpDistance": 1, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_khorvath",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_bellows_arc",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_tethys",
+          "jumpDistance": 2,
+          "hazardModifier": 1
+        },
+        {
+          "toSystemId": "sys_ashen_shoal",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -247,7 +384,7 @@
           "name": "Anvil Pass",
           "earlyStart": 1,
           "lateStart": 1,
-          "defaultPdbLevel": 2,
+          "defaultPdbLevel": 1,
           "orbitBoxId": "orb_anvil_pass",
           "taxValue": 2,
           "forcePointValue": 2,
@@ -261,11 +398,15 @@
               "size": 3,
               "resourceRating": 2,
               "coupRating": 2,
-              "speciesTags": ["pop_archive_wardens"],
+              "speciesTags": [
+                "pop_archive_wardens"
+              ],
               "creatureId": null,
               "hidingCapacity": 2,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_archive_wardens"
+              "localPopulaceProfileId": "pop_archive_wardens",
+              "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Chokepoint Fortress on Anvil Pass.",
+              "tacticalHint": "air (special section), Size 3, Hide 2, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens."
             },
             {
               "id": "env_anvil_gorge",
@@ -275,26 +416,49 @@
               "size": 2,
               "resourceRating": 1,
               "coupRating": null,
-              "speciesTags": ["pop_nomad_clans"],
+              "speciesTags": [
+                "pop_nomad_clans"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_nomad_clans"
+              "localPopulaceProfileId": "pop_nomad_clans",
+              "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Basalt Gorge on Anvil Pass.",
+              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads."
             }
-          ]
+          ],
+          "description": "Anvil Pass anchors the Anvil Pass system in Iron Veil.",
+          "tacticalHint": "Defense Base Level 1 default; tax 2; FP 2."
         }
-      ]
+      ],
+      "description": "Anvil Pass is an armored border gate anchoring the eastern lane into Rim Corridor in Iron Veil.",
+      "tacticalHint": "4 jump lanes (1 hazard)."
     },
     {
       "id": "sys_bellows_arc",
       "name": "Bellows Arc",
       "provinceId": "prov_iron_veil",
-      "coordinates": { "x": 48, "y": -4 },
+      "coordinates": {
+        "x": 48,
+        "y": -4
+      },
       "hqForbidden": false,
       "spaceRoutes": [
-        { "toSystemId": "sys_khorvath", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_anvil_pass", "jumpDistance": 1, "hazardModifier": 0 },
-        { "toSystemId": "sys_calder_bank", "jumpDistance": 2, "hazardModifier": 0 }
+        {
+          "toSystemId": "sys_khorvath",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_anvil_pass",
+          "jumpDistance": 1,
+          "hazardModifier": 0
+        },
+        {
+          "toSystemId": "sys_calder_bank",
+          "jumpDistance": 2,
+          "hazardModifier": 0
+        }
       ],
       "planets": [
         {
@@ -306,7 +470,9 @@
           "orbitBoxId": "orb_bellows_arc",
           "taxValue": 3,
           "forcePointValue": 2,
-          "starFaringPopulations": ["pol_korran"],
+          "starFaringPopulations": [
+            "pol_korran"
+          ],
           "sovereignId": "sov_guildmaster_tarik",
           "secretEligible": true,
           "environs": [
@@ -318,29 +484,41 @@
               "size": 3,
               "resourceRating": 3,
               "coupRating": 2,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Smelter Guildhall on Bellows Arc.",
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Foundry Unions."
             },
             {
               "id": "env_bellows_vents",
               "name": "Thermal Vent Fields",
               "environType": "fire",
-              "actionSection": "wild",
+              "actionSection": "special",
               "size": 2,
               "resourceRating": 2,
               "coupRating": null,
-              "speciesTags": ["pop_foundry_unions"],
+              "speciesTags": [
+                "pop_foundry_unions"
+              ],
               "creatureId": null,
               "hidingCapacity": 4,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_foundry_unions"
+              "localPopulaceProfileId": "pop_foundry_unions",
+              "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Thermal Vent Fields on Bellows Arc.",
+              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Foundry Unions."
             }
-          ]
+          ],
+          "description": "Bellows Arc anchors the Bellows Arc system in Iron Veil, serving as seat of Guildmaster Tarik, home to Korran Guilds.",
+          "tacticalHint": "Defense Base Level 1 default; tax 3; FP 2; sovereign seat."
         }
-      ]
+      ],
+      "description": "Bellows Arc is an industrial smelter world chaired by Guildmaster Tarik in Iron Veil.",
+      "tacticalHint": "3 jump lanes."
     }
   ]
 }

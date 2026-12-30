@@ -18,7 +18,6 @@
         "pln_kestrel_prime"
       ],
       "startsInReserve": false,
-      "signatureTransportId": "trp_glass_wren",
       "tags": [
         "diplomat",
         "leader"
@@ -29,7 +28,7 @@
       "traits": [
         {
           "id": "trait_charter_envoy",
-          "label": "Charter Envoy (+1 Diplomacy Mission Draw)",
+          "label": "Charter Envoy",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -54,7 +53,7 @@
       ],
       "title": "Charter Envoy & Cell Coordinator",
       "bio": "Former trade mediator from Kestrel Prime who turned her diplomatic credentials into the backbone of the Kestrel Compact cell.",
-      "tacticalHint": "Assign Talia to Diplomacy (D) missions — her Charter Envoy trait grants +1 bonus draw."
+      "tacticalHint": "Diplomacy 4 adds four bonus draws to Charter Diplomacy (D); also brings Leadership 3 and flies Glass Wren (Maneuver 4) when deployed together."
     },
     {
       "id": "op_bren_kalloway",
@@ -74,7 +73,6 @@
         "pln_verdigris"
       ],
       "startsInReserve": false,
-      "signatureTransportId": "trp_cinder_dart",
       "tags": [
         "intelligence",
         "saboteur"
@@ -85,7 +83,7 @@
       "traits": [
         {
           "id": "trait_signal_intuition",
-          "label": "Signal Intuition (+1 Intel & Sabotage Draw)",
+          "label": "Signal Intuition",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -112,7 +110,7 @@
       ],
       "title": "Signals Analyst & Saboteur",
       "bio": "Dockyard telemetry specialist capable of spoofing customs relays and locating weak nodes in Directorate infrastructure.",
-      "tacticalHint": "Strong Intelligence (4) and Signal Intuition (+1 I/S bonus draw). Excels on Kestrel Prime raids."
+      "tacticalHint": "Intelligence 4 resists enemy searches and adds four bonus draws on Field Reconnaissance (I) and Targeted Elimination (A). Cell Sabotage (S) has no attribute bonus; flies Cinder Dart when deployed together (Maneuver 5, capped at pilot Navigation + 1 for Evasion 5 with Bren, or Evasion 9 with a Navigation 4 pilot)."
     },
     {
       "id": "op_mira_solen",
@@ -143,7 +141,7 @@
       "traits": [
         {
           "id": "trait_iron_resolve",
-          "label": "Iron Resolve (-1 Wound in Character Combat)",
+          "label": "Iron Resolve",
           "boostable": false,
           "trigger": "on_character_combat",
           "effects": [
@@ -160,7 +158,7 @@
       ],
       "title": "Vanguard Shock Captain",
       "bio": "Veteran deep-sea salvage enforcer from Thalassa IV whose armored resolve anchors the Compact's toughest strike teams.",
-      "tacticalHint": "Highest Tier 1 Combat (6) and Endurance (5) with Iron Resolve (-1 wound). Pair with Capture or Assassination teams."
+      "tacticalHint": "Combat 6 and Endurance 5 make her the Compact's toughest fighter. Pair her with a diplomat or infiltrator to protect them; owns signature vessel Salt Needle (Maneuver 3, 6 passengers)."
     },
     {
       "id": "op_corin_hale",
@@ -180,7 +178,6 @@
         "pln_kestrel_prime"
       ],
       "startsInReserve": false,
-      "signatureTransportId": "trp_velar_kite",
       "tags": [
         "pilot",
         "navigator"
@@ -191,7 +188,7 @@
       "traits": [
         {
           "id": "trait_slipstream_pilot",
-          "label": "Slipstream Pilot (+1 Evasion on Detection)",
+          "label": "Slipstream Pilot",
           "boostable": true,
           "trigger": "on_detection_check",
           "effects": [
@@ -207,11 +204,11 @@
       ],
       "title": "Blockade Pilot & Astrogator",
       "bio": "Free-port courier pilot who threads cargo skiffs beneath orbital defense grids without tripping beacons.",
-      "tacticalHint": "Use Corin to pilot key operative insertions past Level 1–2 Defense Bases."
+      "tacticalHint": "Navigation 4 paired with Velar Kite (Maneuver 4) delivers Evasion 8 past orbital Defense Bases, or Evasion 9 aboard Cinder Dart."
     },
     {
       "id": "op_vesper_lin",
-      "name": "Vesper Lin",
+      "name": "Vesper Tarn",
       "role": "insurgent",
       "characterClass": "operative",
       "combat": 4,
@@ -237,7 +234,7 @@
       "traits": [
         {
           "id": "trait_ghost_step",
-          "label": "Ghost Step (+2 Hiding vs Search)",
+          "label": "Ghost Step",
           "boostable": true,
           "trigger": "on_search_attempt",
           "effects": [
@@ -253,7 +250,7 @@
       ],
       "title": "Ghost Infiltrator",
       "bio": "Silent urban courier operating behind a violet phase-scarf, slipping past patrol sweeps with uncanny calm.",
-      "tacticalHint": "Ideal solo operative for low-signature Sabotage and Intelligence draws inside heavily garrisoned environs."
+      "tacticalHint": "Intelligence 4 resists enemy searches and adds four bonus draws on Field Reconnaissance (I) or Targeted Elimination (A); Combat 4 backs Vesper up if caught."
     },
     {
       "id": "op_dax_morr",
@@ -283,7 +280,7 @@
       "traits": [
         {
           "id": "trait_jailbreak_specialist",
-          "label": "Jailbreak Specialist (+1 Rescue Mission Draw)",
+          "label": "Jailbreak Specialist",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -307,8 +304,8 @@
         }
       ],
       "title": "Extraction Specialist",
-      "bio": "Former Verdigris canyon tracker who broke three rebel organizers out of customs lockups before joining the Compact.",
-      "tacticalHint": "Reserve operative ready to bolster Rescue (F) missions or reinforce depleted strike teams."
+      "bio": "Former Verdigris canyon tracker who broke three union organizers out of customs lockups before joining the Compact.",
+      "tacticalHint": "Combat 5 and Endurance 4 provide durable escort strength for Extract Detainees (F) and contested strike teams."
     },
     {
       "id": "op_sera_kade",
@@ -352,7 +349,7 @@
       ],
       "title": "Field Medic & Mediator",
       "bio": "Pelagic trauma surgeon whose quiet bedside manner calms hostile stevedores and patches wounded cells between sweeps.",
-      "tacticalHint": "Reserve healer and secondary diplomat — strong insurance against tough wound attrition."
+      "tacticalHint": "Field Triage heals all wounded operatives in her stack at the start of your turn; also brings Intelligence 4 and Diplomacy 3."
     },
     {
       "id": "op_joren_vel",
@@ -383,7 +380,7 @@
       "traits": [
         {
           "id": "trait_blockade_tactician",
-          "label": "Blockade Tactician (+1 Navigation)",
+          "label": "Blockade Tactician (Naval Navigation specialist)",
           "boostable": true,
           "trigger": "passive",
           "effects": [
@@ -397,8 +394,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Blockade Tactician",
+      "bio": "Velari navigator and defected convoy captain coordinating Compact fleet runs across the Rim Corridor.",
+      "tacticalHint": "Space Leadership 5 and Navigation 4 pilot signature transport Amber Lark; best held for orbital escorts, interceptions, and blockade runs across Rim Corridor."
     },
     {
       "id": "op_nyla_korr",
@@ -429,7 +427,7 @@
       "traits": [
         {
           "id": "trait_foundry_rigger",
-          "label": "Foundry Rigger (+1 Sabotage & Heist Draw)",
+          "label": "Foundry Rigger (Sabotage & Excise Raid specialist)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -454,8 +452,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Foundry Rigger",
+      "bio": "Korran drydock engineer who keeps battered Compact skiffs flying and knows every weak weld in Directorate yards.",
+      "tacticalHint": "Intelligence 4 and Navigation 3 pilot signature transport Iron Sparrow; foundry rigger focused on Cell Sabotage (S) and Excise Raid (H) missions."
     },
     {
       "id": "op_kael_dorn",
@@ -485,7 +484,7 @@
       "traits": [
         {
           "id": "trait_uprising_captain",
-          "label": "Uprising Captain (+1 Military Combat Shift)",
+          "label": "Uprising Captain (Military Combat tactician)",
           "boostable": false,
           "trigger": "on_military_combat",
           "effects": [
@@ -499,8 +498,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Uprising Captain",
+      "bio": "Hardened Cinder Ford militia organizer who turns local labor strikes into coordinated ground campaigns.",
+      "tacticalHint": "Combat 5, Endurance 4, and Ground Leadership 4 anchor surface uprisings and military engagements from Cinder Ford onward."
     },
     {
       "id": "op_orla_venn",
@@ -520,7 +520,6 @@
         "pln_red_anchorage"
       ],
       "startsInReserve": false,
-      "signatureTransportId": "trp_ghost_skiff",
       "tags": [
         "stealth",
         "intelligence"
@@ -531,7 +530,7 @@
       "traits": [
         {
           "id": "trait_counter_sweep_decoy",
-          "label": "Counter-Sweep Decoy (+2 Hiding vs Operative Search)",
+          "label": "Counter-Sweep Decoy (Operative Search evasion specialist)",
           "boostable": true,
           "trigger": "on_search_attempt",
           "effects": [
@@ -548,8 +547,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Counter-Sweep Decoy",
+      "bio": "Unrelated to Core Meridian's Chancellor Orla, this Red Anchorage decoy specialist keeps Directorate hunter teams chasing phantom trails.",
+      "tacticalHint": "Intelligence 5 and Evasion 5 pilot the stealth Ghost Skiff; strong decoy for drawing searches and leading Reconnaissance (I) teams."
     },
     {
       "id": "op_torin_ash",
@@ -582,7 +582,7 @@
       "traits": [
         {
           "id": "trait_sable_envoy",
-          "label": "Sable Charter Envoy (+1 Sovereign & Diplomacy Draw)",
+          "label": "Sable Charter Envoy (Diplomacy & Charter Petition envoy)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -607,8 +607,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Sable Charter Envoy",
+      "bio": "Liaison from Sable Citadel carrying family ties to Archon Verek and quiet backing for Compact diplomacy.",
+      "tacticalHint": "Diplomacy 4 envoy holding royal affiliation with Archon Verek; ideal for Charter Diplomacy (D) and Charter Petition (E) on Sable Citadel."
     },
     {
       "id": "op_lyra_chen",
@@ -638,7 +639,7 @@
       "traits": [
         {
           "id": "trait_archive_cipher",
-          "label": "Archive Cipher (+1 Recon Mission Draw)",
+          "label": "Archive Cipher (Field Reconnaissance & Charter Expedition specialist)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -663,8 +664,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Archive Cipher",
+      "bio": "Lumen Cross signals cryptographer decoding Directorate garrison rotations from public navigation beacons.",
+      "tacticalHint": "Intelligence 5 and Evasion 4 archive analyst specializing in Field Reconnaissance (I) and Tier 3 Charter Expedition (Q) operations."
     },
     {
       "id": "op_soren_krell",
@@ -684,7 +686,6 @@
         "pln_aurelia_prime"
       ],
       "startsInReserve": false,
-      "signatureTransportId": "trp_drifter_crow",
       "tags": [
         "naval",
         "leader"
@@ -695,7 +696,7 @@
       "traits": [
         {
           "id": "trait_defector_commodore",
-          "label": "Defector Commodore (+1 Military Combat Shift)",
+          "label": "Defector Commodore (Military Combat tactician)",
           "boostable": false,
           "trigger": "on_military_combat",
           "effects": [
@@ -709,8 +710,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Defector Commodore",
+      "bio": "Former Core Meridian squadron commander who brought his picket sloop Drifter Crow over to the Compact.",
+      "tacticalHint": "Space Leadership 5, Ground Leadership 3, and Navigation 4 defector piloting Drifter Crow; leads heavy Compact orbital detachments in Tier 3."
     },
     {
       "id": "op_amara_syra",
@@ -740,7 +742,7 @@
       "traits": [
         {
           "id": "trait_syrani_mediator",
-          "label": "Syrani Mediator (+1 Diplomacy)",
+          "label": "Syrani Mediator (Diplomacy specialist)",
           "boostable": true,
           "trigger": "passive",
           "effects": [
@@ -754,8 +756,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Syrani Mediator",
+      "bio": "Data-monk envoy from Syra Reach who brokers neutrality pacts and tracks dormant precursor vaults.",
+      "tacticalHint": "Diplomacy 5 and Intelligence 4 Syrani scholar suited for high-leverage Charter Diplomacy (D) and Charter Petition (E) swings across Drift Expanse."
     },
     {
       "id": "op_garrett_voss",
@@ -774,7 +777,7 @@
       "homePlanetIds": [
         "pln_khorvath_forge"
       ],
-      "startsInReserve": false,
+      "startsInReserve": true,
       "tags": [
         "combat",
         "assassin"
@@ -785,7 +788,7 @@
       "traits": [
         {
           "id": "trait_strike_operative",
-          "label": "Strike Operative (+1 Elimination Mission Draw)",
+          "label": "Strike Operative (Targeted Elimination specialist)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -808,8 +811,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Strike Operative",
+      "bio": "Talia Voss's estranged cousin from Khorvath Forge, specializing in high-risk elimination raids behind Iron Veil lines.",
+      "tacticalHint": "Starts in reserve. Combat 5 and Intelligence 4 strike operative built for high-risk Targeted Elimination (A) missions behind Iron Veil lines."
     },
     {
       "id": "op_selene_teth",
@@ -828,7 +832,7 @@
       "homePlanetIds": [
         "pln_tethys_deep"
       ],
-      "startsInReserve": false,
+      "startsInReserve": true,
       "tags": [
         "navigator",
         "pelagic"
@@ -839,7 +843,7 @@
       "traits": [
         {
           "id": "trait_abyssal_guide",
-          "label": "Abyssal Guide (+2 Hiding in Liquid Environs)",
+          "label": "Abyssal Guide (Liquid-terrain stealth specialist)",
           "boostable": true,
           "trigger": "on_search_attempt",
           "when": {
@@ -859,8 +863,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Abyssal Guide",
+      "bio": "Tethyan deep-trench pilot navigating submerged supply caches where Directorate scanners fail.",
+      "tacticalHint": "Starts in reserve. Navigation 4 and Space Leadership 3 pelagic specialist tuned for liquid-terrain stealth and rapid orbital transfers."
     },
     {
       "id": "op_riven_cairn",
@@ -879,7 +884,7 @@
       "homePlanetIds": [
         "pln_far_cairn"
       ],
-      "startsInReserve": false,
+      "startsInReserve": true,
       "tags": [
         "stealth",
         "survival"
@@ -890,7 +895,7 @@
       "traits": [
         {
           "id": "trait_frontier_stalker",
-          "label": "Frontier Stalker (+2 Hiding in Wild & Fire Environs)",
+          "label": "Frontier Stalker (Wild & Fire stealth specialist)",
           "boostable": true,
           "trigger": "on_search_attempt",
           "when": {
@@ -911,8 +916,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Frontier Stalker",
+      "bio": "Solitary scout from Far Cairn who survives weeks in drift badlands without a support base.",
+      "tacticalHint": "Starts in reserve. Combat 4, Endurance 4, and Evasion 4 ranger built for wild and fire environ survival and evasion."
     },
     {
       "id": "op_ines_valen",
@@ -934,7 +940,7 @@
       "royalAffiliationIds": [
         "sov_chancellor_orla"
       ],
-      "startsInReserve": false,
+      "startsInReserve": true,
       "tags": [
         "diplomat",
         "royalty"
@@ -945,7 +951,7 @@
       "traits": [
         {
           "id": "trait_valen_patronage",
-          "label": "Valen Patronage (+1 Sovereign & Diplomacy Draw)",
+          "label": "Valen Patronage (Diplomacy & Charter Petition envoy)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -970,8 +976,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Court Diplomat",
+      "bio": "Core Meridian noble using her access to Chancellor Orla to build quiet sympathy for the Freehold charter.",
+      "tacticalHint": "Starts in reserve. Diplomacy 5 envoy affiliated with Chancellor Orla; prime choice for contesting Core Meridian court politics and Valen Court."
     },
     {
       "id": "op_malik_orv",
@@ -1013,8 +1020,9 @@
           ]
         }
       ],
-      "title": "Compact Operative",
-      "bio": "Freehold Compact specialist entering service in Tier 2–3 regional and galactic operations."
+      "title": "Combat Surgeon",
+      "bio": "Dual-trained Solis Haven medic and hull mechanic patching wounded cells in makeshift field bays.",
+      "tacticalHint": "Endurance 4, Intelligence 4, and Combat Surgeon turn-start stack healing keep injured Compact strike teams in the field across Tier 3."
     },
     {
       "id": "cmd_marcus_halden",
@@ -1032,7 +1040,6 @@
       "evasion": 2,
       "eliteOfficer": true,
       "startsInReserve": false,
-      "signatureTransportId": "trp_dir_courier_alpha",
       "tags": [
         "officer",
         "garrison"
@@ -1043,7 +1050,7 @@
       "traits": [
         {
           "id": "trait_fortified_command",
-          "label": "Fortified Command (+1 Military Combat Shift)",
+          "label": "Fortified Command",
           "boostable": false,
           "trigger": "on_military_combat",
           "effects": [
@@ -1059,7 +1066,7 @@
       ],
       "title": "Sector Marshal",
       "bio": "Seasoned Directorate garrison officer tasked with keeping Kestrel Reach orderly, taxed, and free of sedition.",
-      "tacticalHint": "Strong Ground Leadership anchors military combats and deters Compact uprisings."
+      "tacticalHint": "Leadership 4, Combat 5, and Endurance 5 anchor Directorate ground combats and Regime Purge (C) missions; flies Directorate Courier Alpha when deployed together."
     },
     {
       "id": "cmd_veronica_kess",
@@ -1077,7 +1084,6 @@
       "evasion": 3,
       "eliteOfficer": true,
       "startsInReserve": false,
-      "signatureTransportId": "trp_dir_inquisitor_yacht",
       "tags": [
         "inquisitor",
         "agent"
@@ -1088,7 +1094,7 @@
       "traits": [
         {
           "id": "trait_urban_sweep",
-          "label": "Urban Sweep (+1 Search in Urban Environs)",
+          "label": "Urban Sweep",
           "boostable": true,
           "trigger": "on_search_attempt",
           "when": {
@@ -1109,8 +1115,8 @@
         }
       ],
       "title": "ISD Inquisitor",
-      "bio": "Relentless Internal Security investigator famous for dismantling hidden courier cells across the outer rim.",
-      "tacticalHint": "High Intelligence & Search synergy. Detach from military stacks before running operative searches."
+      "bio": "Relentless Internal Security Directorate (ISD) investigator famous for dismantling hidden courier cells along the Rim Corridor.",
+      "tacticalHint": "Intelligence 4 and Combat 4 excel at searching detected Compact operatives and running ISD Surveillance (I); any eligible officer can search and becomes detected. Flies Inquisitor's Yacht when deployed together."
     },
     {
       "id": "cmd_aldrich_vorn",
@@ -1138,7 +1144,7 @@
       "traits": [
         {
           "id": "trait_loyalty_decree",
-          "label": "Loyalty Decree (+1 Pacify Uprising Draw)",
+          "label": "Loyalty Decree",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -1163,7 +1169,7 @@
       ],
       "title": "Political Commissar",
       "bio": "Orthodox Directorate envoy wielding patronage, propaganda, and harsh reprisals to roll back planetary unrest.",
-      "tacticalHint": "Primary Stop Rebellion (2 R) and loyalist Diplomacy specialist."
+      "tacticalHint": "Diplomacy 4 makes him the Directorate's strongest envoy in Tier 1. Pacify Uprising (2 R) has no attribute bonus, so any officer can lead it."
     },
     {
       "id": "cmd_helena_drake",
@@ -1191,7 +1197,7 @@
       "traits": [
         {
           "id": "trait_orbital_cordon",
-          "label": "Orbital Cordon (+1 Navigation)",
+          "label": "Orbital Cordon",
           "boostable": true,
           "trigger": "passive",
           "effects": [
@@ -1207,7 +1213,7 @@
       ],
       "title": "Orbital Patrol Captain",
       "bio": "Sharp naval tactician specializing in blockade interdiction and rapid orbital response along the Kestrel lanes.",
-      "tacticalHint": "Reserve commander strengthening space leadership and orbital patrol coordination."
+      "tacticalHint": "Navigation 4, Combat 4, and Leadership 3 give the Directorate a fast pool-transport pilot and versatile garrison leader."
     },
     {
       "id": "cmd_cassian_ruth",
@@ -1235,7 +1241,7 @@
       "traits": [
         {
           "id": "trait_wild_pursuit",
-          "label": "Wild Pursuit (+1 Search in Wild Environs)",
+          "label": "Wild Pursuit",
           "boostable": true,
           "trigger": "on_search_attempt",
           "when": {
@@ -1257,12 +1263,12 @@
         }
       ],
       "title": "ISD Field Tracker",
-      "bio": "Visor-equipped wilderness hunter trained to flush rebel cells out of canopy wetlands and strip-mine basins.",
-      "tacticalHint": "Reserve counter-insurgency specialist ideal for sweeping detected wild-terrain operatives."
+      "bio": "Internal Security Directorate (ISD) wilderness hunter equipped with thermal visors to flush Compact cells out of canopy wetlands and strip-mine basins.",
+      "tacticalHint": "Combat 5, Endurance 4, and Intelligence 4 make Ruth a lethal counter-insurgency hunter on searches and Sanction Target (A) missions."
     },
     {
       "id": "cmd_tiberius_varn",
-      "name": "High Admiral Varn",
+      "name": "High Admiral Breyer",
       "role": "hegemony",
       "characterClass": "commander",
       "combat": 4,
@@ -1286,7 +1292,7 @@
       "traits": [
         {
           "id": "trait_fleet_supremacy",
-          "label": "Fleet Supremacy (+1 Military Combat Shift)",
+          "label": "Fleet Supremacy (Military Combat tactician)",
           "boostable": false,
           "trigger": "on_military_combat",
           "effects": [
@@ -1300,8 +1306,9 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "High Admiral",
+      "bio": "Veteran Rim Corridor fleet commander prioritizing orbital supremacy and tight hyperlane blockades.",
+      "tacticalHint": "Elite officer with Space Leadership 5 and Navigation 4; anchors Directorate orbital battle groups and patrol interceptions across Rim Corridor."
     },
     {
       "id": "cmd_sylvia_marn",
@@ -1329,7 +1336,7 @@
       "traits": [
         {
           "id": "trait_provincial_mandate",
-          "label": "Provincial Mandate (+1 Diplomacy Mission Draw)",
+          "label": "Provincial Mandate (Diplomacy specialist)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -1352,8 +1359,9 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "Provincial Governor",
+      "bio": "Calculating Core-appointed prefect balancing tax quotas, civic propaganda, and loyalty enforcement.",
+      "tacticalHint": "Diplomacy 5 and Intelligence 4 governor focused on Directorate Envoy (D) rollbacks and holding key provincial loyalty tracks."
     },
     {
       "id": "cmd_gideon_khor",
@@ -1381,7 +1389,7 @@
       "traits": [
         {
           "id": "trait_shock_assault",
-          "label": "Shock Assault (+1 Military Combat Shift)",
+          "label": "Shock Assault (Military Combat tactician)",
           "boostable": false,
           "trigger": "on_military_combat",
           "effects": [
@@ -1395,8 +1403,9 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "Assault Colonel",
+      "bio": "Shock-infantry commander famed for breaking fortified insurgent cells inside industrial foundries.",
+      "tacticalHint": "Combat 5, Endurance 5, and Ground Leadership 4 assault colonel built to spearhead heavy Directorate ground actions and suppress uprisings."
     },
     {
       "id": "cmd_nadia_crane",
@@ -1424,7 +1433,7 @@
       "traits": [
         {
           "id": "trait_sanction_hunter",
-          "label": "Sanction Hunter (+1 Sanction Target Draw)",
+          "label": "Sanction Hunter (Sanction Target specialist)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -1447,8 +1456,9 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "Covert Hunter",
+      "bio": "Off-ledger Internal Security operative dispatched from reserves to silence high-value Compact leaders.",
+      "tacticalHint": "Starts in reserve. Combat 5 and Intelligence 5 covert hunter optimized for operative searches and Sanction Target (A) missions."
     },
     {
       "id": "cmd_octavius_greene",
@@ -1476,7 +1486,7 @@
       "traits": [
         {
           "id": "trait_theater_coordination",
-          "label": "Theater Coordination (+1 Leadership)",
+          "label": "Theater Coordination (Command Leadership specialist)",
           "boostable": false,
           "trigger": "passive",
           "effects": [
@@ -1490,8 +1500,9 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "Grand Marshal",
+      "bio": "Supreme Directorate strategist defending Aurelia Prime and directing theater-wide counter-insurgency.",
+      "tacticalHint": "Elite supreme commander with Ground Leadership 5, Space Leadership 4, and Endurance 5; anchors Central Seat defense and major multi-domain offensives."
     },
     {
       "id": "cmd_beatrice_lor",
@@ -1519,7 +1530,7 @@
       "traits": [
         {
           "id": "trait_isd_dragnet",
-          "label": "ISD Dragnet (+1 Surveillance & Inquiry Draw)",
+          "label": "ISD Dragnet (Surveillance & ISD Interrogation coordinator)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -1544,8 +1555,9 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "Director of Security",
+      "bio": "Head of the Internal Security Directorate coordinating interrogation networks and sector-wide sweeps.",
+      "tacticalHint": "Intelligence 5 and Diplomacy 4 ISD director; best deployed for prisoner questioning (Q), HQ sweeps, and sector surveillance in Tier 3."
     },
     {
       "id": "cmd_darius_kane",
@@ -1573,7 +1585,7 @@
       "traits": [
         {
           "id": "trait_orbital_barrage",
-          "label": "Orbital Barrage (+1 Orbital Strike Draw)",
+          "label": "Orbital Barrage (Orbital Bombardment commander)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -1585,7 +1597,7 @@
           "effects": [
             {
               "kind": "modify_stat",
-              "stat": "mission_bonus_draws",
+              "stat": "leadership",
               "delta": 1,
               "missionCodeFilter": [
                 "J"
@@ -1596,8 +1608,9 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "Dreadnought Admiral",
+      "bio": "Heavy-fleet flag officer held in reserve until orbital assaults or siege bombardments are authorized.",
+      "tacticalHint": "Starts in reserve. Space Leadership 5 and Navigation 4 dreadnought flag officer tuned for Tier 3 Orbital Bombardment (J) and heavy fleet actions."
     },
     {
       "id": "cmd_valeria_sorn",
@@ -1625,7 +1638,7 @@
       "traits": [
         {
           "id": "trait_directorate_envoy",
-          "label": "Directorate Envoy (+1 Diplomacy & Sovereign Draw)",
+          "label": "Sovereign Negotiator (Diplomacy & Directorate Mandate envoy)",
           "boostable": true,
           "trigger": "on_declare_mission",
           "when": {
@@ -1650,8 +1663,12 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "Sovereign Negotiator",
+      "bio": "Aristocratic Directorate negotiator kept on standby to sway wavering regional sovereigns.",
+      "royalAffiliationIds": [
+        "sov_chancellor_orla"
+      ],
+      "tacticalHint": "Starts in reserve. Diplomacy 5 negotiator affiliated with Chancellor Orla; excels at swaying wavering regional sovereigns via Directorate Mandate (E)."
     },
     {
       "id": "cmd_lorenz_falk",
@@ -1679,7 +1696,7 @@
       "traits": [
         {
           "id": "trait_frontier_enforcer",
-          "label": "Frontier Enforcer (+1 Search)",
+          "label": "Frontier Enforcer (Counter-insurgency Search specialist)",
           "boostable": true,
           "trigger": "on_search_attempt",
           "effects": [
@@ -1693,8 +1710,9 @@
           ]
         }
       ],
-      "title": "Directorate Officer",
-      "bio": "Veteran Sovereign Directorate personnel entering service in Tier 2–3 regional and galactic operations."
+      "title": "Frontier Major",
+      "bio": "Pragmatic garrison enforcer deployed to clamp down on newly ignited border uprisings.",
+      "tacticalHint": "Starts in reserve. Combat 5 and Ground Leadership 3 frontier officer suited for reinforcing contested garrisons and running follow-up surface sweeps."
     }
   ]
 }

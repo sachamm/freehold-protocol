@@ -6,8 +6,8 @@ Thank you for helping build **Freehold Protocol**!
 
 Before opening a PR, read [docs/CLEAN_ROOM_AND_LEGAL.md](docs/CLEAN_ROOM_AND_LEGAL.md):
 
-- All lore, names, prose, scenario setups, and artwork must be **100% original**.
-- **Never** copy text, proper nouns, scans, or assets from *Freedom in the Galaxy*, *Star Wars*, or any other third-party game or franchise.
+- All lore, names, prose, briefings, and artwork must be **100% original** (deck frequencies and Classic-preset setup values follow established genre mechanics per `CLEAN_ROOM_AND_LEGAL.md`).
+- **Never** copy text, proper nouns, scans, or assets from any third-party tabletop wargame, film, novel, or franchise.
 - Every media file added to `assets/` must be documented in `assets/SOURCES.md`.
 - Engine code, rules logic, and AI belong in [starcell-engine](https://github.com/sachamm/starcell-engine), not in this repository.
 

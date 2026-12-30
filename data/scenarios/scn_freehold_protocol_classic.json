@@ -3,13 +3,14 @@
     {
       "id": "scn_freehold_protocol_classic",
       "name": "Freehold Protocol (Classic Fixed HQ)",
-      "description": "Coming in Tier 3 Expansion — The classic fixed-base galactic preset where the Hidden HQ never relocates and 9 intelligence gains force mandatory disclosure.",
+      "description": "Coming in Tier 3 Expansion — The classic fixed-base galactic preset where the fixed Command Cell never relocates and 9 intelligence gains force mandatory disclosure.",
       "difficultyLabel": "Tier 3 · Classic Fixed HQ Preset",
       "estimatedMinutes": "4–8 hours",
       "briefing": {
-        "summary": "Experience the full 32-system galactic campaign under traditional fixed-headquarters rules. Every Hegemony intelligence breakthrough eliminates two candidate planets until disclosure forces a climactic showdown.",
-        "insurgentObjective": "Protect your fixed Command Cell while racing to 26+ territorial VP before Game Turn 20 ends.",
-        "hegemonyObjective": "Stack 9 intelligence gains to pinpoint the Hidden HQ, isolate Compact-held worlds, and suppress the rebellion."
+        "summary": "Fight across all four provinces and thirty-two star systems under traditional fixed-headquarters rules, where the Compact Command Cell can never relocate once selected. Sixteen Compact operatives begin active operations while four remain in reserve (twenty total), contesting Strategic Assignments, taxation cycles, and seven active planetary secrets across the frontier. Every Directorate intelligence breakthrough eliminates up to two remaining candidate worlds until the ninth gain forces mandatory disclosure of the fixed Command Cell. Guard your sanctuary tightly, spread rebellion across distant capitals and homeworlds, and build twenty-six territorial VP before turn twenty concludes or Directorate fleets isolate every Compact stronghold.",
+        "insurgentObjective": "You start with zero controlled worlds: if the Directorate exposes the fixed Command Cell while you control zero worlds, you lose immediately; deploying purchased units at the Cell or upgrading its Defense Base reveals it (restoring a down base is safe). Protect your fixed Command Cell while reaching 26+ territorial VP at any Directorate Player Turn checkpoint or at the turn 20 deadline.",
+        "hegemonyObjective": "Hold the Compact below 26 VP through turn 20, immediately neutralize all active Compact operatives, or expose the fixed Command Cell (by stacking 9 intelligence gains or after a Compact self-disclosing deployment/base upgrade) while leaving zero Compact-controlled worlds.",
+        "historicalNote": "Archival Dossier 03-C — Before mobile cell relays matured, early Compact command cells operated from single fixed frontier sanctuaries under relentless Directorate sweeps."
       },
       "setupMode": "early_uprising",
       "ruleset": {
@@ -49,7 +50,10 @@
         }
       },
       "turnLimit": 20,
-      "expectedTurnBand": [14, 20],
+      "expectedTurnBand": [
+        14,
+        20
+      ],
       "activeProvinceIds": [
         "prov_core_meridian",
         "prov_rim_corridor",
@@ -102,11 +106,8 @@
         "sec_dormant_minefield",
         "sec_isd_listening_trap",
         "sec_smuggler_armory",
-        "sec_precursor_fuel_vault",
         "sec_mariner_covenant",
-        "sec_canopy_wardens",
         "sec_syrani_cipher_vault",
-        "sec_directorate_black_file",
         "sec_spore_bloom_hazard",
         "sec_beacon_sanctuary"
       ],
@@ -134,20 +135,51 @@
         "cmd_nadia_crane",
         "cmd_darius_kane",
         "cmd_valeria_sorn",
-        "cmd_lorenz_falk"
+        "cmd_lorenz_falk",
+        "op_garrett_voss",
+        "op_selene_teth",
+        "op_riven_cairn",
+        "op_ines_valen"
       ],
       "startingForces": {
         "hegemony": {
           "units": [
-            { "unitTemplateId": "unit_heg_militia", "count": 16 },
-            { "unitTemplateId": "unit_heg_patrol_corvette", "count": 8 },
-            { "unitTemplateId": "unit_heg_line_regiment", "count": 8 },
-            { "unitTemplateId": "unit_heg_isd_hunters", "count": 4 },
-            { "unitTemplateId": "unit_heg_iron_vanguard", "count": 4 },
-            { "unitTemplateId": "unit_heg_carrier_wing", "count": 4 },
-            { "unitTemplateId": "unit_heg_dreadnought_group", "count": 3 },
-            { "unitTemplateId": "unit_heg_siege_barrage", "count": 2 },
-            { "unitTemplateId": "unit_heg_worldbreaker_array", "count": 1 }
+            {
+              "unitTemplateId": "unit_heg_militia",
+              "count": 16
+            },
+            {
+              "unitTemplateId": "unit_heg_patrol_corvette",
+              "count": 8
+            },
+            {
+              "unitTemplateId": "unit_heg_line_regiment",
+              "count": 8
+            },
+            {
+              "unitTemplateId": "unit_heg_isd_hunters",
+              "count": 4
+            },
+            {
+              "unitTemplateId": "unit_heg_iron_vanguard",
+              "count": 4
+            },
+            {
+              "unitTemplateId": "unit_heg_carrier_wing",
+              "count": 4
+            },
+            {
+              "unitTemplateId": "unit_heg_dreadnought_group",
+              "count": 3
+            },
+            {
+              "unitTemplateId": "unit_heg_siege_barrage",
+              "count": 2
+            },
+            {
+              "unitTemplateId": "unit_heg_worldbreaker_array",
+              "count": 1
+            }
           ],
           "operativeIds": [
             "cmd_marcus_halden",
@@ -170,13 +202,34 @@
         },
         "insurgent": {
           "units": [
-            { "unitTemplateId": "unit_ins_uprising_militia", "count": 4 },
-            { "unitTemplateId": "unit_ins_civic_cell", "count": 3 },
-            { "unitTemplateId": "unit_ins_frontier_rangers", "count": 3 },
-            { "unitTemplateId": "unit_ins_raider_corvette", "count": 3 },
-            { "unitTemplateId": "unit_ins_blockade_runner", "count": 3 },
-            { "unitTemplateId": "unit_ins_compact_commandos", "count": 2 },
-            { "unitTemplateId": "unit_ins_badlands_raiders", "count": 2 }
+            {
+              "unitTemplateId": "unit_ins_uprising_militia",
+              "count": 4
+            },
+            {
+              "unitTemplateId": "unit_ins_civic_cell",
+              "count": 3
+            },
+            {
+              "unitTemplateId": "unit_ins_frontier_rangers",
+              "count": 3
+            },
+            {
+              "unitTemplateId": "unit_ins_raider_corvette",
+              "count": 3
+            },
+            {
+              "unitTemplateId": "unit_ins_blockade_runner",
+              "count": 3
+            },
+            {
+              "unitTemplateId": "unit_ins_compact_commandos",
+              "count": 2
+            },
+            {
+              "unitTemplateId": "unit_ins_badlands_raiders",
+              "count": 2
+            }
           ],
           "operativeIds": [
             "op_talia_voss",
@@ -194,10 +247,6 @@
             "op_lyra_chen",
             "op_soren_krell",
             "op_amara_syra",
-            "op_garrett_voss",
-            "op_selene_teth",
-            "op_riven_cairn",
-            "op_ines_valen",
             "op_malik_orv"
           ],
           "transportIds": [
@@ -215,7 +264,7 @@
             "pos_pulse_sabre",
             "pos_breach_charges",
             "pos_orbital_relay_slate",
-            "pos_signal_scrambler",
+            "pos_hushfield_emitter",
             "pos_pdb_spoof_beacon",
             "pos_cipher_key_matrix",
             "pos_med_nanokit",
@@ -232,7 +281,11 @@
           "role": "hegemony",
           "trigger": {
             "kind": "on_turns",
-            "turns": [5, 10, 15]
+            "turns": [
+              5,
+              10,
+              15
+            ]
           },
           "unitTemplateId": "unit_heg_dreadnought_group",
           "count": 1
@@ -240,29 +293,40 @@
       ],
       "victorySchedule": {
         "vpThreshold": 26,
-        "insurgentControlledPlanet": 2,
-        "rebellionPlanet": 1,
+        "insurgentControlledPlanet": 1,
+        "rebellionPlanet": 0,
         "unrestNonRebellionPlanet": 0,
         "patrioticPlanet": 0,
-        "killedEnemyOperative": 1,
-        "killedFriendlyOperative": -1,
-        "capturedEnemyOperative": 1,
-        "capturedFriendlyOperative": -1,
-        "insurgentIntelObjective": 1,
-        "hegemonyIntelObjective": -1
+        "killedEnemyOperative": 0,
+        "killedFriendlyOperative": 0,
+        "capturedEnemyOperative": 0,
+        "capturedFriendlyOperative": 0,
+        "insurgentIntelObjective": 0,
+        "hegemonyIntelObjective": 0
       },
       "instantVictory": {
-        "insurgent": {
-          "kind": "specific_planet_plus_others_controlled",
-          "role": "insurgent",
-          "planetId": "pln_aurelia_prime",
-          "otherCount": 10
-        },
         "hegemony": {
-          "kind": "all_of",
+          "kind": "any_of",
           "predicates": [
-            { "kind": "hq_revealed" },
-            { "kind": "controlled_planet_count", "role": "insurgent", "op": "eq", "count": 0 }
+            {
+              "kind": "all_of",
+              "predicates": [
+                {
+                  "kind": "hq_revealed"
+                },
+                {
+                  "kind": "controlled_planet_count",
+                  "role": "insurgent",
+                  "op": "eq",
+                  "count": 0
+                }
+              ]
+            },
+            {
+              "kind": "min_operatives_neutralized",
+              "targetRole": "insurgent",
+              "count": "all"
+            }
           ]
         }
       },
@@ -271,12 +335,19 @@
           {
             "id": "instant_exposed_hq_zero_planets",
             "winner": "hegemony",
-            "evaluationWindow": "end_of_hegemony_player_turn",
+            "evaluationWindow": "immediate",
             "condition": {
               "kind": "all_of",
               "predicates": [
-                { "kind": "hq_revealed" },
-                { "kind": "controlled_planet_count", "role": "insurgent", "op": "eq", "count": 0 }
+                {
+                  "kind": "hq_revealed"
+                },
+                {
+                  "kind": "controlled_planet_count",
+                  "role": "insurgent",
+                  "op": "eq",
+                  "count": 0
+                }
               ]
             }
           },
@@ -317,7 +388,9 @@
             {
               "scoringRole": "insurgent",
               "metric": "controlled_planets_weighted",
-              "subject": { "kind": "all_planets" },
+              "subject": {
+                "kind": "all_planets"
+              },
               "weight": 1
             }
           ]

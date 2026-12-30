@@ -6,6 +6,7 @@
   "scenarioIds": [
     "scn_freehold_protocol"
   ],
+  "notes": "Unmeasured Phase 3 design targets: the pinned verifier ships a Tier 1 heuristic AI only, so Tier 3 win bands, turn bands, and mission-diversity gates remain open until the Phase 3 Arena search planner lands.",
   "pairedSeeds": 1300,
   "roleSwappedPairs": true,
   "tostEquivalenceBand": [0.45, 0.55],
@@ -73,7 +74,20 @@
     "profiles": [
       "bait_decoy_spam",
       "stalling",
-      "reload_probing"
+      "reload_probing",
+      "hq_shuffle_loops"
     ]
+  },
+  "missionDiversitySpec": {
+    "countingUnit": "accepted_mission_groups",
+    "grouping": "role_specific_tier3_definitions",
+    "shareGrouping": "role_specific_tier3_definitions",
+    "evaluationScope": "per_scenario",
+    "personality": "balanced",
+    "categoryCount": 26,
+    "pooling": "both_roles_across_weighted_difficulty_pairings",
+    "normalization": "shannon_entropy_div_ln_K",
+    "difficultyWeighting": "uses difficultyPairings weights",
+    "certificationStatus": "open_phase3_arena_target"
   }
 }

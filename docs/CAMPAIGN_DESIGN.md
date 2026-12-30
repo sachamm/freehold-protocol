@@ -14,16 +14,17 @@ You start outgunned, scattered, and operating from the shadows:
 
 ## Locked Tiered Scenario Ladder
 
-Per [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) §2.2, *Freehold Protocol* ships with three escalating scenarios locked to Starcell Engine's three mechanical tiers:
+Per [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) §2.2, *Freehold Protocol* ships with three escalating tiers across seven declarative scenario files:
 
-1. **Scenario 1 — "First Spark" (`star_system`, Tier 1, `hqMode: "disabled"`):**
-   - Authored inside the 5-system **Kestrel Marches** border sector as lore background geography; **plays on 1 active star system (`sys_kestrel_reach`) with exactly 3 active planets** (`pln_kestrel_prime`, `pln_verdigris`, `pln_thalassa_iv`).
-   - Covers all 6 terrain specializations mapped to `urban` | `wild` | `special` environs, initial PDB levels/postures, loyalty tracks, local populace profiles, unique fauna, and Tier 1 covert missions.
-   - Ideal for learning covert operations, planetary environs, opposing search sweeps, and verifying early engine milestones.
-2. **Scenario 2 — "Rim Corridor" (`province`, Tier 2, `hqMode: "relocatable_extension"`):**
+1. **Tier 1 — Kestrel Reach (`star_system`, `hqMode` disabled):**
+   - **First Spark (`scn_first_spark.json`)** — Introductory 6-turn early uprising (`recommendedTutorial: true`, PDBs 1/0/0 Up, 6 VP threshold).
+   - **Kestrel Flashpoint (`scn_kestrel_flashpoint.json`)** — Escalated 7-turn late uprising with Verdigris already under Compact control, Kestrel Prime at Level 2 Up, scheduled Directorate reinforcements on turns 2/4/6, and 17 VP threshold.
+   - **First Spark Classic (`scn_first_spark_classic.json`)** & **Kestrel Flashpoint Classic (`scn_kestrel_flashpoint_classic.json`)** — Hard / Very Hard Classic-Format Challenge presets featuring austere starting rosters, elite officers, PDB levels (`2/1/0` and `2/1/1`), zero starting gear, and steep asymmetric victory thresholds (`12` and `20` VP) on Kestrel Reach's original 3-world / 6-terrain geography and shared 24-item possession catalog.
+   - Authored inside the 5-system **Kestrel Marches** border sector as lore background geography; plays on **1 active star system (`sys_kestrel_reach`) with 3 active planets** (`pln_kestrel_prime`, `pln_verdigris`, `pln_thalassa_iv`), covering all 6 terrain specializations mapped to `urban` | `wild` | `special` environs (`fire` → `special`).
+2. **Tier 2 — "Rim Corridor" (`scn_rim_corridor.json`, `province`, `hqMode: "relocatable_extension"`):**
    - **1 full regional province (`prov_rim_corridor`, 12 star systems)** including `sys_kestrel_reach`, the provincial capital (`pln_vanguard_station`), inter-system hyperjump corridors, star-faring polities (`pol_velari`, `pol_korran`), regional sovereigns, orbital interception, and mid-scale fleet actions.
-   - Uses full Tier 2 Province mechanics **plus** the opt-in `relocatable_extension` Hidden HQ module.
-3. **Scenario 3 — "Freehold Protocol" (`galactic`, Tier 3, `hqMode: "relocatable_extension"` default & `"fixed_baseline"` classic preset):**
+   - Uses full Tier 2 Province mechanics **plus** the opt-in `relocatable_extension` Hidden Command Cell (HQ) module.
+3. **Tier 3 — "Freehold Protocol" (`scn_freehold_protocol.json` & `scn_freehold_protocol_classic.json`, `galactic`, `hqMode: "relocatable_extension"` default & `"fixed_baseline"` classic preset):**
    - **Full 4-province, 32-system galactic map** (`prov_core_meridian`, `prov_rim_corridor`, `prov_iron_veil`, `prov_drift_expanse`), complete 20-operative Freehold and 14-commander Directorate rosters, 6 regional sovereigns, 10 planetary secret archetypes, Galactic Events, Strategic Assignments, taxation/maintenance, and long-horizon victory conditions.
 
 ## Future Hegemony Campaign Compatibility

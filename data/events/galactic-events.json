@@ -18,22 +18,22 @@
     {
       "id": "gev_directorate_excise_audit",
       "name": "Directorate Excise Audit",
-      "targetPhase": "resource_admin",
+      "targetPhase": "galactic_events",
       "visibility": "public",
-      "duration": "until_game_turn_end",
+      "duration": "immediate",
       "effects": [
         {
-          "kind": "shift_loyalty",
-          "delta": 1,
-          "direction": "toward_insurgent",
-          "allowTriggerRebellion": false
+          "kind": "adjust_resource",
+          "target": "hegemony",
+          "currency": "resources",
+          "delta": 4
         }
       ]
     },
     {
       "id": "gev_admiralty_fleet_review",
-      "name": "Admiralty Fleet Review",
-      "targetPhase": "strategic_assignment",
+      "name": "Admiralty Grid Inspection",
+      "targetPhase": "pt2_hegemony",
       "visibility": "public",
       "duration": "until_game_turn_end",
       "effects": [
@@ -46,7 +46,7 @@
     },
     {
       "id": "gev_velari_beacon_outage",
-      "name": "Velari Beacon Outage",
+      "name": "Velari Sensor Blackout",
       "targetPhase": "interplanetary_move",
       "visibility": "public",
       "duration": "until_game_turn_end",
@@ -62,7 +62,7 @@
     {
       "id": "gev_korran_foundry_strike",
       "name": "Korran Foundry Strike",
-      "targetPhase": "resource_admin",
+      "targetPhase": "galactic_events",
       "visibility": "public",
       "duration": "immediate",
       "effects": [
@@ -74,12 +74,23 @@
     {
       "id": "gev_syrani_archive_leak",
       "name": "Syrani Archive Leak",
-      "targetPhase": "galactic_events",
+      "targetPhase": "pt1_insurgent",
       "visibility": "public",
-      "duration": "immediate",
+      "duration": "until_game_turn_end",
       "effects": [
         {
-          "kind": "set_intel_objective"
+          "kind": "conditional",
+          "when": {
+            "kind": "actor_role",
+            "role": "insurgent"
+          },
+          "then": [
+            {
+              "kind": "reveal_enemy_military",
+              "scope": "planet",
+              "duration": "turn"
+            }
+          ]
         }
       ]
     },
@@ -101,13 +112,22 @@
     {
       "id": "gev_isd_counter_sweep",
       "name": "ISD Counter-Sweep Directive",
-      "targetPhase": "opposing_search",
+      "targetPhase": "galactic_events",
       "visibility": "public",
-      "duration": "until_game_turn_end",
+      "duration": "immediate",
       "effects": [
         {
-          "kind": "detect_operatives",
-          "scope": "enemy_on_planet"
+          "kind": "conditional",
+          "when": {
+            "kind": "actor_role",
+            "role": "hegemony"
+          },
+          "then": [
+            {
+              "kind": "detect_operatives",
+              "scope": "enemy_on_planet"
+            }
+          ]
         }
       ]
     },
@@ -129,57 +149,80 @@
     {
       "id": "gev_smuggler_corridor_opening",
       "name": "Smuggler Corridor Opening",
-      "targetPhase": "missions",
+      "targetPhase": "galactic_events",
       "visibility": "public",
       "duration": "immediate",
       "effects": [
         {
-          "kind": "acquire_possession",
-          "count": 1
+          "kind": "adjust_resource",
+          "target": "insurgent",
+          "currency": "resources",
+          "delta": 4
         }
       ]
     },
     {
       "id": "gev_rimward_garrison_mutiny",
-      "name": "Rimward Garrison Mutiny",
-      "targetPhase": "galactic_events",
+      "name": "Sector Garrison Mutiny",
+      "targetPhase": "pt1_insurgent",
       "visibility": "public",
-      "duration": "immediate",
+      "duration": "until_game_turn_end",
       "effects": [
         {
-          "kind": "eliminate_enemy_units",
-          "maxUnits": 1,
-          "staticMilitiaOnly": true,
-          "targetScope": "planet",
-          "chooser": "random"
+          "kind": "conditional",
+          "when": {
+            "kind": "actor_role",
+            "role": "insurgent"
+          },
+          "then": [
+            {
+              "kind": "eliminate_enemy_units",
+              "maxUnits": 1,
+              "staticMilitiaOnly": true,
+              "targetScope": "planet",
+              "chooser": "random"
+            }
+          ]
         }
       ]
     },
     {
       "id": "gev_directorate_atrocity_authorization",
-      "name": "Atrocity Protocol Authorization",
+      "name": "Punitive Levy Order",
       "targetPhase": "galactic_events",
       "visibility": "public",
-      "duration": "permanent",
+      "duration": "immediate",
       "effects": [
         {
-          "kind": "shift_loyalty",
-          "delta": 1,
-          "direction": "toward_insurgent",
-          "allowTriggerRebellion": false
+          "kind": "adjust_resource",
+          "target": "hegemony",
+          "currency": "resources",
+          "delta": 2
+        },
+        {
+          "kind": "adjust_resource",
+          "target": "insurgent",
+          "currency": "resources",
+          "delta": -2
         }
       ]
     },
     {
       "id": "gev_orbital_grid_calibration",
       "name": "Orbital Grid Calibration",
-      "targetPhase": "movement_start",
+      "targetPhase": "galactic_events",
       "visibility": "public",
-      "duration": "until_game_turn_end",
+      "duration": "immediate",
       "effects": [
         {
           "kind": "modify_pdb_level",
           "owner": "actor",
+          "delta": 1,
+          "effectiveOnly": true
+        },
+        {
+          "kind": "modify_pdb_level",
+          "owner": "opponent",
           "delta": 1,
           "effectiveOnly": true
         }
@@ -187,14 +230,16 @@
     },
     {
       "id": "gev_free_port_amnesty",
-      "name": "Free-Port Charter Amnesty",
-      "targetPhase": "missions",
+      "name": "Free-Port Trade Rebate",
+      "targetPhase": "galactic_events",
       "visibility": "public",
       "duration": "immediate",
       "effects": [
         {
-          "kind": "recruit_operative",
-          "count": 1
+          "kind": "adjust_resource",
+          "target": "insurgent",
+          "currency": "resources",
+          "delta": 2
         }
       ]
     },
@@ -215,8 +260,8 @@
     },
     {
       "id": "gev_precursor_sensor_storm",
-      "name": "Precursor Sensor Storm",
-      "targetPhase": "opposing_search",
+      "name": "Precursor Quietus Field",
+      "targetPhase": "missions",
       "visibility": "public",
       "duration": "until_game_turn_end",
       "effects": [

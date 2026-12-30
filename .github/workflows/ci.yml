@@ -93,10 +93,10 @@ jobs:
         working-directory: engine
         run: node dist/scripts/check-deck-balance.js --target "$GITHUB_WORKSPACE/campaign"
 
-      - name: Multi-tier headless smoke test (all 5 scenarios)
+      - name: Multi-tier headless smoke test (all 7 scenarios)
         working-directory: engine
         run: |
-          for scenario in scn_first_spark scn_kestrel_flashpoint scn_rim_corridor scn_freehold_protocol scn_freehold_protocol_classic; do
+          for scenario in scn_first_spark scn_kestrel_flashpoint scn_first_spark_classic scn_kestrel_flashpoint_classic scn_rim_corridor scn_freehold_protocol scn_freehold_protocol_classic; do
             echo "=== Smoke test: $scenario (5 seeds) ==="
             node dist/scripts/smoke-tiers.js --campaign "$GITHUB_WORKSPACE/campaign" --scenario "$scenario" --seeds 5
           done

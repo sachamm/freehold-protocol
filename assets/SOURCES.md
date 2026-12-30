@@ -27,6 +27,9 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/icons/unit_ins_blockade_runner.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Blockade Runner (`unit_ins_blockade_runner`) |
 | `assets/icons/unit_ins_compact_commandos.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Compact Commandos (`unit_ins_compact_commandos`) |
 | `assets/icons/unit_ins_badlands_raiders.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original unit icon for Badlands Raider Column (`unit_ins_badlands_raiders`) |
+| `assets/icons/unit_ins_underlevel_runners.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Iteration 1 original unit icon for Underlevel Runners (`unit_ins_underlevel_runners`) |
+| `assets/icons/unit_ins_tidebreak_crew.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Iteration 1 original unit icon for Tidebreak Crew (`unit_ins_tidebreak_crew`) |
+| `assets/icons/unit_ins_ridgewind_detachment.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Iteration 1 original unit icon for Ridgewind Detachment (`unit_ins_ridgewind_detachment`) |
 | `assets/icons/mission_S.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Sabotage (`S`) |
 | `assets/icons/mission_D.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Diplomacy (`D`) |
 | `assets/icons/mission_R_start.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Ignite Uprising (`R_start`) |
@@ -37,7 +40,7 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/icons/mission_A.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Targeted Elimination / Sanction Target (`A`) |
 | `assets/icons/mission_B.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Establish Safehouse (`B`) |
 | `assets/icons/mission_T.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Turn Garrison (`T`) |
-| `assets/icons/mission_G.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Recruit Operative (`G`) |
+| `assets/icons/mission_G.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Recruit Compact Cell / Commission Officer (`G`) |
 | `assets/icons/mission_P.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original mission glyph for Acquire Contraband (`P`) |
 | `assets/icons/terrain_arcology.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original terrain icon for Arcology Sprawl (`terr_arcology`) |
 | `assets/icons/terrain_foundry.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original terrain icon for Industrial Foundry (`terr_foundry`) |
@@ -58,19 +61,19 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/icons/trp_hegemony.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Sovereign Directorate personal transports |
 | `assets/icons/cr_unique.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Unique Creature encounters |
 | `assets/icons/pop_sentry.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original category glyph for Auto-Sentry fallback encounters |
-| `assets/portraits/portrait_op_talia_voss.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Talia Voss (`op_talia_voss`) |
-| `assets/portraits/portrait_op_bren_kalloway.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Bren Kalloway (`op_bren_kalloway`) |
-| `assets/portraits/portrait_op_mira_solen.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Mira Solen (`op_mira_solen`) |
-| `assets/portraits/portrait_op_corin_hale.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Corin Hale (`op_corin_hale`) |
-| `assets/portraits/portrait_op_vesper_lin.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Vesper Lin (`op_vesper_lin`) |
-| `assets/portraits/portrait_op_dax_morr.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Dax Morr (`op_dax_morr`) |
-| `assets/portraits/portrait_op_sera_kade.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Sera Kade (`op_sera_kade`) |
+| `assets/portraits/portrait_op_talia_voss.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Original stylized vector dossier portrait for Talia Voss (`op_talia_voss`); updated with octagonal `<clipPath>` framing |
+| `assets/portraits/portrait_op_bren_kalloway.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Original stylized vector dossier portrait for Bren Kalloway (`op_bren_kalloway`); updated with octagonal `<clipPath>` framing |
+| `assets/portraits/portrait_op_mira_solen.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Original stylized vector dossier portrait for Mira Solen (`op_mira_solen`); updated with octagonal `<clipPath>` framing |
+| `assets/portraits/portrait_op_corin_hale.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Original stylized vector dossier portrait for Corin Hale (`op_corin_hale`); updated with octagonal `<clipPath>` framing |
+| `assets/portraits/portrait_op_vesper_lin.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Original stylized vector dossier portrait for Vesper Tarn (`op_vesper_lin`); updated with octagonal `<clipPath>` framing and violet phase-scarf |
+| `assets/portraits/portrait_op_dax_morr.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Original stylized vector dossier portrait for Dax Morr (`op_dax_morr`); updated with octagonal `<clipPath>` framing |
+| `assets/portraits/portrait_op_sera_kade.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Original stylized vector dossier portrait for Sera Kade (`op_sera_kade`); updated with octagonal `<clipPath>` framing |
 | `assets/portraits/portrait_cmd_marcus_halden.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Sector Marshal Halden (`cmd_marcus_halden`) |
 | `assets/portraits/portrait_cmd_veronica_kess.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Inquisitor Kess (`cmd_veronica_kess`) |
 | `assets/portraits/portrait_cmd_aldrich_vorn.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Commissar Vorn (`cmd_aldrich_vorn`) |
 | `assets/portraits/portrait_cmd_helena_drake.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Captain Drake (`cmd_helena_drake`) |
 | `assets/portraits/portrait_cmd_cassian_ruth.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original stylized vector dossier portrait for Agent Ruth (`cmd_cassian_ruth`) |
-| `assets/maps/map_sys_kestrel_reach.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original Survey-Plate star system chart for Kestrel Reach (`sys_kestrel_reach`) |
+| `assets/maps/map_sys_kestrel_reach.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Original Survey-Plate star system chart for Kestrel Reach (`sys_kestrel_reach`); updated with Special pattern on Rustwater Basin, high-contrast patterns, legend, and pill-backed labels |
 | `assets/ui/badge_rebellion.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original UI warning badge for Active Rebellion (`#F16A6F` triangle) |
 | `assets/ui/badge_pdb_up.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original UI badge for operational Planetary Defense Base (`up`) |
 | `assets/ui/badge_pdb_down.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Wave 2D original UI badge for suppressed Planetary Defense Base (`down`) |
@@ -83,10 +86,10 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/icons/unit_heg_dreadnought_group.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original unit icon for Dreadnought Group (`unit_heg_dreadnought_group`) |
 | `assets/icons/unit_heg_siege_barrage.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original unit icon for Siege Barrage Wing (`unit_heg_siege_barrage`) |
 | `assets/icons/unit_heg_worldbreaker_array.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original unit icon for Worldbreaker Array (`unit_heg_worldbreaker_array`) |
-| `assets/icons/mission_E.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original extended mission glyph for Charter Envoy and Summon Sovereign (`E`) |
-| `assets/icons/mission_H.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original extended mission glyph for Resource Heist and Technical Extraction (`H`) |
-| `assets/icons/mission_J.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original extended mission glyph for Orbital Strike (`J`) |
-| `assets/icons/mission_Q.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original extended mission glyph for Special Quest and Interrogation Inquiry (`Q`) |
+| `assets/icons/mission_E.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original extended mission glyph for Directorate Mandate and Charter Petition (`E`) |
+| `assets/icons/mission_H.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original extended mission glyph for Excise Raid (`H`) |
+| `assets/icons/mission_J.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original extended mission glyph for Blockade Strike and Orbital Bombardment (`J`) |
+| `assets/icons/mission_Q.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original extended mission glyph for Charter Expedition and ISD Interrogation (`Q`) |
 | `assets/icons/sec_dormant_minefield.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original planetary secret icon for Dormant Minefield (`sec_dormant_minefield`) |
 | `assets/icons/sec_isd_listening_trap.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original planetary secret icon for ISD Listening Trap (`sec_isd_listening_trap`) |
 | `assets/icons/sec_smuggler_armory.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original planetary secret icon for Smuggler Armory (`sec_smuggler_armory`) |
@@ -114,7 +117,7 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/portraits/portrait_op_riven_cairn.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original stylized vector dossier portrait for Riven Cairn (`op_riven_cairn`) |
 | `assets/portraits/portrait_op_ines_valen.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original stylized vector dossier portrait for Ines Valen (`op_ines_valen`) |
 | `assets/portraits/portrait_op_malik_orv.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original stylized vector dossier portrait for Malik Orv (`op_malik_orv`) |
-| `assets/portraits/portrait_cmd_tiberius_varn.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original stylized vector dossier portrait for High Admiral Varn (`cmd_tiberius_varn`) |
+| `assets/portraits/portrait_cmd_tiberius_varn.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original stylized vector dossier portrait for High Admiral Breyer (`cmd_tiberius_varn`) |
 | `assets/portraits/portrait_cmd_sylvia_marn.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original stylized vector dossier portrait for Prefect Marn (`cmd_sylvia_marn`) |
 | `assets/portraits/portrait_cmd_gideon_khor.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original stylized vector dossier portrait for Colonel Khor (`cmd_gideon_khor`) |
 | `assets/portraits/portrait_cmd_nadia_crane.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original stylized vector dossier portrait for Hunter-Agent Crane (`cmd_nadia_crane`) |
@@ -138,7 +141,7 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/icons/pos_thermal_lance.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original weapon possession glyph for Thermal Lance (`pos_thermal_lance`) |
 | `assets/icons/pos_disruptor_rifle.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original weapon possession glyph for Disruptor Rifle (`pos_disruptor_rifle`) |
 | `assets/icons/pos_orbital_relay_slate.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Orbital Relay Slate (`pos_orbital_relay_slate`) |
-| `assets/icons/pos_signal_scrambler.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Signal Scrambler (`pos_signal_scrambler`) |
+| `assets/icons/pos_hushfield_emitter.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Iteration 1 original object possession glyph for Hushfield Emitter (`pos_hushfield_emitter`) |
 | `assets/icons/pos_pdb_spoof_beacon.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for PDB Spoof Beacon (`pos_pdb_spoof_beacon`) |
 | `assets/icons/pos_forged_transit_charter.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Forged Transit Charter (`pos_forged_transit_charter`) |
 | `assets/icons/pos_cipher_key_matrix.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Cipher Key Matrix (`pos_cipher_key_matrix`) |
@@ -146,7 +149,7 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/icons/pos_field_rig_toolkit.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Field Rig Toolkit (`pos_field_rig_toolkit`) |
 | `assets/icons/pos_chameleon_cloak.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Chameleon Cloak (`pos_chameleon_cloak`) |
 | `assets/icons/pos_holo_signet.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Holo-Signet (`pos_holo_signet`) |
-| `assets/icons/pos_flash_charge.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Flash Charge (`pos_flash_charge`) |
+| `assets/icons/pos_flash_charge.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Flash-Screen Emitter (`pos_flash_charge`) |
 | `assets/icons/pos_archive_decryptor.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original object possession glyph for Archive Decryptor (`pos_archive_decryptor`) |
 | `assets/icons/pos_kestrel_hound.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original companion possession glyph for Kestrel Hound (`pos_kestrel_hound`) |
 | `assets/icons/pos_clockwork_courier.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original companion possession glyph for Clockwork Courier (`pos_clockwork_courier`) |
@@ -176,13 +179,13 @@ This enforces our clean-room policy ([docs/CLEAN_ROOM_AND_LEGAL.md](../docs/CLEA
 | `assets/icons/pop_foundry_unions.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original local populace encounter glyph for Foundry Unions (`pop_foundry_unions`) |
 | `assets/icons/pop_nomad_clans.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original local populace encounter glyph for Cinder Nomads (`pop_nomad_clans`) |
 | `assets/icons/pop_archive_wardens.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Phase 2 original local populace encounter glyph for Archive Wardens (`pop_archive_wardens`) |
-| `assets/ui/title_key_art.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original widescreen key art diorama for Freehold Protocol title screen |
-| `assets/ui/briefing_first_spark.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original scenario briefing panorama for First Spark (`scn_first_spark`) |
-| `assets/ui/briefing_kestrel_flashpoint.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original scenario briefing panorama for Kestrel Flashpoint (`scn_kestrel_flashpoint`) |
+| `assets/ui/title_key_art.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original widescreen key art diorama depicting Kestrel star and all three worlds (Kestrel Prime, Verdigris, Thalassa IV) |
+| `assets/ui/briefing_first_spark.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original scenario briefing panorama for First Spark (`scn_first_spark`, Dockyard Nine gantry & signal tower) |
+| `assets/ui/briefing_kestrel_flashpoint.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original scenario briefing panorama for Kestrel Flashpoint (`scn_kestrel_flashpoint`, Compact Verdigris against fortified Kestrel Prime) |
 | `assets/maps/backdrop_pln_kestrel_prime.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original arcology skyline backdrop for Kestrel Prime (`pln_kestrel_prime`) |
 | `assets/maps/backdrop_pln_verdigris.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original canopy and cinder badlands backdrop for Verdigris (`pln_verdigris`) |
 | `assets/maps/backdrop_pln_thalassa_iv.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original pelagic rig horizon backdrop for Thalassa IV (`pln_thalassa_iv`) |
-| `assets/ui/steam_capsule_main.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Main Capsule vector master (1232×706) |
-| `assets/ui/steam_capsule_header.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Header Capsule vector master (920×430) |
-| `assets/ui/steam_capsule_vertical.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Library Vertical Capsule vector master (600×900) |
+| `assets/ui/steam_capsule_main.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Main Capsule vector master (1232×706, outlined geometric wordmark) |
+| `assets/ui/steam_capsule_header.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Header Capsule vector master (920×430, outlined geometric wordmark) |
+| `assets/ui/steam_capsule_vertical.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Library Capsule vector master (600×900, WCAG AAA scrim & outlined geometric wordmark) |
 | `assets/ui/steam_library_hero.svg` | Freehold Protocol Contributors (hand-authored SVG) | Original (MIT) | Star System Edition original Steam Library Hero Banner vector master (1920×620) |

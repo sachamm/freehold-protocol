@@ -1,13 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Portrait of Colonel Khor">
-  <title>Colonel Khor — Sovereign Directorate Shock Assault Leader</title>
-  <!-- Double-rule square dossier frame -->
+  <title>Colonel Khor — Sovereign Directorate Assault Leader</title>
+  <defs>
+    <linearGradient id="bg-gk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#271E24"/><stop offset="100%" stop-color="#0D0B0F"/></linearGradient>
+    <radialGradient id="rim-gk" cx="30%" cy="26%" r="58%"><stop offset="0%" stop-color="#74B4FF" stop-opacity="0.32"/><stop offset="100%" stop-color="#0D0B0F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skin-gk" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#BC9173"/><stop offset="70%" stop-color="#966A4C"/><stop offset="100%" stop-color="#68452F"/></linearGradient>
+    <linearGradient id="coat-gk" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#313B47"/><stop offset="100%" stop-color="#182028"/></linearGradient>
+    <clipPath id="clip-gk"><rect x="10" y="10" width="108" height="108"/></clipPath>
+  </defs>
   <rect x="4" y="4" width="120" height="120" fill="#0B0F14" stroke="#74B4FF" stroke-width="3"/>
-  <rect x="10" y="10" width="108" height="108" fill="#18212A" stroke="#EDF2F5" stroke-width="1.5"/>
-  <rect x="14" y="14" width="100" height="10" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
-  <path d="M14,114 L24,82 L48,74 L80,74 L104,82 L114,114 Z" fill="#2E3A46" stroke="#EDF2F5" stroke-width="2"/>
-  <polygon points="44,76 64,90 84,76 80,94 64,102 48,94" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.5"/>
-  <polygon points="44,58 46,32 64,25 82,32 84,58 72,70 56,70" fill="#2E3A46" stroke="#EDF2F5" stroke-width="2"/>
-  <polygon points="49,44 79,44 75,51 53,51" fill="#0B0F14" stroke="#74B4FF" stroke-width="1.75"/>
-  <line x1="55" y1="47.5" x2="73" y2="47.5" stroke="#F16A6F" stroke-width="2"/>
-  <rect x="57" y="58" width="14" height="6" fill="#18212A" stroke="#B8C2CC" stroke-width="1.25"/>
+  <rect x="10" y="10" width="108" height="108" fill="url(#bg-gk)"/>
+  <rect x="10" y="10" width="108" height="108" fill="url(#rim-gk)"/>
+  <g clip-path="url(#clip-gk)">
+    <rect x="14" y="14" width="100" height="7" fill="#9E2A2B" stroke="#EDF2F5" stroke-width="1.2"/>
+    <path d="M14,124 L22,80 L47,72 L64,86 L81,72 L106,80 L114,124 Z" fill="url(#coat-gk)" stroke="#EDF2F5" stroke-width="1.6"/>
+    <path d="M32,80 L46,96 L64,104 L82,96 L96,80" fill="none" stroke="#9E2A2B" stroke-width="3.2"/>
+    <rect x="31" y="79" width="12" height="5" fill="#C29B57" stroke="#0B0F14" stroke-width="1"/>
+    <rect x="85" y="79" width="12" height="5" fill="#C29B57" stroke="#0B0F14" stroke-width="1"/>
+    <path d="M54,64 L74,64 L75,78 L64,83 L53,78 Z" fill="#68452F" stroke="#0B0F14" stroke-width="1.2"/>
+    <path d="M45,42 Q45,28 64,27 Q83,28 83,42 L81,61 L64,72 L47,61 Z" fill="url(#skin-gk)" stroke="#0B0F14" stroke-width="1.7"/>
+    <path d="M64,27 Q83,28 83,42 L81,61 L64,72" fill="none" stroke="#74B4FF" stroke-width="1.15" stroke-opacity="0.62"/>
+    <line x1="72" y1="39" x2="68" y2="60" stroke="#9E2A2B" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M46,38 Q48,25 64,24 Q80,25 82,38 Q74,31 64,31 Q54,31 46,38 Z" fill="#181A1F" stroke="#0B0F14" stroke-width="1"/>
+    <line x1="52" y1="44.5" x2="60" y2="41.5" stroke="#10161B" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="68" y1="41.5" x2="76" y2="44.5" stroke="#10161B" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="56" cy="48" r="1.8" fill="#10161B"/><circle cx="72" cy="48" r="1.8" fill="#10161B"/>
+    <path d="M64,47 L62,54 L66,55" fill="none" stroke="#6B4D38" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="57" y1="61" x2="71" y2="61" stroke="#3E281C" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="10" y="10" width="108" height="108" fill="none" stroke="#EDF2F5" stroke-width="1.4"/>
 </svg>
