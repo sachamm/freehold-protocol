@@ -4,7 +4,7 @@ Original operative equipment, covert devices, specialist companions, and persona
 
 ## Live Structure (`possessions.json`)
 
-- **`possessions` (24 entries):** Each item defines `classificationByProfile` (`faq` and `as_printed` profiles distinguishing `kind`, `countsAsPassenger`, `countsForHidingPenalty`, and `maxPerOperative`), `lifecycleMode`, optional damage/repair flags, and declarative `modes` (`trigger`, `when`, `durability`, and `effects`).
+- **`possessions` (24 entries):** Each item defines `classificationByProfile` (`faq` and `as_printed` profiles distinguishing `kind`, `countsAsPassenger`, `countsForHidingPenalty`, and `maxPerOperative`), `lifecycleMode`, optional damage/repair flags, and declarative `modes` (`trigger`, `activationWindows`, `when`, `durability`, and `effects`).
   - Weapons (`kind: "weapon"`): 8 items.
   - Objects (`kind: "object"` under `faq`): 11 items. `pos_orbital_relay_slate` uses `kind: "object"` under `faq` and `kind: "companion"` under `as_printed`.
   - Companions (`kind: "companion"`): 5 items (`countsAsPassenger: true`, `countsForHidingPenalty: false`, `maxPerOperative: 1`).

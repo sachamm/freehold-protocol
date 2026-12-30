@@ -7,7 +7,7 @@
     "scn_first_spark",
     "scn_kestrel_flashpoint"
   ],
-  "notes": "Pinned d5aa2b2 tier-weighted balanced 1-ply heuristic mirrors measure First Spark around 49-52% (with Expert mirrors near 56%) and Kestrel Flashpoint around 48-51% Compact wins (both inside [0.45, 0.55]). scenarioExpectedTurnBands reflects typical mean/median/P10-P90 turn ranges (instant-control victories can finish before turn 4). Formal 1,300-pair TOST equivalence and mission-diversity certification remain open Phase 3 Arena targets.",
+  "notes": "Pinned d5aa2b2 tier-weighted balanced 1-ply heuristic mirrors measure First Spark around 49-52% (with Expert mirrors near 56%) and Kestrel Flashpoint around 46-50% Compact wins (both inside [0.45, 0.55]). scenarioExpectedTurnBands reflects typical mean/median/P10-P90 turn ranges (instant-control victories can finish before turn 4). Formal 1,300-pair TOST equivalence and mission-diversity certification remain open Phase 3 Arena targets.",
   "pairedSeeds": 1300,
   "roleSwappedPairs": true,
   "tostEquivalenceBand": [

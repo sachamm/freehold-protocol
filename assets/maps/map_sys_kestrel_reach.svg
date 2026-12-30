@@ -176,7 +176,7 @@
     <text x="814" y="102" fill="#B8C2CC" font-family="sans-serif" font-size="10">Special: Subterranean / Liquid / Air / Fire terrains</text>
     <!-- Creature pip legend -->
     <polygon points="825,112 830,118 825,124 820,118" fill="#E09F3E" stroke="#0B0F14" stroke-width="1.2"/>
-    <text x="844" y="122" fill="#B8C2CC" font-family="sans-serif" font-size="10.5">Unique predator (Thornmaw Matriarch, 6/4 · amber-outlined label)</text>
+    <text x="844" y="122" fill="#B8C2CC" font-family="sans-serif" font-size="10.5">Unique: Thornmaw Matriarch, 6/4 (amber outline)</text>
     <line x1="812" y1="133" x2="1160" y2="133" stroke="#B8C2CC" stroke-opacity="0.3" stroke-width="1"/>
     <!-- Compact table header -->
     <text x="814" y="148" fill="#74B4FF" font-family="monospace" font-size="10" font-weight="bold">ENVIRON</text>
