@@ -1185,8 +1185,8 @@
       "assetRefs": {
         "counterIcon": "assets/icons/unit_ins_compact_commandos.svg"
       },
-      "description": "Elite covert battalion recruited exclusively through the Hidden Command Cell.",
-      "tacticalHint": "Tier 2–3 Command Cell-only elite strike force. In Classic Fixed HQ, deploying purchased units at the fixed Command Cell immediately reveals it (causing instant defeat if you control zero worlds).",
+      "description": "Elite covert battalion deployed as off-map reinforcements in Province tier or recruited through the Hidden Command Cell in Galactic tier.",
+      "tacticalHint": "Tier 2–3 elite strike force. In Province tier, deploys via off-map reinforcement (not Command Cell-only); in Galactic tier, recruited exclusively at the Hidden Command Cell (in Classic Fixed HQ, deploying purchased units at the fixed Command Cell immediately reveals it, causing instant defeat if you control zero worlds).",
       "provinceOverrides": {
         "unitClass": "elite",
         "environCombat": 4,

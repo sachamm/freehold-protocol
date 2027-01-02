@@ -20,12 +20,12 @@ jobs:
 
     steps:
       - name: Checkout freehold-protocol
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           path: campaign
 
       - name: Setup Node.js 22
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "22"
 
@@ -61,7 +61,7 @@ jobs:
           '
 
       - name: Checkout pinned starcell-engine
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: ${{ steps.engine-lock.outputs.repository }}
           ref: ${{ steps.engine-lock.outputs.commit }}
@@ -75,7 +75,7 @@ jobs:
 
       - name: Validate campaign schema & referential integrity
         working-directory: engine
-        run: node dist/scripts/validate-campaign.js "$GITHUB_WORKSPACE/campaign"
+        run: node dist/scripts/validate-campaign.js --strict-province-launch "$GITHUB_WORKSPACE/campaign"
 
       - name: Clean-room policy check (campaign mode)
         working-directory: engine
@@ -87,9 +87,7 @@ jobs:
 
       - name: Asset provenance bijection check
         working-directory: engine
-        # Note: --check-orphans is deferred until Phase 4 UI consumes the 35 non-catalog UI chrome,
-        # terrain, status, generic fallback, and encounter SVGs that have no schema assetRefs slot.
-        run: node dist/scripts/check-provenance.js --target "$GITHUB_WORKSPACE/campaign"
+        run: node dist/scripts/check-provenance.js --check-orphans --target "$GITHUB_WORKSPACE/campaign"
 
       - name: Action & Galactic Event deck balance check
         working-directory: engine
@@ -102,3 +100,7 @@ jobs:
             echo "=== Smoke test: $scenario (5 seeds) ==="
             node dist/scripts/smoke-tiers.js --campaign "$GITHUB_WORKSPACE/campaign" --scenario "$scenario" --seeds 5
           done
+
+      - name: Rim Corridor Province multi-profile smoke test
+        working-directory: engine
+        run: node dist/scripts/smoke-tiers.js --campaign "$GITHUB_WORKSPACE/campaign" --scenario scn_rim_corridor --seeds 5 --multi-profile
