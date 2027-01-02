@@ -4,9 +4,11 @@ on:
   push:
     branches:
       - main
+      - archive/full-3-tier-campaign
   pull_request:
     branches:
       - main
+      - archive/full-3-tier-campaign
 
 permissions:
   contents: read
