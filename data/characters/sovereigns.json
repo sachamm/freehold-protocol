@@ -14,8 +14,6 @@
           "insurgent",
           "hegemony"
         ],
-        "localRecruitmentBonus": 2,
-        "immobile": true,
         "provinceId": "prov_rim_corridor",
         "homePlanetId": "pln_sable_citadel"
       },
@@ -24,7 +22,10 @@
       },
       "title": "Martial Border Lord",
       "bio": "Armored frontier warlord commanding loyal levies across the fortified stoneworks of Sable Citadel along the outer Rim Corridor.",
-      "tacticalHint": "Immobile sovereign on Sable Citadel; aligns with either side at threshold 2 and grants +2 local recruitment bonus once activated."
+      "tacticalHint": "Immobile sovereign on Sable Citadel; aligns with either side at threshold 2 and grants +2 local recruitment bonus once activated.",
+      "homeEnvironId": "env_sable_keep",
+      "groundLeadership": 3,
+      "spaceLeadership": 0
     },
     {
       "id": "sov_matriarch_sela",
@@ -40,8 +41,6 @@
           "insurgent",
           "hegemony"
         ],
-        "localRecruitmentBonus": 1,
-        "immobile": true,
         "provinceId": "prov_rim_corridor",
         "homePlanetId": "pln_lumen_prime"
       },
@@ -50,7 +49,11 @@
       },
       "title": "Free-Port Charter Elder",
       "bio": "Elder arbiter of the Lumen Cross free-port councils, balancing independent merchant charters against Directorate customs fleets.",
-      "tacticalHint": "Immobile sovereign on Lumen Prime; aligns with either side at threshold 2 and grants +1 local recruitment bonus once activated."
+      "tacticalHint": "Local sovereign on Lumen Prime (can move between home environ and planet orbit with Space Leadership 1); aligns with either side at threshold 2 and grants +1 local recruitment bonus once activated.",
+      "homeEnvironId": "env_lumen_hall",
+      "homePopulationId": "pol_syrani",
+      "groundLeadership": 2,
+      "spaceLeadership": 1
     },
     {
       "id": "sov_chancellor_orla",
@@ -66,8 +69,6 @@
           "insurgent",
           "hegemony"
         ],
-        "localRecruitmentBonus": 2,
-        "immobile": true,
         "provinceId": "prov_core_meridian",
         "homePlanetId": "pln_valen_court"
       },
@@ -76,7 +77,10 @@
       },
       "title": "Senior Court Chancellor",
       "bio": "Head of Core Meridian’s oldest aristocratic house, steering court patronage from the spire terraces of Valen Court.",
-      "tacticalHint": "Immobile sovereign on Valen Court; aligns with either side at threshold 3 and grants +2 local recruitment bonus once activated."
+      "tacticalHint": "Local sovereign on Valen Court (can move between home environ and planet orbit with Space Leadership 1); aligns with either side at threshold 3 and grants +2 local recruitment bonus once activated.",
+      "homeEnvironId": "env_valen_chancellery",
+      "groundLeadership": 2,
+      "spaceLeadership": 1
     },
     {
       "id": "sov_warden_torv",
@@ -92,8 +96,6 @@
           "insurgent",
           "hegemony"
         ],
-        "localRecruitmentBonus": 2,
-        "immobile": true,
         "provinceId": "prov_iron_veil",
         "homePlanetId": "pln_ferrum_deep"
       },
@@ -102,7 +104,10 @@
       },
       "title": "Iron Foundry Warden",
       "bio": "Syndicate guardian of Ferrum Deep whose armored foundry militias keep Iron Veil’s deep-mantle ore shafts secure.",
-      "tacticalHint": "Immobile sovereign on Ferrum Deep; aligns with either side at threshold 2 and grants +2 local recruitment bonus once activated."
+      "tacticalHint": "Immobile sovereign on Ferrum Deep; aligns with either side at threshold 2 and grants +2 local recruitment bonus once activated.",
+      "homeEnvironId": "env_ferrum_shafts",
+      "groundLeadership": 3,
+      "spaceLeadership": 0
     },
     {
       "id": "sov_guildmaster_tarik",
@@ -118,8 +123,6 @@
           "insurgent",
           "hegemony"
         ],
-        "localRecruitmentBonus": 2,
-        "immobile": true,
         "provinceId": "prov_iron_veil",
         "homePlanetId": "pln_bellows_arc"
       },
@@ -128,7 +131,11 @@
       },
       "title": "Smelter Guild Baron",
       "bio": "Prominent Korran smelter baron at Bellows Arc holding sway over refinery unions and orbital barge crews.",
-      "tacticalHint": "Immobile sovereign on Bellows Arc; aligns with either side at threshold 2 and grants +2 local recruitment bonus once activated."
+      "tacticalHint": "Local sovereign on Bellows Arc (can move between home environ and planet orbit with Space Leadership 1); aligns with either side at threshold 2 and grants +2 local recruitment bonus once activated.",
+      "homeEnvironId": "env_bellows_guildhall",
+      "homePopulationId": "pol_korran",
+      "groundLeadership": 2,
+      "spaceLeadership": 1
     },
     {
       "id": "sov_oracle_nyx",
@@ -143,8 +150,6 @@
         "alignmentEligibility": [
           "insurgent"
         ],
-        "localRecruitmentBonus": 1,
-        "immobile": true,
         "provinceId": "prov_drift_expanse",
         "homePlanetId": "pln_quiet_well"
       },
@@ -153,7 +158,11 @@
       },
       "title": "Syrani Archive Keeper",
       "bio": "Reclusive custodian of Quiet Well’s pre-Directorate records, hostile to Directorate oversight and sympathetic solely to the Compact.",
-      "tacticalHint": "Immobile sovereign on Quiet Well; aligns exclusively with the Compact at threshold 2 and grants +1 local recruitment bonus once activated."
+      "tacticalHint": "Immobile sovereign on Quiet Well; aligns exclusively with the Compact at threshold 2 and grants +1 local recruitment bonus once activated.",
+      "homeEnvironId": "env_quiet_sanctum",
+      "homePopulationId": "pol_syrani",
+      "groundLeadership": 1,
+      "spaceLeadership": 0
     }
   ]
 }

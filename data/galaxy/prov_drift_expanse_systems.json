@@ -63,7 +63,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Expanse Governor Spire on Solis Haven.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Coup 2, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_syrani"
             },
             {
               "id": "env_solis_harbor",
@@ -81,7 +83,8 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_pelagic_divers",
               "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Orbital Breakwater on Solis Haven.",
-              "tacticalHint": "liquid (special section), Size 2, Hide 3, Search undefined, Coup 1, populace: Pelagic Divers."
+              "tacticalHint": "liquid (special section), Size 2, Hide 3, Coup 1, populace: Pelagic Divers.",
+              "starFaringPopulationId": "pol_syrani"
             }
           ],
           "description": "Solis Haven anchors the Solis system in Drift Expanse, serving as Provincial Capital, home to Syrani Archivists.",
@@ -156,7 +159,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Grand Archive Spire on Syra Spire.",
-              "tacticalHint": "air (special section), Size 3, Hide 4, Search undefined, Coup 2, populace: Archive Wardens."
+              "tacticalHint": "air (special section), Size 3, Hide 4, Coup 2, populace: Archive Wardens.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_syrani"
             },
             {
               "id": "env_syra_scriptorium",
@@ -174,7 +179,8 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Lower Scriptorium on Syra Spire.",
-              "tacticalHint": "subterranean (special section), Size 2, Hide 4, Search undefined, Coup 1, populace: Archive Wardens."
+              "tacticalHint": "subterranean (special section), Size 2, Hide 4, Coup 1, populace: Archive Wardens.",
+              "starFaringPopulationId": "pol_syrani"
             }
           ],
           "description": "Syra Spire anchors the Syra Reach system in Drift Expanse, serving as home to Syrani Archivists.",
@@ -241,7 +247,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Refit Archipelago on Shatter Belt.",
-              "tacticalHint": "urban (urban section), Size 2, Hide 4, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 2, Hide 4, Coup 1, HQ-eligible, populace: Free Stevedores.",
+              "starFaringPopulationId": "pol_velari"
             },
             {
               "id": "env_shatter_caves",
@@ -259,7 +266,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Smuggler Hollows on Shatter Belt.",
-              "tacticalHint": "subterranean (special section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "subterranean (special section), Size 3, Hide 5, HQ-eligible, populace: Free Stevedores.",
+              "starFaringPopulationId": "pol_velari"
             }
           ],
           "description": "Shatter Belt anchors the Shatter Belt system in Drift Expanse, serving as home to Velari Navigators.",
@@ -327,7 +335,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Oracle Sanctum on Quiet Well.",
-              "tacticalHint": "subterranean (special section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens."
+              "tacticalHint": "subterranean (special section), Size 3, Hide 4, Coup 2, HQ-eligible, populace: Archive Wardens.",
+              "starFaringPopulationId": "pol_syrani"
             },
             {
               "id": "env_quiet_mist",
@@ -345,7 +354,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_canopy_foragers",
               "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Whispering Fen on Quiet Well.",
-              "tacticalHint": "wild (wild section), Size 2, Hide 5, Search undefined, HQ-eligible, populace: Canopy Foragers."
+              "tacticalHint": "wild (wild section), Size 2, Hide 5, HQ-eligible, populace: Canopy Foragers.",
+              "starFaringPopulationId": "pol_syrani"
             }
           ],
           "description": "Quiet Well anchors the Quiet Well system in Drift Expanse, serving as seat of Archivist-Oracle Nyx, home to Syrani Archivists.",
@@ -409,7 +419,7 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_nomad_clans",
               "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Geothermal Frontier on Ember Wake.",
-              "tacticalHint": "fire (special section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Cinder Nomads."
+              "tacticalHint": "fire (special section), Size 3, Hide 5, HQ-eligible, populace: Cinder Nomads."
             },
             {
               "id": "env_ember_outpost",
@@ -427,7 +437,7 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Ashfall Outpost on Ember Wake.",
-              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 2, Hide 3, Coup 1, HQ-eligible, populace: Foundry Unions."
             }
           ],
           "description": "Ember Wake anchors the Ember Wake system in Drift Expanse.",
@@ -491,7 +501,7 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Precursor Monoliths on Far Cairn.",
-              "tacticalHint": "air (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Archive Wardens."
+              "tacticalHint": "air (special section), Size 2, Hide 4, HQ-eligible, populace: Archive Wardens."
             },
             {
               "id": "env_far_steppe",
@@ -509,7 +519,7 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_canopy_foragers",
               "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Outer Cairn Barrens on Far Cairn.",
-              "tacticalHint": "wild (wild section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Canopy Foragers."
+              "tacticalHint": "wild (wild section), Size 3, Hide 5, HQ-eligible, populace: Canopy Foragers."
             }
           ],
           "description": "Far Cairn anchors the Far Cairn system in Drift Expanse.",

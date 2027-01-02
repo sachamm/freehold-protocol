@@ -2626,5 +2626,331 @@
         }
       }
     }
+  ],
+  "expandedDiceRows": [
+    {
+      "urban": {
+        "letters": [
+          "A",
+          "F"
+        ],
+        "event": {
+          "id": "gain_ally",
+          "tags": [
+            "gain_ally"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "recruit_operative",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "special": {
+        "letters": [
+          "C",
+          "J"
+        ],
+        "event": {
+          "id": "find_possession",
+          "tags": [
+            "find_possession"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "acquire_possession",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "wild": {
+        "letters": [
+          "E",
+          "Q"
+        ],
+        "event": {
+          "id": "no_abort_mission",
+          "tags": [
+            "no_abort_mission"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": []
+        }
+      }
+    },
+    {
+      "urban": {
+        "letters": [
+          "B",
+          "G"
+        ],
+        "event": {
+          "id": "find_possession",
+          "tags": [
+            "find_possession"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "acquire_possession",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "special": {
+        "letters": [
+          "D",
+          "P"
+        ],
+        "event": {
+          "id": "no_abort_mission",
+          "tags": [
+            "no_abort_mission"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": []
+        }
+      },
+      "wild": {
+        "letters": [
+          "F",
+          "R"
+        ],
+        "event": {
+          "id": "gain_ally",
+          "tags": [
+            "gain_ally"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "recruit_operative",
+              "count": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "urban": {
+        "letters": [
+          "C",
+          "H"
+        ],
+        "event": {
+          "id": "no_abort_mission",
+          "tags": [
+            "no_abort_mission"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": []
+        }
+      },
+      "special": {
+        "letters": [
+          "E",
+          "Q"
+        ],
+        "event": {
+          "id": "gain_ally",
+          "tags": [
+            "gain_ally"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "recruit_operative",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "wild": {
+        "letters": [
+          "G",
+          "S"
+        ],
+        "event": {
+          "id": "find_possession",
+          "tags": [
+            "find_possession"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "acquire_possession",
+              "count": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "urban": {
+        "letters": [
+          "D",
+          "I"
+        ],
+        "event": {
+          "id": "gain_ally",
+          "tags": [
+            "gain_ally"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "recruit_operative",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "special": {
+        "letters": [
+          "F",
+          "R"
+        ],
+        "event": {
+          "id": "find_possession",
+          "tags": [
+            "find_possession"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "acquire_possession",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "wild": {
+        "letters": [
+          "H",
+          "T"
+        ],
+        "event": {
+          "id": "no_abort_mission",
+          "tags": [
+            "no_abort_mission"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": []
+        }
+      }
+    },
+    {
+      "urban": {
+        "letters": [
+          "E",
+          "J"
+        ],
+        "event": {
+          "id": "find_possession",
+          "tags": [
+            "find_possession"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "acquire_possession",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "special": {
+        "letters": [
+          "G",
+          "S"
+        ],
+        "event": {
+          "id": "no_abort_mission",
+          "tags": [
+            "no_abort_mission"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": []
+        }
+      },
+      "wild": {
+        "letters": [
+          "I",
+          "A"
+        ],
+        "event": {
+          "id": "gain_ally",
+          "tags": [
+            "gain_ally"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "recruit_operative",
+              "count": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "urban": {
+        "letters": [
+          "F",
+          "P"
+        ],
+        "event": {
+          "id": "no_abort_mission",
+          "tags": [
+            "no_abort_mission"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": []
+        }
+      },
+      "special": {
+        "letters": [
+          "H",
+          "T"
+        ],
+        "event": {
+          "id": "gain_ally",
+          "tags": [
+            "gain_ally"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "recruit_operative",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "wild": {
+        "letters": [
+          "J",
+          "B"
+        ],
+        "event": {
+          "id": "find_possession",
+          "tags": [
+            "find_possession"
+          ],
+          "targetScope": "random_mission_group",
+          "effects": [
+            {
+              "kind": "acquire_possession",
+              "count": 1
+            }
+          ]
+        }
+      }
+    }
   ]
 }

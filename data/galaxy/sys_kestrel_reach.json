@@ -74,7 +74,9 @@
               "hidingCapacity": 4,
               "searchModifier": 0,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_velari"
             },
             {
               "id": "env_kestrel_yard",
@@ -93,7 +95,8 @@
               "hidingCapacity": 3,
               "searchModifier": 0,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_kestrel_vault",
@@ -112,7 +115,8 @@
               "hidingCapacity": 2,
               "searchModifier": 1,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_free_stevedores"
+              "localPopulaceProfileId": "pop_free_stevedores",
+              "starFaringPopulationId": "pol_velari"
             }
           ]
         },
@@ -153,7 +157,9 @@
               "hidingCapacity": 3,
               "searchModifier": 0,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_canopy_foragers"
+              "localPopulaceProfileId": "pop_canopy_foragers",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_verdigris_fen",
@@ -172,7 +178,9 @@
               "hidingCapacity": 5,
               "searchModifier": -1,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_canopy_foragers"
+              "localPopulaceProfileId": "pop_canopy_foragers",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_verdigris_basin",
@@ -191,7 +199,8 @@
               "hidingCapacity": 4,
               "searchModifier": -1,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_canopy_foragers"
+              "localPopulaceProfileId": "pop_canopy_foragers",
+              "starFaringPopulationId": "pol_korran"
             }
           ]
         },
@@ -231,7 +240,9 @@
               "hidingCapacity": 3,
               "searchModifier": 0,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_pelagic_divers"
+              "localPopulaceProfileId": "pop_pelagic_divers",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_tethyan"
             },
             {
               "id": "env_thalassa_reef",
@@ -250,7 +261,8 @@
               "hidingCapacity": 4,
               "searchModifier": -1,
               "isHqEligible": true,
-              "localPopulaceProfileId": "pop_pelagic_divers"
+              "localPopulaceProfileId": "pop_pelagic_divers",
+              "starFaringPopulationId": "pol_tethyan"
             },
             {
               "id": "env_thalassa_citadel",
@@ -269,7 +281,8 @@
               "hidingCapacity": 2,
               "searchModifier": 1,
               "isHqEligible": false,
-              "localPopulaceProfileId": "pop_pelagic_divers"
+              "localPopulaceProfileId": "pop_pelagic_divers",
+              "starFaringPopulationId": "pol_tethyan"
             }
           ]
         }
