@@ -1517,8 +1517,8 @@
       "name": "Charter Petition",
       "allowedForCamp": false,
       "minLetters": 1,
-      "maxLetters": 1,
-      "multiLetterBehavior": "immediate_single",
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
       "actionDrawMode": "environ_size",
       "checkAttribute": "diplomacy",
       "triggersRebellionOnAbort": false,
@@ -1530,12 +1530,7 @@
       },
       "assignPrerequisites": [
         {
-          "kind": "planet_control_state",
-          "states": [
-            "hegemony_controlled",
-            "insurgent_controlled",
-            "rebellion_stopped"
-          ]
+          "kind": "sovereign_eligible"
         }
       ],
       "bonusDrawFormula": {
@@ -1543,6 +1538,11 @@
           {
             "kind": "max_group_stat",
             "stat": "diplomacy",
+            "coefficient": 1
+          },
+          {
+            "kind": "max_group_stat",
+            "stat": "leadership",
             "coefficient": 1
           }
         ]
@@ -1552,14 +1552,19 @@
           {
             "kind": "summon_sovereign"
           }
+        ],
+        "2": [
+          {
+            "kind": "summon_sovereign"
+          }
         ]
       },
       "availableTiers": [
         "province",
         "galactic"
       ],
-      "description": "Petition a regional sovereign for Compact alignment (Tier 2–3 campaigns).",
-      "tacticalHint": "Once the regional alignment threshold is met, requires a sovereign-seat world that is not in rebellion; Diplomacy adds bonus draws. Never triggers rebellion on attempt or abort. Activating on a Compact-controlled seat spends the one-time summon without extra loyalty shift."
+      "description": "Petition an eligible regional sovereign for Compact alignment (Tier 2–3 campaigns).",
+      "tacticalHint": "Requires an eligible sovereign at home; Diplomacy and Leadership add bonus draws. Needs 1 E on a friendly world or 2 E on a neutral world; failure, partial success, or abort shifts loyalty +1 toward the Directorate."
     },
     {
       "id": "mis_fp_summon_sovereign_hegemony",
@@ -1568,8 +1573,8 @@
       "name": "Directorate Mandate",
       "allowedForCamp": false,
       "minLetters": 1,
-      "maxLetters": 1,
-      "multiLetterBehavior": "immediate_single",
+      "maxLetters": 2,
+      "multiLetterBehavior": "bank_or_continue",
       "actionDrawMode": "environ_size",
       "checkAttribute": "diplomacy",
       "triggersRebellionOnAbort": false,
@@ -1581,11 +1586,7 @@
       },
       "assignPrerequisites": [
         {
-          "kind": "planet_control_state",
-          "states": [
-            "hegemony_controlled",
-            "rebellion_stopped"
-          ]
+          "kind": "sovereign_eligible"
         }
       ],
       "bonusDrawFormula": {
@@ -1593,6 +1594,11 @@
           {
             "kind": "max_group_stat",
             "stat": "diplomacy",
+            "coefficient": 1
+          },
+          {
+            "kind": "max_group_stat",
+            "stat": "leadership",
             "coefficient": 1
           }
         ]
@@ -1602,14 +1608,19 @@
           {
             "kind": "summon_sovereign"
           }
+        ],
+        "2": [
+          {
+            "kind": "summon_sovereign"
+          }
         ]
       },
       "availableTiers": [
         "province",
         "galactic"
       ],
-      "description": "Secure a regional sovereign's alignment for the Directorate (Tier 2–3 campaigns).",
-      "tacticalHint": "Once the regional alignment threshold is met, requires an eligible sovereign-seat world (Archivist-Oracle Nyx on Quiet Well aligns only with the Compact) that is not Compact-controlled or in rebellion; Diplomacy adds bonus draws. Never triggers rebellion on attempt or abort."
+      "description": "Secure an eligible regional sovereign's alignment for the Directorate (Tier 2–3 campaigns).",
+      "tacticalHint": "Requires an eligible sovereign at home; Diplomacy and Leadership add bonus draws. Needs 1 E on a friendly world or 2 E on a neutral world; failure, partial success, or abort shifts loyalty +1 toward the Compact."
     },
     {
       "id": "mis_fp_resource_heist_insurgent",
@@ -1667,6 +1678,98 @@
       "tacticalHint": "Success gains up to the target world's tax value (capped at the 199-resource treasury limit and available Directorate reserves when deducted). Strike rich worlds first; Intelligence adds bonus draws."
     },
     {
+      "id": "mis_fp_orbital_rescue_insurgent",
+      "code": "J",
+      "role": "insurgent",
+      "name": "Orbital Prisoner Rescue",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 1,
+      "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "bonus_only",
+      "locationScope": "orbit_prisoner",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_J.svg"
+      },
+      "assignPrerequisites": [
+        {
+          "kind": "friendly_prisoner_in_orbit"
+        }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          {
+            "kind": "evasion_plus_transport_offense"
+          }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "free_prisoners",
+            "scope": "environ",
+            "maxCount": 1
+          }
+        ]
+      },
+      "availableTiers": [
+        "province",
+        "galactic"
+      ],
+      "description": "Execute a high-risk orbital boarding run to extract a friendly prisoner held in planetary orbit.",
+      "tacticalHint": "Bonus draws equal pilot Evasion plus transport Offense across all three Action Deck sections (ignoring events). Succeeds on 1 J to free 1 prisoner; failure rolls on the 6-way orbital mishap table."
+    },
+    {
+      "id": "mis_fp_orbital_rescue_hegemony",
+      "code": "J",
+      "role": "hegemony",
+      "name": "Orbital Prisoner Rescue",
+      "allowedForCamp": false,
+      "minLetters": 1,
+      "maxLetters": 1,
+      "multiLetterBehavior": "immediate_single",
+      "actionDrawMode": "bonus_only",
+      "locationScope": "orbit_prisoner",
+      "triggersRebellionOnAbort": false,
+      "triggersRebellionOnAttempt": false,
+      "disturbsPrisoner": false,
+      "repeatableOnPlanet": true,
+      "assetRefs": {
+        "icon": "assets/icons/mission_J.svg"
+      },
+      "assignPrerequisites": [
+        {
+          "kind": "friendly_prisoner_in_orbit"
+        }
+      ],
+      "bonusDrawFormula": {
+        "terms": [
+          {
+            "kind": "evasion_plus_transport_offense"
+          }
+        ]
+      },
+      "outcomesByLetterCount": {
+        "1": [
+          {
+            "kind": "free_prisoners",
+            "scope": "environ",
+            "maxCount": 1
+          }
+        ]
+      },
+      "availableTiers": [
+        "province",
+        "galactic"
+      ],
+      "description": "Launch a rapid orbital boarding action to recover a captured Directorate officer held in orbit.",
+      "tacticalHint": "Bonus draws equal pilot Evasion plus transport Offense across all three Action Deck sections (ignoring events). Succeeds on 1 J to free 1 prisoner; failure rolls on the 6-way orbital mishap table."
+    },
+    {
       "id": "mis_fp_orbital_strike_insurgent",
       "code": "J",
       "role": "insurgent",
@@ -1676,6 +1779,7 @@
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
       "actionDrawMode": "direct_check",
+      "locationScope": "orbit_atrocity",
       "checkAttribute": "spaceLeadership",
       "triggersRebellionOnAbort": false,
       "triggersRebellionOnAttempt": false,
@@ -1719,6 +1823,7 @@
       "maxLetters": 1,
       "multiLetterBehavior": "immediate_single",
       "actionDrawMode": "direct_check",
+      "locationScope": "orbit_atrocity",
       "checkAttribute": "spaceLeadership",
       "triggersRebellionOnAbort": false,
       "triggersRebellionOnAttempt": false,

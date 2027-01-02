@@ -3,13 +3,13 @@
     {
       "id": "scn_rim_corridor",
       "name": "Rim Corridor",
-      "description": "Coming in Tier 2 Expansion — 12 star systems across the full Rim Corridor province with inter-system hyperjumps, orbital fleet interception, regional sovereigns, and relocatable Hidden Command Cell.",
+      "description": "12 star systems across the full Rim Corridor province with inter-system hyperjumps, orbital fleet interception, regional sovereigns, and relocatable Hidden Command Cell.",
       "difficultyLabel": "Tier 2 · Province Expansion",
       "estimatedMinutes": "90–150 min",
       "briefing": {
         "summary": "The Kestrel uprising spills outward across all twelve star systems of the Rim Corridor, pulling Velari Navigators, Korran Guilds, and two Regional Sovereigns into open conflict along the trunk lanes. Eleven Compact operatives enter active operations across the province while two remain in reserve awaiting recruitment, backed by mobile strike detachments, blockade runners, and a relocatable Hidden Command Cell. Facing them, Directorate officers marshal corvettes, carriers, and a dreadnought group around Vanguard Gate. Control the provincial corridors, keep the Command Cell ahead of sweeping patrols, and turn local uprisings into sustained regional leverage before turn ten closes.",
-        "insurgentObjective": "Reach 12+ territorial VP at any Directorate turn-end checkpoint, or finish turn 10 at 12+ VP combining controlled-world weights, active rebellions, and the ±1 intelligence objective while protecting your relocatable Hidden Command Cell.",
-        "hegemonyObjective": "Hold the Compact below 12 VP through turn 10, neutralize all active Compact operatives immediately, or immediately confirm the Hidden Command Cell while leaving the Compact with zero controlled worlds.",
+        "insurgentObjective": "Control Vanguard Station plus 5 other worlds for an immediate victory, or finish turn 10 at 20+ VP across controlled worlds, active rebellions, loyalty extremes, captured operatives, and intelligence objectives while protecting your relocatable Hidden Command Cell.",
+        "hegemonyObjective": "Hold the Compact below 20 VP through turn 10, neutralize all active Compact operatives immediately, or immediately confirm the Hidden Command Cell while leaving the Compact with zero controlled worlds.",
         "historicalNote": "Charter Signal 09 — Within months of the Kestrel uprising, Velari and Korran courier networks linked twelve frontier systems into the Rim Corridor theater."
       },
       "setupMode": "early_uprising",
@@ -29,7 +29,7 @@
           "spaceCombat": true,
           "forcePointEconomy": true,
           "secretBaseRelocation": true,
-          "provincialEvents": true,
+          "provincialEvents": false,
           "galacticAtrocity": false
         },
         "corrections": {
@@ -68,6 +68,14 @@
         "sys_sable_watch",
         "sys_lumen_cross"
       ],
+      "planetOverrides": {
+        "pln_verdigris": {
+          "controlState": "insurgent_controlled",
+          "loyalty": -2,
+          "pdbLevel": 0,
+          "pdbStatus": "up"
+        }
+      },
       "activeSovereignIds": [
         "sov_archon_verek",
         "sov_matriarch_sela"
@@ -75,6 +83,51 @@
       "startingForcePoints": {
         "hegemony": 18,
         "insurgent": 12
+      },
+      "startingInsurgentDeploymentPlanetIds": [
+        "pln_verdigris"
+      ],
+      "specialPurchaseCapsByRole": {
+        "hegemony": {
+          "elite": 3,
+          "specialist_ambush": 1,
+          "atrocity": 0
+        },
+        "insurgent": {
+          "elite": null,
+          "specialist_ambush": 0,
+          "atrocity": 0
+        }
+      },
+      "provinceSetup": {
+        "recurringFpSchedule": {
+          "mode": "scenario_schedule",
+          "hegemony": {
+            "turn1": 0,
+            "perTurnAfterTurn1": 5
+          },
+          "insurgent": {
+            "turn1": 0,
+            "preBurstPerTurn": 0,
+            "burstTurn": {
+              "turn": 2,
+              "fp": 20,
+              "entryGroupCount": 1,
+              "minFpPerGroup": 20,
+              "requireDistinctRoutes": true,
+              "allowedEntrySystemIds": [
+                "sys_velar_crossing",
+                "sys_ashen_shoal"
+              ]
+            },
+            "perTurnAfterBurst": 4,
+            "allowedEntrySystemIds": [
+              "sys_velar_crossing",
+              "sys_ashen_shoal"
+            ]
+          }
+        },
+        "insurgentZeroControlledStartPolicy": "designated_planets"
       },
       "reserveOperativeIds": [
         "cmd_nadia_crane",
@@ -111,12 +164,15 @@
         },
         "insurgent": {
           "units": [
-            { "unitTemplateId": "unit_ins_uprising_militia", "count": 3 },
-            { "unitTemplateId": "unit_ins_civic_cell", "count": 2 },
-            { "unitTemplateId": "unit_ins_frontier_rangers", "count": 2 },
-            { "unitTemplateId": "unit_ins_raider_corvette", "count": 2 },
-            { "unitTemplateId": "unit_ins_blockade_runner", "count": 2 },
-            { "unitTemplateId": "unit_ins_compact_commandos", "count": 1 }
+            { "unitTemplateId": "unit_ins_uprising_militia", "count": 2, "environType": "urban" },
+            { "unitTemplateId": "unit_ins_canopy_militia", "count": 1, "environType": "wild" },
+            { "unitTemplateId": "unit_ins_civic_cell", "count": 2, "environType": "urban" },
+            { "unitTemplateId": "unit_ins_frontier_rangers", "count": 2, "environType": "wild" },
+            { "unitTemplateId": "unit_ins_raider_corvette", "count": 1, "environType": "urban" },
+            { "unitTemplateId": "unit_ins_raider_corvette", "count": 1, "environType": "wild" },
+            { "unitTemplateId": "unit_ins_blockade_runner", "count": 1, "environType": "urban" },
+            { "unitTemplateId": "unit_ins_blockade_runner", "count": 1, "environType": "wild" },
+            { "unitTemplateId": "unit_ins_compact_commandos", "count": 1, "environType": "urban" }
           ],
           "operativeIds": [
             "op_talia_voss",
@@ -165,19 +221,25 @@
         }
       ],
       "victorySchedule": {
-        "vpThreshold": 12,
-        "insurgentControlledPlanet": 1,
-        "rebellionPlanet": 1,
-        "unrestNonRebellionPlanet": 0,
-        "patrioticPlanet": 0,
+        "vpThreshold": 20,
+        "insurgentControlledPlanet": 5,
+        "rebellionPlanet": 3,
+        "unrestNonRebellionPlanet": 1,
+        "patrioticPlanet": -1,
         "killedEnemyOperative": 0,
         "killedFriendlyOperative": 0,
-        "capturedEnemyOperative": 0,
-        "capturedFriendlyOperative": 0,
+        "capturedEnemyOperative": 1,
+        "capturedFriendlyOperative": -1,
         "insurgentIntelObjective": 1,
         "hegemonyIntelObjective": -1
       },
       "instantVictory": {
+        "insurgent": {
+          "kind": "specific_planet_plus_others_controlled",
+          "role": "insurgent",
+          "planetId": "pln_vanguard_station",
+          "otherCount": 5
+        },
         "hegemony": {
           "kind": "any_of",
           "predicates": [
@@ -219,63 +281,91 @@
               "targetRole": "insurgent",
               "count": "all"
             }
+          },
+          {
+            "id": "instant_insurgent_vanguard_plus_5",
+            "winner": "insurgent",
+            "evaluationWindow": "immediate",
+            "condition": {
+              "kind": "specific_planet_plus_others_controlled",
+              "role": "insurgent",
+              "planetId": "pln_vanguard_station",
+              "otherCount": 5
+            }
           }
         ],
-        "runningTerritorialSchedule": {
-          "id": "running_rim_territorial_vp",
-          "role": "insurgent",
-          "evaluationWindow": "end_of_hegemony_player_turn",
-          "threshold": 12,
-          "weights": {
-            "centralSeat": 5,
-            "firstProvinceCapital": 5,
-            "otherCapital": 4,
-            "starFaringHomeworld": 3,
-            "standardPlanet": 1
-          }
-        },
         "endOfGameScoring": {
           "id": "end_rim_turn_10_scoring",
           "turnDeadline": 10,
           "evaluationWindow": "end_of_game_turn",
           "deadlineScoreThreshold": {
             "role": "insurgent",
-            "minScore": 12
+            "minScore": 20
           },
           "tieBreaker": "hegemony",
           "schedules": [
             {
               "scoringRole": "insurgent",
-              "metric": "controlled_planets_weighted",
+              "metric": "planets_in_control_state",
+              "weight": 5,
               "subject": { "kind": "all_planets" },
-              "weight": 1
+              "controlStates": ["insurgent_controlled"]
             },
             {
               "scoringRole": "insurgent",
-              "metric": "rebellions_active",
+              "metric": "planets_in_control_state",
+              "weight": 3,
               "subject": { "kind": "all_planets" },
-              "weight": 1
+              "controlStates": ["rebellion"]
             },
             {
               "scoringRole": "insurgent",
-              "metric": "intel_mission_vp_capped",
-              "subject": { "kind": "role", "role": "insurgent" },
+              "metric": "planets_at_loyalty",
               "weight": 1,
-              "cap": 1
+              "subject": { "kind": "all_planets" },
+              "loyalty": -2,
+              "excludeControlStates": ["insurgent_controlled", "rebellion"]
+            },
+            {
+              "scoringRole": "insurgent",
+              "metric": "planets_at_loyalty",
+              "weight": -1,
+              "subject": { "kind": "all_planets" },
+              "loyalty": 2,
+              "excludeControlStates": ["insurgent_controlled", "rebellion"]
+            },
+            {
+              "scoringRole": "insurgent",
+              "metric": "operatives_captured",
+              "weight": 1,
+              "subject": { "kind": "all_role_operatives", "role": "hegemony" }
+            },
+            {
+              "scoringRole": "insurgent",
+              "metric": "operatives_captured",
+              "weight": -1,
+              "subject": { "kind": "all_role_operatives", "role": "insurgent" }
             },
             {
               "scoringRole": "insurgent",
               "metric": "intel_mission_vp_capped",
-              "subject": { "kind": "role", "role": "hegemony" },
+              "weight": 1,
+              "subject": { "kind": "role", "role": "insurgent" },
+              "cap": 3
+            },
+            {
+              "scoringRole": "insurgent",
+              "metric": "intel_mission_vp_capped",
               "weight": -1,
-              "cap": 1
+              "subject": { "kind": "role", "role": "hegemony" },
+              "cap": 3
             }
           ]
         },
         "terminalPrecedence": [
           "instant_insurgent_operatives_neutralized",
           "instant_exposed_hq_zero_planets",
-          "running_rim_territorial_vp",
+          "instant_insurgent_vanguard_plus_5",
           "end_rim_turn_10_scoring"
         ]
       },

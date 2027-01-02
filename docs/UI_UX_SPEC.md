@@ -439,11 +439,11 @@ Every tactical and strategic decision renders through one consistent 5-part card
 | **Star Chart Obsidian** | `#0B0F14` | `LORE_BIBLE` | Map canvas backdrop; dark badge text | Base canvas (`17.04:1` w/ `#EDF2F5`) | Canvas | Base layer |
 | **Shell Midnight** | `#10161B` | Survey-Plate | Outer app shell | Base shell (`16.15:1` w/ `#EDF2F5`) | Shell | Base layer |
 | **Panel Slate** | `#18212A` | Survey-Plate | Elevated card/panel surface | Base panel (`14.44:1` w/ `#EDF2F5`) | Surface | Elevated `1px` crisp border |
-| **Deep Slate** | `#1B2430` | `LORE_BIBLE` | Briefing card / stealth surface fill | `1.23:1` vs `#0B0F14` / `1.16:1` vs `#10161B` | **Fill-Only** | Requires `1px` `#B8C2CC` or `#F0A43A` border (never border alone) |
+| **Deep Slate** | `#1B2430` | `LORE_BIBLE` | Briefing card / stealth surface fill | `1.23:1` vs `#0B0F14` / `1.16:1` vs `#10161B` | **Fill-Only** | Requires `1px` `#B8C8D6` or `#F0A43A` border (never border alone) |
 | **Slate Iron** | `#2E3A46` | `LORE_BIBLE` | Counter / garrison surface fill | `1.40:1` vs `#18212A` / `1.66:1` vs `#0B0F14` (`9.14:1` w/ `#E8E4DA`) | **Fill-Only** | Requires high-contrast stroke (`>= 3:1`) around counter |
 | **Survey White** | `#EDF2F5` | Survey-Plate | Primary body text & light badge text | `14.44:1` panel / `17.04:1` map / `10.29:1` `#2E3A46` | **Body (`>= 7:1`)** | Primary typography |
 | **Ash Off-White** | `#E8E4DA` | `LORE_BIBLE` | Insurgent counter typography | `12.82:1` panel / `12.33:1` `#1B2430` / `9.14:1` `#2E3A46` | **Body (`>= 7:1`)** | Counter typography |
-| **Cold Silver** | `#B8C2CC` | `LORE_BIBLE` | Secondary text, fleet labels, PDB ratings | `9.01:1` panel / `10.64:1` map / `8.67:1` `#1B2430` | **Body (`>= 7:1`)** | Secondary labels |
+| **Cold Silver** | `#B8C8D6` | `LORE_BIBLE` | Secondary text, fleet labels, PDB ratings | `9.51:1` panel / `11.23:1` map / `9.15:1` `#1B2430` | **Body (`>= 7:1`)** | Secondary labels |
 | **Freehold Amber Stroke** | `#F0A43A` | Survey-Plate | `insurgent` chip stroke/text on dark | `7.81:1` panel / `9.22:1` map | **Body (`>= 7:1`)** | **Notched bevel octagon chip** (`crest_freehold_compact`) |
 | **Signal Gold** | `#F2B94B` | `LORE_BIBLE` | `insurgent` highlight & outer focus halo | `9.16:1` panel / `10.81:1` map | **Body (`>= 7:1`)** | Two-tone focus ring outer halo (§8.3) |
 | **Freehold Amber Fill** | `#D9822B` | `LORE_BIBLE` | `insurgent` solid badge fill | **`6.57:1` w/ `#0B0F14` text** (`5.57:1` panel) | **Control/Badge (`>= 4.5:1`)** | Solid notched banner; dark text only |

@@ -454,7 +454,8 @@
       ],
       "title": "Foundry Rigger",
       "bio": "Korran drydock engineer who keeps battered Compact skiffs flying and knows every weak weld in Directorate yards.",
-      "tacticalHint": "Intelligence 4 and Navigation 3 pilot signature transport Iron Sparrow; foundry rigger focused on Cell Sabotage (S) and Excise Raid (H) missions."
+      "tacticalHint": "Intelligence 4 and Navigation 3 pilot signature transport Iron Sparrow; foundry rigger focused on Cell Sabotage (S) and Excise Raid (H) missions.",
+      "autoRepairAllStacked": true
     },
     {
       "id": "op_kael_dorn",
@@ -609,7 +610,10 @@
       ],
       "title": "Sable Charter Envoy",
       "bio": "Liaison from Sable Citadel carrying family ties to Archon Verek and quiet backing for Compact diplomacy.",
-      "tacticalHint": "Diplomacy 4 envoy holding royal affiliation with Archon Verek; ideal for Charter Diplomacy (D) and Charter Petition (E) on Sable Citadel."
+      "tacticalHint": "Diplomacy 4 envoy holding royal affiliation with Archon Verek; ideal for Charter Diplomacy (D) and Charter Petition (E) on Sable Citadel.",
+      "royalHomePlanetIds": [
+        "pln_sable_citadel"
+      ]
     },
     {
       "id": "op_lyra_chen",
@@ -978,7 +982,10 @@
       ],
       "title": "Court Diplomat",
       "bio": "Core Meridian noble using her access to Chancellor Orla to build quiet sympathy for the Freehold charter.",
-      "tacticalHint": "Starts in reserve. Diplomacy 5 envoy affiliated with Chancellor Orla; prime choice for contesting Core Meridian court politics and Valen Court."
+      "tacticalHint": "Starts in reserve. Diplomacy 5 envoy affiliated with Chancellor Orla; prime choice for contesting Core Meridian court politics and Valen Court.",
+      "royalHomePlanetIds": [
+        "pln_valen_court"
+      ]
     },
     {
       "id": "op_malik_orv",
@@ -1022,7 +1029,8 @@
       ],
       "title": "Combat Surgeon",
       "bio": "Dual-trained Solis Haven medic and hull mechanic patching wounded cells in makeshift field bays.",
-      "tacticalHint": "Endurance 4, Intelligence 4, and Combat Surgeon turn-start stack healing keep injured Compact strike teams in the field across Tier 3."
+      "tacticalHint": "Endurance 4, Intelligence 4, and Combat Surgeon turn-start stack healing keep injured Compact strike teams in the field across Tier 3.",
+      "autoRepairAllStacked": true
     },
     {
       "id": "cmd_marcus_halden",
@@ -1668,7 +1676,10 @@
       "royalAffiliationIds": [
         "sov_chancellor_orla"
       ],
-      "tacticalHint": "Starts in reserve. Diplomacy 5 negotiator affiliated with Chancellor Orla; excels at swaying wavering regional sovereigns via Directorate Mandate (E)."
+      "tacticalHint": "Starts in reserve. Diplomacy 5 negotiator affiliated with Chancellor Orla; excels at swaying wavering regional sovereigns via Directorate Mandate (E).",
+      "royalHomePlanetIds": [
+        "pln_valen_court"
+      ]
     },
     {
       "id": "cmd_lorenz_falk",
@@ -1714,5 +1725,161 @@
       "bio": "Pragmatic garrison enforcer deployed to clamp down on newly ignited border uprisings.",
       "tacticalHint": "Starts in reserve. Combat 5 and Ground Leadership 3 frontier officer suited for reinforcing contested garrisons and running follow-up surface sweeps."
     }
-  ]
+  ],
+  "substituteTemplates": [
+    {
+      "id": "res_ins_courier_01",
+      "name": "Compact Relief Courier",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 3,
+      "intelligence": 2,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 2,
+      "tags": [
+        "substitute"
+      ]
+    },
+    {
+      "id": "res_ins_liaison_02",
+      "name": "Free-Port Cell Liaison",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 2,
+      "endurance": 3,
+      "intelligence": 2,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 2,
+      "navigation": 2,
+      "evasion": 2,
+      "tags": [
+        "substitute"
+      ]
+    },
+    {
+      "id": "res_ins_scout_03",
+      "name": "Rimward Frontier Scout",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 3,
+      "intelligence": 2,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 3,
+      "tags": [
+        "substitute"
+      ]
+    },
+    {
+      "id": "res_ins_rigger_04",
+      "name": "Drydock Sabotage Tech",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 2,
+      "endurance": 3,
+      "intelligence": 3,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 2,
+      "tags": [
+        "substitute"
+      ]
+    },
+    {
+      "id": "res_ins_warden_05",
+      "name": "Charter Escort Runner",
+      "role": "insurgent",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 4,
+      "intelligence": 2,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 2,
+      "tags": [
+        "substitute"
+      ]
+    },
+    {
+      "id": "res_heg_officer_01",
+      "name": "Directorate Relief Lieutenant",
+      "role": "hegemony",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 3,
+      "intelligence": 2,
+      "leadership": 2,
+      "groundLeadership": 2,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 1,
+      "tags": [
+        "substitute"
+      ]
+    },
+    {
+      "id": "res_heg_auditor_02",
+      "name": "ISD Field Auditor",
+      "role": "hegemony",
+      "characterClass": "operative",
+      "combat": 2,
+      "endurance": 3,
+      "intelligence": 3,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 1,
+      "navigation": 2,
+      "evasion": 2,
+      "tags": [
+        "substitute"
+      ]
+    },
+    {
+      "id": "res_heg_attache_03",
+      "name": "Prefecture Relief Attache",
+      "role": "hegemony",
+      "characterClass": "operative",
+      "combat": 3,
+      "endurance": 3,
+      "intelligence": 2,
+      "leadership": 1,
+      "groundLeadership": 1,
+      "spaceLeadership": 1,
+      "diplomacy": 2,
+      "navigation": 2,
+      "evasion": 1,
+      "tags": [
+        "substitute"
+      ]
+    }
+  ],
+  "substituteCapsByRole": {
+    "insurgent": {
+      "maxTotalOperatives": 14,
+      "maxConcurrentSubstitutes": 5
+    },
+    "hegemony": {
+      "maxTotalOperatives": 12,
+      "maxConcurrentSubstitutes": 3
+    }
+  }
 }

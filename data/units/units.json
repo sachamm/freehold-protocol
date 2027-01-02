@@ -35,7 +35,23 @@
         "counterIcon": "assets/icons/unit_heg_militia.svg"
       },
       "description": "Static local Directorate garrison policing civic towers and customs yards.",
-      "tacticalHint": "Non-mobile (1 SP). Always revealed; 1 S on Cell Sabotage can eliminate it."
+      "tacticalHint": "Non-mobile (1 SP). Always revealed; 1 S on Cell Sabotage can eliminate it.",
+      "provinceOverrides": {
+        "unitClass": "garrison",
+        "environCombat": 1,
+        "spaceCombat": 0,
+        "forcePointCost": 1,
+        "navigationRating": 0,
+        "transportCapacity": 0,
+        "canInterceptInOrbit": false,
+        "spaceCapable": false,
+        "hiddenStrength": false,
+        "recruitmentSources": [
+          "setup",
+          "turn_fp",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_heg_patrol_corvette",
@@ -72,7 +88,22 @@
         "counterIcon": "assets/icons/unit_heg_patrol_corvette.svg"
       },
       "description": "Fast orbital interceptor doubling as a light landing security detachment.",
-      "tacticalHint": "Mobile and concealed from enemy intel until revealed. Key reinforcement unit."
+      "tacticalHint": "Mobile and concealed from enemy intel until revealed. Key reinforcement unit.",
+      "provinceOverrides": {
+        "unitClass": "space",
+        "environCombat": 1,
+        "spaceCombat": 2,
+        "forcePointCost": 3,
+        "navigationRating": 2,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "recruitmentSources": [
+          "setup",
+          "turn_fp",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_heg_line_regiment",
@@ -109,7 +140,22 @@
         "counterIcon": "assets/icons/unit_heg_line_regiment.svg"
       },
       "description": "Armored Directorate regular infantry forming the backbone of sector counter-insurgency.",
-      "tacticalHint": "Strong 3 SP mobile unit. Under whole-unit loss rules, 2 SP of combat losses leaves a 3 SP regiment intact."
+      "tacticalHint": "Strong 3 SP mobile unit. Under whole-unit loss rules, 2 SP of combat losses leaves a 3 SP regiment intact.",
+      "provinceOverrides": {
+        "unitClass": "ground",
+        "environCombat": 3,
+        "spaceCombat": 2,
+        "forcePointCost": 5,
+        "navigationRating": 2,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "recruitmentSources": [
+          "setup",
+          "turn_fp",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_heg_isd_hunters",
@@ -146,7 +192,21 @@
         "counterIcon": "assets/icons/unit_heg_isd_hunters.svg"
       },
       "description": "Internal Security Directorate (ISD) counter-insurgency detachment trained to ambush operative searchers (Tier 2–3).",
-      "tacticalHint": "Triggers specialist ambush during enemy character searches (Tier 2–3)."
+      "tacticalHint": "Triggers specialist ambush during enemy character searches (Tier 2–3).",
+      "provinceOverrides": {
+        "unitClass": "specialist_ambush",
+        "environCombat": 1,
+        "spaceCombat": 1,
+        "forcePointCost": 10,
+        "navigationRating": 5,
+        "transportCapacity": 0,
+        "canInterceptInOrbit": false,
+        "spaceCapable": true,
+        "recruitmentSources": [
+          "setup",
+          "turn_fp"
+        ]
+      }
     },
     {
       "id": "unit_heg_iron_vanguard",
@@ -183,7 +243,21 @@
         "counterIcon": "assets/icons/unit_heg_iron_vanguard.svg"
       },
       "description": "Elite Directorate shock troops deployed in major provincial and galactic campaigns.",
-      "tacticalHint": "4 SP heavy assault unit (Tier 2–3). Upkeep 1 in Tier 3 (downgrades to Line Regiment if unpaid and stock remains, otherwise removed)."
+      "tacticalHint": "4 SP heavy assault unit (Tier 2–3). Upkeep 1 in Tier 3 (downgrades to Line Regiment if unpaid and stock remains, otherwise removed).",
+      "provinceOverrides": {
+        "unitClass": "elite",
+        "environCombat": 5,
+        "spaceCombat": 4,
+        "forcePointCost": 9,
+        "navigationRating": 4,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "recruitmentSources": [
+          "setup",
+          "turn_fp"
+        ]
+      }
     },
     {
       "id": "unit_heg_carrier_wing",
@@ -219,7 +293,22 @@
         "counterIcon": "assets/icons/unit_heg_carrier_wing.svg"
       },
       "description": "Heavy orbital assault carrier equipped for interplanetary Directorate troop landings (Tier 2–3).",
-      "tacticalHint": "High transport capacity for provincial and galactic deployments (Tier 2–3)."
+      "tacticalHint": "High transport capacity for provincial and galactic deployments (Tier 2–3).",
+      "provinceOverrides": {
+        "unitClass": "space",
+        "environCombat": 3,
+        "spaceCombat": 4,
+        "forcePointCost": 7,
+        "navigationRating": 4,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "recruitmentSources": [
+          "setup",
+          "turn_fp",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_heg_dreadnought_group",
@@ -256,7 +345,21 @@
         "counterIcon": "assets/icons/unit_heg_dreadnought_group.svg"
       },
       "description": "Heavy orbital capital battle group armed for raking fire and orbital assault (Tier 2–3).",
-      "tacticalHint": "Supports raking fire and orbital assault actions (Tier 2–3). Upkeep 1 in Tier 3 (downgrades to Patrol Corvette if unpaid and stock remains, otherwise removed)."
+      "tacticalHint": "Supports raking fire and orbital assault actions (Tier 2–3). Upkeep 1 in Tier 3 (downgrades to Patrol Corvette if unpaid and stock remains, otherwise removed).",
+      "provinceOverrides": {
+        "unitClass": "elite",
+        "environCombat": 4,
+        "spaceCombat": 5,
+        "forcePointCost": 10,
+        "navigationRating": 5,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "recruitmentSources": [
+          "setup",
+          "turn_fp"
+        ]
+      }
     },
     {
       "id": "unit_heg_siege_barrage",
@@ -366,7 +469,27 @@
         "counterIcon": "assets/icons/unit_ins_uprising_militia.svg"
       },
       "description": "Local urban partisans rising from civic arcologies and foundries when a planet rebels.",
-      "tacticalHint": "Non-mobile uprising defender tuned for urban environs."
+      "tacticalHint": "Non-mobile uprising defender tuned for urban environs.",
+      "provinceOverrides": {
+        "unitClass": "garrison",
+        "environCombat": 1,
+        "spaceCombat": 0,
+        "forcePointCost": 1,
+        "navigationRating": 0,
+        "transportCapacity": 0,
+        "canInterceptInOrbit": false,
+        "spaceCapable": false,
+        "hiddenStrength": false,
+        "purchasableEnvironTypes": [
+          "urban"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local",
+          "off_map_reinforcement"
+        ]
+      }
     },
     {
       "id": "unit_ins_canopy_militia",
@@ -401,7 +524,27 @@
         "counterIcon": "assets/icons/unit_ins_canopy_militia.svg"
       },
       "description": "Forest and wetland fighters familiar with Verdigris canopy hollows.",
-      "tacticalHint": "Non-mobile uprising defender with Wild environ affinity."
+      "tacticalHint": "Non-mobile uprising defender with Wild environ affinity.",
+      "provinceOverrides": {
+        "unitClass": "garrison",
+        "environCombat": 1,
+        "spaceCombat": 0,
+        "forcePointCost": 1,
+        "navigationRating": 0,
+        "transportCapacity": 0,
+        "canInterceptInOrbit": false,
+        "spaceCapable": false,
+        "hiddenStrength": false,
+        "purchasableEnvironTypes": [
+          "wild"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local",
+          "off_map_reinforcement"
+        ]
+      }
     },
     {
       "id": "unit_ins_pelagic_militia",
@@ -436,7 +579,26 @@
         "counterIcon": "assets/icons/unit_ins_pelagic_militia.svg"
       },
       "description": "Pressure-suit dockers and deep-sea divers defending submerged rigs.",
-      "tacticalHint": "Non-mobile uprising defender with Liquid environ affinity."
+      "tacticalHint": "Non-mobile uprising defender with Liquid environ affinity.",
+      "provinceOverrides": {
+        "unitClass": "garrison",
+        "environCombat": 1,
+        "spaceCombat": 0,
+        "forcePointCost": 1,
+        "navigationRating": 0,
+        "transportCapacity": 0,
+        "canInterceptInOrbit": false,
+        "spaceCapable": false,
+        "hiddenStrength": false,
+        "purchasableEnvironTypes": [
+          "liquid"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_ins_vault_militia",
@@ -471,7 +633,26 @@
         "counterIcon": "assets/icons/unit_ins_vault_militia.svg"
       },
       "description": "Fortified subterranean defenders guarding vaulted mountain citadels.",
-      "tacticalHint": "Non-mobile uprising defender with Subterranean affinity."
+      "tacticalHint": "Non-mobile uprising defender with Subterranean affinity.",
+      "provinceOverrides": {
+        "unitClass": "garrison",
+        "environCombat": 1,
+        "spaceCombat": 0,
+        "forcePointCost": 1,
+        "navigationRating": 0,
+        "transportCapacity": 0,
+        "canInterceptInOrbit": false,
+        "spaceCapable": false,
+        "hiddenStrength": false,
+        "purchasableEnvironTypes": [
+          "subterranean"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_ins_badlands_militia",
@@ -506,7 +687,26 @@
         "counterIcon": "assets/icons/unit_ins_badlands_militia.svg"
       },
       "description": "Rugged canyon skirmishers operating across cinder badlands.",
-      "tacticalHint": "Non-mobile uprising defender with Fire/Badlands affinity."
+      "tacticalHint": "Non-mobile uprising defender with Fire/Badlands affinity.",
+      "provinceOverrides": {
+        "unitClass": "garrison",
+        "environCombat": 1,
+        "spaceCombat": 0,
+        "forcePointCost": 1,
+        "navigationRating": 0,
+        "transportCapacity": 0,
+        "canInterceptInOrbit": false,
+        "spaceCapable": false,
+        "hiddenStrength": false,
+        "purchasableEnvironTypes": [
+          "fire"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_ins_crag_militia",
@@ -541,7 +741,26 @@
         "counterIcon": "assets/icons/unit_ins_crag_militia.svg"
       },
       "description": "High-altitude garrison militia holding exposed wind-swept crags.",
-      "tacticalHint": "Non-mobile uprising defender with Air affinity."
+      "tacticalHint": "Non-mobile uprising defender with Air affinity.",
+      "provinceOverrides": {
+        "unitClass": "garrison",
+        "environCombat": 1,
+        "spaceCombat": 0,
+        "forcePointCost": 1,
+        "navigationRating": 0,
+        "transportCapacity": 0,
+        "canInterceptInOrbit": false,
+        "spaceCapable": false,
+        "hiddenStrength": false,
+        "purchasableEnvironTypes": [
+          "air"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_ins_civic_cell",
@@ -577,7 +796,26 @@
         "counterIcon": "assets/icons/unit_ins_civic_cell.svg"
       },
       "description": "Mobile urban guerrilla squad equipped for hit-and-run street engagements.",
-      "tacticalHint": "Mobile Urban detachment (2 SP ground, 1 SP space; 3 FP) ideal for contesting Kestrel Prime."
+      "tacticalHint": "Mobile Urban detachment (2 SP ground, 1 SP space; 3 FP) ideal for contesting Kestrel Prime.",
+      "provinceOverrides": {
+        "unitClass": "detachment",
+        "environCombat": 2,
+        "spaceCombat": 1,
+        "forcePointCost": 3,
+        "navigationRating": 1,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "urban"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local",
+          "off_map_reinforcement"
+        ]
+      }
     },
     {
       "id": "unit_ins_frontier_rangers",
@@ -613,7 +851,26 @@
         "counterIcon": "assets/icons/unit_ins_frontier_rangers.svg"
       },
       "description": "Mobile wilderness scouts slipping effortlessly between frontier landing pads.",
-      "tacticalHint": "Mobile Wild detachment (2 SP ground, 1 SP space; 3 FP). Operatives stacked with Rangers avoid operative searches, cannot run missions, and remain exposed to Sanction Target."
+      "tacticalHint": "Mobile Wild detachment (2 SP ground, 1 SP space; 3 FP). Operatives stacked with Rangers avoid operative searches, cannot run missions, and remain exposed to Sanction Target.",
+      "provinceOverrides": {
+        "unitClass": "detachment",
+        "environCombat": 2,
+        "spaceCombat": 1,
+        "forcePointCost": 3,
+        "navigationRating": 1,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "wild"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local",
+          "off_map_reinforcement"
+        ]
+      }
     },
     {
       "id": "unit_ins_underlevel_runners",
@@ -649,7 +906,25 @@
         "counterIcon": "assets/icons/unit_ins_underlevel_runners.svg"
       },
       "description": "Compact tunnel-runners trained for close-quarters strikes inside subterranean vaults.",
-      "tacticalHint": "Mobile Subterranean detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in subterranean environs."
+      "tacticalHint": "Mobile Subterranean detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in subterranean environs.",
+      "provinceOverrides": {
+        "unitClass": "detachment",
+        "environCombat": 2,
+        "spaceCombat": 1,
+        "forcePointCost": 3,
+        "navigationRating": 1,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "subterranean"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_ins_tidebreak_crew",
@@ -685,7 +960,25 @@
         "counterIcon": "assets/icons/unit_ins_tidebreak_crew.svg"
       },
       "description": "Hydro-skiff partisan detachment specializing in pelagic platform seizures.",
-      "tacticalHint": "Mobile Liquid detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in liquid environs."
+      "tacticalHint": "Mobile Liquid detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in liquid environs.",
+      "provinceOverrides": {
+        "unitClass": "detachment",
+        "environCombat": 2,
+        "spaceCombat": 1,
+        "forcePointCost": 3,
+        "navigationRating": 1,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "liquid"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_ins_ridgewind_detachment",
@@ -721,7 +1014,25 @@
         "counterIcon": "assets/icons/unit_ins_ridgewind_detachment.svg"
       },
       "description": "High-altitude sky-hook raiders operating across exposed air-crag outposts.",
-      "tacticalHint": "Mobile Air detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in air environs."
+      "tacticalHint": "Mobile Air detachment (2 SP ground, 1 SP space; 3 FP); raised by 2 T Turn Garrison in air environs.",
+      "provinceOverrides": {
+        "unitClass": "detachment",
+        "environCombat": 2,
+        "spaceCombat": 1,
+        "forcePointCost": 3,
+        "navigationRating": 1,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "air"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local"
+        ]
+      }
     },
     {
       "id": "unit_ins_raider_corvette",
@@ -757,7 +1068,31 @@
         "counterIcon": "assets/icons/unit_ins_raider_corvette.svg"
       },
       "description": "High-evasion Compact skirmish craft harassing Directorate orbital pickets.",
-      "tacticalHint": "Space-capable orbital interceptor raider (Tier 2–3)."
+      "tacticalHint": "Space-capable orbital interceptor raider (Tier 2–3).",
+      "provinceOverrides": {
+        "unitClass": "space",
+        "environCombat": 2,
+        "spaceCombat": 3,
+        "forcePointCost": 5,
+        "navigationRating": 3,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "urban",
+          "wild",
+          "liquid",
+          "subterranean",
+          "fire",
+          "air"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local",
+          "off_map_reinforcement"
+        ]
+      }
     },
     {
       "id": "unit_ins_blockade_runner",
@@ -793,7 +1128,31 @@
         "counterIcon": "assets/icons/unit_ins_blockade_runner.svg"
       },
       "description": "Light stealth carrier built to slip personnel past orbital cordons.",
-      "tacticalHint": "Space-capable stealth transport runner (Tier 2–3)."
+      "tacticalHint": "Space-capable stealth transport runner (Tier 2–3).",
+      "provinceOverrides": {
+        "unitClass": "space",
+        "environCombat": 4,
+        "spaceCombat": 3,
+        "forcePointCost": 7,
+        "navigationRating": 3,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "urban",
+          "wild",
+          "liquid",
+          "subterranean",
+          "fire",
+          "air"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local",
+          "off_map_reinforcement"
+        ]
+      }
     },
     {
       "id": "unit_ins_compact_commandos",
@@ -827,7 +1186,24 @@
         "counterIcon": "assets/icons/unit_ins_compact_commandos.svg"
       },
       "description": "Elite covert battalion recruited exclusively through the Hidden Command Cell.",
-      "tacticalHint": "Tier 2–3 Command Cell-only elite strike force. In Classic Fixed HQ, deploying purchased units at the fixed Command Cell immediately reveals it (causing instant defeat if you control zero worlds)."
+      "tacticalHint": "Tier 2–3 Command Cell-only elite strike force. In Classic Fixed HQ, deploying purchased units at the fixed Command Cell immediately reveals it (causing instant defeat if you control zero worlds).",
+      "provinceOverrides": {
+        "unitClass": "elite",
+        "environCombat": 4,
+        "spaceCombat": 4,
+        "forcePointCost": 8,
+        "navigationRating": 4,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "urban",
+          "wild"
+        ],
+        "recruitmentSources": [
+          "off_map_reinforcement"
+        ]
+      }
     },
     {
       "id": "unit_ins_badlands_raiders",
@@ -863,7 +1239,25 @@
         "counterIcon": "assets/icons/unit_ins_badlands_raiders.svg"
       },
       "description": "Fast desert-equipped strike column built for arid basin raids.",
-      "tacticalHint": "Mobile Fire/Badlands detachment (2 SP ground, 1 SP space; 3 FP)."
+      "tacticalHint": "Mobile Fire/Badlands detachment (2 SP ground, 1 SP space; 3 FP).",
+      "provinceOverrides": {
+        "unitClass": "detachment",
+        "environCombat": 2,
+        "spaceCombat": 1,
+        "forcePointCost": 3,
+        "navigationRating": 1,
+        "transportCapacity": 1,
+        "canInterceptInOrbit": true,
+        "spaceCapable": true,
+        "purchasableEnvironTypes": [
+          "fire"
+        ],
+        "recruitmentSources": [
+          "setup",
+          "local_rebellion",
+          "sovereign_local"
+        ]
+      }
     }
   ]
 }

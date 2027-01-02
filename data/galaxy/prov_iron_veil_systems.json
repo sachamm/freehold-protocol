@@ -68,7 +68,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Governor's Smelter Citadel on Khorvath Forge.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Foundry Unions.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_khorvath_furnaces",
@@ -86,7 +88,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Deep-Core Furnaces on Khorvath Forge.",
-              "tacticalHint": "fire (special section), Size 2, Hide 3, Search undefined, Coup 1, populace: Foundry Unions."
+              "tacticalHint": "fire (special section), Size 2, Hide 3, Search undefined, Coup 1, populace: Foundry Unions.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Khorvath Forge anchors the Khorvath system in Iron Veil, serving as Provincial Capital, home to Korran Guilds.",
@@ -156,7 +160,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_pelagic_divers",
               "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Pelagic Grand Dome on Tethys Deep.",
-              "tacticalHint": "liquid (special section), Size 3, Hide 4, Search undefined, Coup 2, populace: Pelagic Divers."
+              "tacticalHint": "liquid (special section), Size 3, Hide 4, Search undefined, Coup 2, populace: Pelagic Divers.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_tethyan"
             },
             {
               "id": "env_tethys_trench",
@@ -174,7 +180,8 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_pelagic_divers",
               "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Abyssal Rift Trench on Tethys Deep. Haunted by Abyssal Leviathan.",
-              "tacticalHint": "liquid (special section), Size 2, Hide 5, Search undefined, populace: Pelagic Divers, creature: Abyssal Leviathan."
+              "tacticalHint": "liquid (special section), Size 2, Hide 5, Search undefined, populace: Pelagic Divers, creature: Abyssal Leviathan.",
+              "starFaringPopulationId": "pol_tethyan"
             }
           ],
           "description": "Tethys Deep anchors the Tethys system in Iron Veil, serving as home to Tethyan Mariners.",
@@ -241,7 +248,9 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Armor-Plate Foundries on Slag Crown.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Foundry Unions.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_slag_fields",
@@ -259,7 +268,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_nomad_clans",
               "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Cinder Slag Fields on Slag Crown.",
-              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads."
+              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads.",
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Slag Crown anchors the Slag Crown system in Iron Veil, serving as home to Korran Guilds.",
@@ -319,7 +329,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Warden's Mine Shafts on Ferrum Deep.",
-              "tacticalHint": "subterranean (special section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens."
+              "tacticalHint": "subterranean (special section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens.",
+              "resourceStarred": true
             },
             {
               "id": "env_ferrum_ridge",
@@ -492,7 +503,9 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Smelter Guildhall on Bellows Arc.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Foundry Unions.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_bellows_vents",
@@ -510,7 +523,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Thermal Vent Fields on Bellows Arc.",
-              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Foundry Unions."
+              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Foundry Unions.",
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Bellows Arc anchors the Bellows Arc system in Iron Veil, serving as seat of Guildmaster Tarik, home to Korran Guilds.",

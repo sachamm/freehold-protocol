@@ -57,7 +57,9 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Slag Fuel Depot on Cinder Ford.",
-              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Foundry Unions.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_cinder_rift",
@@ -75,7 +77,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_nomad_clans",
               "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Ashpan Rift on Cinder Ford. Haunted by Cinder Wyrm.",
-              "tacticalHint": "fire (special section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Cinder Nomads, creature: Cinder Wyrm."
+              "tacticalHint": "fire (special section), Size 3, Hide 5, Search undefined, HQ-eligible, populace: Cinder Nomads, creature: Cinder Wyrm.",
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Cinder Ford anchors the Cinder Ford system in Rim Corridor, serving as home to Korran Guilds.",
@@ -137,7 +140,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_pelagic_divers",
               "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Tidal Relay Causeway on Brine Gate.",
-              "tacticalHint": "liquid (special section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Pelagic Divers."
+              "tacticalHint": "liquid (special section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Pelagic Divers.",
+              "starFaringPopulationId": "pol_tethyan"
             },
             {
               "id": "env_brine_shoals",
@@ -155,7 +159,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_pelagic_divers",
               "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Saltglass Shoals on Brine Gate.",
-              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Pelagic Divers."
+              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Pelagic Divers.",
+              "starFaringPopulationId": "pol_tethyan"
             }
           ],
           "description": "Brine Gate anchors the Brine Gate system in Rim Corridor, serving as home to Tethyan Mariners.",
@@ -222,7 +227,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Listening Array Talon on Talon Drift.",
-              "tacticalHint": "subterranean (special section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Archive Wardens."
+              "tacticalHint": "subterranean (special section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Archive Wardens.",
+              "starFaringPopulationId": "pol_velari"
             },
             {
               "id": "env_talon_crags",
@@ -240,7 +246,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Hollow Spire Crags on Talon Drift.",
-              "tacticalHint": "air (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Archive Wardens."
+              "tacticalHint": "air (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Archive Wardens.",
+              "starFaringPopulationId": "pol_velari"
             }
           ],
           "description": "Talon Drift anchors the Talon Drift system in Rim Corridor, serving as home to Velari Navigators.",
@@ -406,7 +413,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Prefecture Concourse on Vanguard Station.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_velari"
             },
             {
               "id": "env_vanguard_bastion",
@@ -424,7 +433,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Fleet Bastion Spire on Vanguard Station.",
-              "tacticalHint": "air (special section), Size 2, Hide 2, Search undefined, Coup 2, populace: Archive Wardens."
+              "tacticalHint": "air (special section), Size 2, Hide 2, Search undefined, Coup 2, populace: Archive Wardens.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Vanguard Station anchors the Vanguard Gate system in Rim Corridor, serving as Provincial Capital, home to Velari Navigators and Korran Guilds.",
@@ -504,7 +515,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Navigator Astrolabe on Velar Prime.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_velari"
             },
             {
               "id": "env_velar_heights",
@@ -522,7 +535,8 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Beacon Ridge on Velar Prime.",
-              "tacticalHint": "air (special section), Size 2, Hide 3, Search undefined, Coup 1, populace: Archive Wardens."
+              "tacticalHint": "air (special section), Size 2, Hide 3, Search undefined, Coup 1, populace: Archive Wardens.",
+              "starFaringPopulationId": "pol_velari"
             }
           ],
           "description": "Velar Prime anchors the Velar Crossing system in Rim Corridor, serving as home to Velari Navigators.",
@@ -530,7 +544,16 @@
         }
       ],
       "description": "Velar Crossing is an navigation nexus and star-faring homeworld of the Velari Navigators in Rim Corridor.",
-      "tacticalHint": "5 jump lanes."
+      "tacticalHint": "5 jump lanes.",
+      "offMapEntryRoutes": [
+        {
+          "routeId": "entry_vectis_velar",
+          "externalSystemId": "sys_vectis",
+          "entrySystemId": "sys_velar_crossing",
+          "entryJumpDistance": 1,
+          "entryHazardModifier": 0
+        }
+      ]
     },
     {
       "id": "sys_korra_belt",
@@ -597,7 +620,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Foundry Ringworks on Korra Forge.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, populace: Foundry Unions.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_korra_caldera",
@@ -615,7 +640,8 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Smelter Caldera on Korra Forge.",
-              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, populace: Foundry Unions."
+              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, populace: Foundry Unions.",
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Korra Forge anchors the Korra Belt system in Rim Corridor, serving as home to Korran Guilds.",
@@ -687,7 +713,9 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Border Customs Port on Ashen Shoal.",
-              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_ashen_wastes",
@@ -705,7 +733,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_nomad_clans",
               "description": "Geothermal canyons, basalt ore flats, and heat-shrouded industrial badlands across Pumice Flats on Ashen Shoal.",
-              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads."
+              "tacticalHint": "fire (special section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads.",
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Ashen Shoal anchors the Ashen Shoal system in Rim Corridor, serving as home to Korran Guilds.",
@@ -713,7 +742,16 @@
         }
       ],
       "description": "Ashen Shoal is an mineral refining junction facing Iron Veil through Anvil Pass in Rim Corridor.",
-      "tacticalHint": "4 jump lanes (1 hazard)."
+      "tacticalHint": "4 jump lanes (1 hazard).",
+      "offMapEntryRoutes": [
+        {
+          "routeId": "entry_anvil_ashen",
+          "externalSystemId": "sys_anvil_pass",
+          "entrySystemId": "sys_ashen_shoal",
+          "entryJumpDistance": 1,
+          "entryHazardModifier": 0
+        }
+      ]
     },
     {
       "id": "sys_red_anchorage",
@@ -767,7 +805,9 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Hidden Drydocks on Red Anchorage.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_velari"
             },
             {
               "id": "env_red_caverns",
@@ -785,7 +825,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Rust Cavern Berths on Red Anchorage.",
-              "tacticalHint": "subterranean (special section), Size 2, Hide 5, Search undefined, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "subterranean (special section), Size 2, Hide 5, Search undefined, HQ-eligible, populace: Free Stevedores.",
+              "starFaringPopulationId": "pol_velari"
             }
           ],
           "description": "Red Anchorage anchors the Red Anchorage system in Rim Corridor, serving as home to Velari Navigators.",
@@ -850,7 +891,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Archon's Keep on Sable Citadel.",
-              "tacticalHint": "air (special section), Size 3, Hide 3, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens."
+              "tacticalHint": "air (special section), Size 3, Hide 3, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens.",
+              "resourceStarred": true
             },
             {
               "id": "env_sable_steppe",
@@ -936,7 +978,9 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Charter Hall on Lumen Prime.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_syrani"
             },
             {
               "id": "env_lumen_groves",
@@ -954,7 +998,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_canopy_foragers",
               "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Lantern Groves on Lumen Prime.",
-              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Canopy Foragers."
+              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Canopy Foragers.",
+              "starFaringPopulationId": "pol_syrani"
             }
           ],
           "description": "Lumen Prime anchors the Lumen Cross system in Rim Corridor, serving as seat of Matriarch Sela, home to Syrani Archivists.",

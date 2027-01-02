@@ -705,7 +705,7 @@
       "modes": [
         {
           "id": "mode_forged_charter_evade",
-          "label": "Cleared Credentials (+2 Hiding against One Search)",
+          "label": "Cleared Credentials (+2 Hiding; First Executed Detection Leg)",
           "trigger": "on_search_attempt",
           "durability": {
             "kind": "single_use",
@@ -1480,6 +1480,7 @@
       "shields": 1,
       "offense": 1,
       "ignorePilotNavCap": true,
+      "hyperjumpNavBonus": 1,
       "factionRestricted": false,
       "nonRepairable": true,
       "genericHegemonyPool": false,
@@ -1492,7 +1493,7 @@
         "icon": "assets/icons/trp_ghost_skiff.svg"
       },
       "description": "Experimental stealth prototype assigned to Orla Venn when deployed together that ignores pilot navigation caps.",
-      "tacticalHint": "Maneuver 6 (ignores pilot Navigation cap), 4 passengers; non-repairable if damaged."
+      "tacticalHint": "Maneuver 6 (ignores pilot Navigation cap), +1 hyperjump Navigation bonus, 4 passengers; non-repairable if damaged."
     },
     {
       "id": "trp_iron_sparrow",

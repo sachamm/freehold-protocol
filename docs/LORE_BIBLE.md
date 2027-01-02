@@ -21,7 +21,7 @@
 | **Ash Off-White** | `insurgent` legible text | `#E8E4DA` | Counter typography on dark fields |
 | **Directorate Crimson** | `hegemony` primary | `#9E2A2B` | Crest (`crest_sovereign_directorate`): hexagonal plumb-line seal inside a locked orbital reticle |
 | **Slate Iron** | `hegemony` armor / UI | `#2E3A46` | Garrison counters, provincial borders |
-| **Cold Silver** | `hegemony` legible text | `#B8C2CC` | Fleet designations, PDB ratings |
+| **Cold Silver** | `hegemony` legible text | `#B8C8D6` | Fleet designations, PDB ratings |
 | **Authority Brass** | `hegemony` accent | `#C29B57` | Provincial capitals, Central Seat insignia |
 | **Star Chart Obsidian** | Neutral map canvas | `#0B0F14` | Deep-space backdrop |
 | **Jump-Lane Cyan** | Hyperjump routes | `#3FA7D6` | Standard inter-system corridors |

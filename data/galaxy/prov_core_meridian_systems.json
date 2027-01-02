@@ -70,7 +70,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Central Directorate Seat on Aurelia Prime.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 2, Search undefined, Coup 3, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 3, Hide 2, Search undefined, Coup 3, populace: Foundry Unions.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_velari"
             },
             {
               "id": "env_aurelia_undercity",
@@ -88,7 +90,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Meridian Undercity on Aurelia Prime.",
-              "tacticalHint": "subterranean (special section), Size 3, Hide 4, Search undefined, Coup 2, populace: Free Stevedores."
+              "tacticalHint": "subterranean (special section), Size 3, Hide 4, Search undefined, Coup 2, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_syrani"
             }
           ],
           "description": "Aurelia Prime anchors the Aurelia system in Core Meridian, serving as Central Government Seat, home to Velari Navigators and Syrani Archivists.",
@@ -160,7 +164,9 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Admiralty Drydocks on Meridian Arch.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, populace: Foundry Unions.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_meridian_spire",
@@ -178,7 +184,8 @@
               "isHqEligible": false,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Orbital Anchor Spire on Meridian Arch.",
-              "tacticalHint": "air (special section), Size 2, Hide 2, Search undefined, Coup 1, populace: Archive Wardens."
+              "tacticalHint": "air (special section), Size 2, Hide 2, Search undefined, Coup 1, populace: Archive Wardens.",
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Meridian Arch anchors the Meridian Arch system in Core Meridian, serving as home to Korran Guilds.",
@@ -248,7 +255,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Chancellery Terrace on Valen Court.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, HQ-eligible, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 3, Hide 3, Search undefined, Coup 2, HQ-eligible, populace: Foundry Unions.",
+              "resourceStarred": true
             },
             {
               "id": "env_valen_gardens",
@@ -333,7 +341,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_foundry_unions",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Diplomatic Enclave on Halcyon Ring.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Foundry Unions."
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Foundry Unions.",
+              "starFaringPopulationId": "pol_syrani"
             },
             {
               "id": "env_halcyon_basin",
@@ -351,7 +360,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_pelagic_divers",
               "description": "Pressurized ocean rigs, tidal platforms, and deep-water relay stations across Mirror Lake Basin on Halcyon Ring.",
-              "tacticalHint": "liquid (special section), Size 2, Hide 3, Search undefined, HQ-eligible, populace: Pelagic Divers."
+              "tacticalHint": "liquid (special section), Size 2, Hide 3, Search undefined, HQ-eligible, populace: Pelagic Divers.",
+              "starFaringPopulationId": "pol_syrani"
             }
           ],
           "description": "Halcyon Ring anchors the Halcyon Ring system in Core Meridian, serving as home to Syrani Archivists.",
@@ -497,7 +507,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "Reinforced subterranean galleries, deep shafts, and shielded bunker decks across Treasury Vault Complex on Palladium.",
-              "tacticalHint": "subterranean (special section), Size 3, Hide 3, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens."
+              "tacticalHint": "subterranean (special section), Size 3, Hide 3, Search undefined, Coup 2, HQ-eligible, populace: Archive Wardens.",
+              "resourceStarred": true
             },
             {
               "id": "env_palladium_exchange",
@@ -515,7 +526,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Bullion Exchange on Palladium.",
-              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 2, Hide 3, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores.",
+              "resourceStarred": true
             }
           ],
           "description": "Palladium anchors the Palladium system in Core Meridian.",
@@ -587,7 +599,9 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Transit Junction Hub on Vectis.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 1, HQ-eligible, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_velari"
             },
             {
               "id": "env_vectis_uplands",
@@ -605,7 +619,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_archive_wardens",
               "description": "High-altitude sky-tether spires, exposed cliff beacons, and cloud platforms across Relay Uplands on Vectis.",
-              "tacticalHint": "air (special section), Size 2, Hide 3, Search undefined, HQ-eligible, populace: Archive Wardens."
+              "tacticalHint": "air (special section), Size 2, Hide 3, Search undefined, HQ-eligible, populace: Archive Wardens.",
+              "starFaringPopulationId": "pol_velari"
             }
           ],
           "description": "Vectis anchors the Vectis system in Core Meridian, serving as home to Velari Navigators.",
@@ -677,7 +692,9 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_free_stevedores",
               "description": "Civic transit towers, customs concourses, and crowded municipal blocks across Commercial Clearinghouse on Calder Bank.",
-              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Free Stevedores."
+              "tacticalHint": "urban (urban section), Size 3, Hide 4, Search undefined, Coup 2, HQ-eligible, populace: Free Stevedores.",
+              "resourceStarred": true,
+              "starFaringPopulationId": "pol_korran"
             },
             {
               "id": "env_calder_canyons",
@@ -695,7 +712,8 @@
               "isHqEligible": true,
               "localPopulaceProfileId": "pop_nomad_clans",
               "description": "Dense wilderness corridors, tangled cover, and rugged frontier settlements across Quarry Canyons on Calder Bank.",
-              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads."
+              "tacticalHint": "wild (wild section), Size 2, Hide 4, Search undefined, HQ-eligible, populace: Cinder Nomads.",
+              "starFaringPopulationId": "pol_korran"
             }
           ],
           "description": "Calder Bank anchors the Calder Bank system in Core Meridian, serving as home to Korran Guilds.",
